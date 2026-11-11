@@ -231,7 +231,7 @@ fetch(`data/${encodeURIComponent(slug)}.json`).then(r => r.json()).then(data => 
   document.title = `${data.title} · Écoute`;
   saveBook();
   if (!data.free && localStorage.getItem('ec_unlocked') !== '1') return $('lock').hidden = false;
-  v.src = data.video; v.poster = data.cover;
+  v.src = MEDIA_BASE + data.video; v.poster = MEDIA_BASE + data.cover;
   renderList();
   const saved = +localStorage.getItem('ec_pos_' + slug) || 0;
   v.addEventListener('loadedmetadata', () => select(Math.min(saved, S.length - 1), false), { once: true });

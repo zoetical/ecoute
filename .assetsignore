@@ -1,0 +1,11 @@
+wrangler.jsonc
+.wrangler
+.assetsignore
+.DS_Store
+.git
+.gitignore
+media
+tools
+codes.local.csv
+CLAUDE.md
+.cache

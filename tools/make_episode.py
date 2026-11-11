@@ -6,12 +6,13 @@ usage: make_episode.py VIDEO SRT --slug elsa-album --title "Créer un album phot
 Output: data/<slug>.json, media/<slug>/{video.mp4,cover.jpg}, data/episodes.json updated.
 Needs GOOGLE_API_KEY (Gemini) unless --no-llm.
 """
-import argparse, json, os, re, subprocess, sys, urllib.request
+import argparse, json, os, re, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-CHUNK = 60
+# Free tier quota is per model per day, so rotate to the next model on 429/503.
+MODELS = os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite").split(",")
+CHUNK = 80
 
 PROMPT = """Tu prépares du matériel d'écoute intensive pour des apprenants chinois de français.
 Voici des sous-titres numérotés (index, texte). Ils peuvent être fragmentés ou mal ponctués.
@@ -63,7 +64,7 @@ def gemini(prompt):
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
     }).encode()
     req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODELS[0]}:generateContent",
         data=body,
         headers={"Content-Type": "application/json", "x-goog-api-key": os.environ["GOOGLE_API_KEY"]},
     )
@@ -72,26 +73,64 @@ def gemini(prompt):
     return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
 
 
-def build_sentences(cues, use_llm):
+def kimi(prompt):
+    body = json.dumps({
+        "model": os.environ.get("KIMI_MODEL", "kimi-k3"),
+        "messages": [{"role": "user", "content": prompt + '\n\nEnveloppe la réponse dans un objet JSON : {"result": <réponse>}'}],
+        "response_format": {"type": "json_object"},
+    }).encode()
+    req = urllib.request.Request("https://api.moonshot.cn/v1/chat/completions", data=body,
+        headers={"Content-Type": "application/json", "Authorization": "Bearer " + os.environ["KIMI_API_KEY"]})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        out = json.load(r)
+    return json.loads(out["choices"][0]["message"]["content"])["result"]
+
+
+def llm(prompt):
+    return kimi(prompt) if os.environ.get("LLM") == "kimi" else gemini(prompt)
+
+
+def build_sentences(cues, use_llm, cache):
     if not use_llm:
         return [{"start": c["start"], "end": c["end"], "fr": c["text"], "zh": "", "words": []} for c in cues]
     sentences = []
     for off in range(0, len(cues), CHUNK):
         chunk = cues[off:off + CHUNK]
         listing = "\n".join(f"{off + k}\t{c['text']}" for k, c in enumerate(chunk))
-        groups = gemini(PROMPT + listing)
-        expect = off
-        for g in groups:
-            first, last = int(g["first"]), int(g["last"])
-            if first != expect or last < first or last >= off + len(chunk):
-                sys.exit(f"LLM grouping broke at cue {expect}: got first={first} last={last}. Re-run.")
-            expect = last + 1
-            words = [w for w in g.get("words", []) if w["w"].lower() in g["fr"].lower()]
-            sentences.append({"start": cues[first]["start"], "end": cues[last]["end"],
-                              "fr": g["fr"], "zh": g["zh"], "words": words})
-        if expect != off + len(chunk):
-            sys.exit(f"LLM dropped cues {expect}..{off + len(chunk) - 1}. Re-run.")
-        print(f"  sentences: {len(sentences)} (cues {expect}/{len(cues)})")
+        cfile = cache / f"{off}.json"   # finished chunks are cached so a failed run can resume
+        if cfile.exists():
+            sentences += json.loads(cfile.read_text())
+            continue
+        for attempt in range(12):
+            try:
+                part, expect, end = [], off, off + len(chunk)
+                groups = llm(PROMPT + listing)
+                for n, g in enumerate(groups):
+                    # trust only the "last" boundary; tolerate off-by-one drift on auto-captions
+                    first, last = expect, min(int(g["last"]), end - 1)
+                    if n == len(groups) - 1:
+                        last = end - 1
+                    assert abs(int(g["first"]) - first) <= 2, f"group {g['first']}-{g['last']} too far from {expect}"
+                    if last < first:
+                        continue
+                    expect = last + 1
+                    words = [w for w in g.get("words", []) if w["w"].lower() in g["fr"].lower()]
+                    part.append({"start": cues[first]["start"], "end": cues[last]["end"],
+                                 "fr": g["fr"], "zh": g["zh"], "words": words})
+                assert expect == end, f"dropped cues from {expect}"
+                break
+            except Exception as e:
+                print(f"  chunk at {off} failed ({e}), retry {attempt + 1}", flush=True)
+                if "HTTP Error" in str(e):
+                    MODELS.append(MODELS.pop(0))
+                    print(f"  switching to {MODELS[0]}", flush=True)
+                    time.sleep(3)
+        else:
+            sys.exit(f"chunk at cue {off} failed 12 times; re-run to resume")
+        cache.mkdir(parents=True, exist_ok=True)
+        cfile.write_text(json.dumps(part, ensure_ascii=False))
+        sentences += part
+        print(f"  sentences: {len(sentences)} (cues {expect}/{len(cues)})", flush=True)
     return sentences
 
 
@@ -108,14 +147,14 @@ def main():
 
     cues = parse_srt(a.srt)
     print(f"{len(cues)} cues")
-    sentences = build_sentences(cues, not a.no_llm)
+    sentences = build_sentences(cues, not a.no_llm, ROOT / '.cache' / a.slug)
     for i, s in enumerate(sentences):
         s["i"] = i
         s["start"], s["end"] = round(s["start"], 2), round(s["end"], 2)
 
     meta = {"title_zh": "", "desc": "", "level": ""}
     if not a.no_llm:
-        meta.update(gemini(META_PROMPT + " ".join(s["fr"] for s in sentences[:40])))
+        meta.update(llm(META_PROMPT + " ".join(s["fr"] for s in sentences[:40])))
 
     media = ROOT / "media" / a.slug
     media.mkdir(parents=True, exist_ok=True)
