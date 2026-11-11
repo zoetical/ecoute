@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Écoute · 法语精听资料库</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="lib">
+  <h1>Écoute</h1>
+  <p class="sub">用真实法语视频练耳朵：逐句精听 · 盲听 · 挖空 · 听写 · 跟读</p>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const unlocked = localStorage.getItem('ec_unlocked') === '1';
+fetch('data/episodes.json').then(r => r.json()).then(eps => {
+  document.getElementById('grid').innerHTML = eps.map((e, n) => `
+    <a class="ep" href="learn.html?ep=${encodeURIComponent(e.slug)}">
+      <img src="${esc(e.cover)}" alt="" loading="lazy">
+      <div class="body">
+        <h3>${esc(e.title)}</h3>
+        <p>${esc(e.title_zh)}${e.desc ? ' — ' + esc(e.desc) : ''}</p>
+        <div class="tags">
+          <span class="tag">EP ${n + 1}</span>
+          ${e.level ? `<span class="tag">${esc(e.level)}</span>` : ''}
+          <span class="tag">${e.count} 句 · ${Math.ceil(e.duration / 60)} 分钟</span>
+          ${e.free ? '<span class="tag">免费试学</span>' : unlocked ? '' : '<span class="tag lock">需兑换码</span>'}
+        </div>
+      </div>
+    </a>`).join('');
+});
+</script>
+</body>
+</html>

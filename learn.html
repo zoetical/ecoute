@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Écoute</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="index.html">← 资料库</a>
+  <h1 id="title"></h1>
+  <button id="btnVocab">重点词</button>
+  <button id="btnBook">生词本 <span id="bookN">0</span></button>
+</header>
+<div class="wrap">
+  <section class="left">
+    <video id="v" playsinline controls preload="metadata"></video>
+    <div class="modes" id="modes">
+      <button data-m="bi" class="on">双语</button>
+      <button data-m="blind">盲听</button>
+      <button data-m="cloze">挖空</button>
+      <button data-m="dict">听写</button>
+      <button data-m="shadow">跟读</button>
+    </div>
+    <div class="cur" id="cur"></div>
+    <div class="ctrl">
+      <button id="prev">← 上句</button>
+      <button id="replay">重听</button>
+      <button id="play" class="primary">播放</button>
+      <button id="next">下句 →</button>
+      <button id="loop">单句循环</button>
+      <select id="rate"><option>0.5</option><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select>
+    </div>
+  </section>
+  <section class="right" id="list"></section>
+</div>
+<div class="drawer" id="drawer" hidden></div>
+<div class="lockbox" id="lock" hidden><div>
+  <h2 style="font-family:var(--serif);margin:0">这一期需要兑换码</h2>
+  <p style="color:var(--muted)">输入兑换码解锁整个资料库</p>
+  <input id="code" placeholder="EC-XXXXXXXX" autocomplete="off">
+  <button class="primary" id="redeem">解锁</button>
+  <p id="lockMsg" style="color:var(--warn);min-height:1.2em"></p>
+  <a href="index.html" style="color:var(--muted);font-size:13px">返回资料库</a>
+</div></div>
+<script src="learn.js"></script>
+</body>
+</html>

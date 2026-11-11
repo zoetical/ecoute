@@ -1,0 +1,125 @@
+{
+ "slug": "demo-nice",
+ "title": "Mon déménagement à Nice",
+ "title_zh": "搬家到尼斯",
+ "desc": "本视频讲述了作者搬家到尼斯找公寓的经历，包括准备材料、找担保人等挑战，以及最终的收获。",
+ "level": "B1",
+ "free": true,
+ "duration": 21,
+ "count": 5,
+ "video": "media/demo-nice/video.mp4",
+ "cover": "media/demo-nice/cover.jpg",
+ "sentences": [
+  {
+   "start": 0.0,
+   "end": 3.13,
+   "fr": "Bonjour à tous et bienvenue dans cette nouvelle vidéo.",
+   "zh": "大家好，欢迎收看这期新视频。",
+   "words": [
+    {
+     "w": "bienvenue",
+     "lemma": "bienvenue",
+     "pos": "n.f.",
+     "zh": "欢迎"
+    },
+    {
+     "w": "vidéo",
+     "lemma": "vidéo",
+     "pos": "n.f.",
+     "zh": "视频"
+    }
+   ],
+   "i": 0
+  },
+  {
+   "start": 3.38,
+   "end": 8.6,
+   "fr": "Aujourd'hui, je vais vous parler de mon déménagement à Nice, une ville que j'adore.",
+   "zh": "今天，我将和大家聊聊我搬到尼斯的事情，那是我非常喜欢的一座城市。",
+   "words": [
+    {
+     "w": "déménagement",
+     "lemma": "déménagement",
+     "pos": "n.m.",
+     "zh": "搬家"
+    }
+   ],
+   "i": 1
+  },
+  {
+   "start": 8.85,
+   "end": 12.99,
+   "fr": "Franchement, trouver un appartement, ça a été un vrai casse-tête.",
+   "zh": "说实话，找公寓真是个大难题。",
+   "words": [
+    {
+     "w": "franchement",
+     "lemma": "franchement",
+     "pos": "adv.",
+     "zh": "说实话，坦白说"
+    },
+    {
+     "w": "appartement",
+     "lemma": "appartement",
+     "pos": "n.m.",
+     "zh": "公寓"
+    },
+    {
+     "w": "casse-tête",
+     "lemma": "casse-tête",
+     "pos": "n.m.",
+     "zh": "难题，伤脑筋的事"
+    }
+   ],
+   "i": 2
+  },
+  {
+   "start": 13.24,
+   "end": 18.01,
+   "fr": "Il faut constituer un dossier, trouver un garant et surtout ne pas se décourager.",
+   "zh": "你需要准备一份文件，找到一个担保人，最重要的是不要气馁。",
+   "words": [
+    {
+     "w": "constituer",
+     "lemma": "constituer",
+     "pos": "v.",
+     "zh": "组成，构成 (此处指准备)"
+    },
+    {
+     "w": "dossier",
+     "lemma": "dossier",
+     "pos": "n.m.",
+     "zh": "档案，文件"
+    },
+    {
+     "w": "garant",
+     "lemma": "garant",
+     "pos": "n.m.",
+     "zh": "担保人"
+    },
+    {
+     "w": "se décourager",
+     "lemma": "se décourager",
+     "pos": "v.",
+     "zh": "气馁，灰心"
+    }
+   ],
+   "i": 3
+  },
+  {
+   "start": 18.26,
+   "end": 20.98,
+   "fr": "Mais au bout du compte, ça valait vraiment le coup.",
+   "zh": "但最终，这真的很值得。",
+   "words": [
+    {
+     "w": "au bout du compte",
+     "lemma": "au bout du compte",
+     "pos": "loc.",
+     "zh": "最终，归根结底"
+    }
+   ],
+   "i": 4
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "slug": "demo-nice",
+  "title": "Mon déménagement à Nice",
+  "title_zh": "搬家到尼斯",
+  "desc": "本视频讲述了作者搬家到尼斯找公寓的经历，包括准备材料、找担保人等挑战，以及最终的收获。",
+  "level": "B1",
+  "free": true,
+  "duration": 21,
+  "count": 5,
+  "video": "media/demo-nice/video.mp4",
+  "cover": "media/demo-nice/cover.jpg"
+ }
+]
