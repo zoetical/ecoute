@@ -1,14 +1,14 @@
 [
  {
-  "slug": "demo-nice",
-  "title": "Mon déménagement à Nice",
-  "title_zh": "搬家到尼斯",
-  "desc": "本视频讲述了作者搬家到尼斯找公寓的经历，包括准备材料、找担保人等挑战，以及最终的收获。",
+  "slug": "dans-ma-vie",
+  "title": "Dans ma vie : copines, théâtre, sorties",
+  "title_zh": "博主独居假期Vlog",
+  "desc": "博主男友出差，她利用假期与朋友共度美好时光，分享了日常穿搭，并一起享用早餐、看剧。",
   "level": "B1",
   "free": true,
-  "duration": 21,
-  "count": 5,
-  "video": "media/demo-nice/video.mp4",
-  "cover": "media/demo-nice/cover.jpg"
+  "duration": 1056,
+  "count": 255,
+  "video": "media/dans-ma-vie/video.mp4",
+  "cover": "media/dans-ma-vie/cover.jpg"
  }
 ]

@@ -1,0 +1,4306 @@
+{
+ "slug": "dans-ma-vie",
+ "title": "Dans ma vie : copines, théâtre, sorties",
+ "title_zh": "博主独居假期Vlog",
+ "desc": "博主男友出差，她利用假期与朋友共度美好时光，分享了日常穿搭，并一起享用早餐、看剧。",
+ "level": "B1",
+ "free": true,
+ "duration": 1056,
+ "count": 255,
+ "video": "media/dans-ma-vie/video.mp4",
+ "cover": "media/dans-ma-vie/cover.jpg",
+ "sentences": [
+  {
+   "start": 0.04,
+   "end": 2.16,
+   "fr": "Coucou, j'espère que vous allez bien.",
+   "zh": "嘿，希望你们一切都好。",
+   "words": [
+    {
+     "w": "j'espère",
+     "lemma": "espérer",
+     "pos": "v.",
+     "zh": "希望"
+    },
+    {
+     "w": "allez bien",
+     "lemma": "aller bien",
+     "pos": "loc.",
+     "zh": "一切都好"
+    }
+   ],
+   "i": 0
+  },
+  {
+   "start": 2.16,
+   "end": 6.0,
+   "fr": "Olga boit dans un verre. Voilà, en fait, si je lui mets une gamelle d'eau dans la cuisine,",
+   "zh": "奥尔加在杯子里喝水。其实，如果我把一碗水放在厨房，",
+   "words": [
+    {
+     "w": "gamelle d'eau",
+     "lemma": "gamelle d'eau",
+     "pos": "n.f.",
+     "zh": "水碗"
+    }
+   ],
+   "i": 1
+  },
+  {
+   "start": 6.0,
+   "end": 11.64,
+   "fr": "elle va moins boire que si je lui mets son verre directement sur la table basse.",
+   "zh": "她喝得会比我把她的杯子直接放在茶几上少。",
+   "words": [
+    {
+     "w": "table basse",
+     "lemma": "table basse",
+     "pos": "n.f.",
+     "zh": "茶几"
+    }
+   ],
+   "i": 2
+  },
+  {
+   "start": 11.64,
+   "end": 16.2,
+   "fr": "Avant d'être interrompue par Olga, je disais que cette vidéo, en fait, ça va être un petit vlog.",
+   "zh": "在被奥尔加打断之前，我说过，其实这个视频会是一个小Vlog。",
+   "words": [
+    {
+     "w": "interrompue",
+     "lemma": "interrompre",
+     "pos": "v.",
+     "zh": "打断"
+    },
+    {
+     "w": "vlog",
+     "lemma": "vlog",
+     "pos": "n.m.",
+     "zh": "视频博客"
+    }
+   ],
+   "i": 3
+  },
+  {
+   "start": 16.2,
+   "end": 20.16,
+   "fr": "Petit parce que je vais filmer sur deux jours, mais je vais faire des choses sympas.",
+   "zh": "之所以小，是因为我只拍两天，但会做一些有趣的事情。",
+   "words": [
+    {
+     "w": "filmer",
+     "lemma": "filmer",
+     "pos": "v.",
+     "zh": "拍摄"
+    },
+    {
+     "w": "sympas",
+     "lemma": "sympa",
+     "pos": "adj.",
+     "zh": "有趣的"
+    }
+   ],
+   "i": 4
+  },
+  {
+   "start": 20.16,
+   "end": 23.28,
+   "fr": "Déjà, aujourd'hui c'est férié parce qu'on est le mercredi 11 novembre.",
+   "zh": "首先，今天是个假日，因为今天是11月11日星期三。",
+   "words": [
+    {
+     "w": "férié",
+     "lemma": "férié",
+     "pos": "adj.",
+     "zh": "节假日"
+    }
+   ],
+   "i": 5
+  },
+  {
+   "start": 23.28,
+   "end": 28.96,
+   "fr": "Et là, mon chéri est parti une semaine au Brésil pour donner des formations à d'autres dentistes.",
+   "zh": "而且，我亲爱的他去巴西一周了，给其他牙医做培训。",
+   "words": [
+    {
+     "w": "chéri",
+     "lemma": "chéri",
+     "pos": "n.m.",
+     "zh": "亲爱的"
+    },
+    {
+     "w": "formations",
+     "lemma": "formation",
+     "pos": "n.f.",
+     "zh": "培训"
+    },
+    {
+     "w": "dentistes",
+     "lemma": "dentiste",
+     "pos": "n.m.",
+     "zh": "牙医"
+    }
+   ],
+   "i": 6
+  },
+  {
+   "start": 28.96,
+   "end": 33.08,
+   "fr": "Donc je suis très fière de lui. Mais ça veut dire que j'ai une semaine où je suis toute seule.",
+   "zh": "所以我为他感到非常骄傲。但这也就意味着我有一周时间是独自一人。",
+   "words": [
+    {
+     "w": "fière",
+     "lemma": "fier",
+     "pos": "adj.",
+     "zh": "骄傲的"
+    },
+    {
+     "w": "toute seule",
+     "lemma": "tout seul",
+     "pos": "loc.",
+     "zh": "独自一人"
+    }
+   ],
+   "i": 7
+  },
+  {
+   "start": 33.08,
+   "end": 37.04,
+   "fr": "Et je peux vous dire que cette semaine, quand je travaille pas, je fais que danser et voir des copines.",
+   "zh": "我可以告诉你们，这周我不用工作的时候，就只顾着跳舞和见朋友了。",
+   "words": [
+    {
+     "w": "copines",
+     "lemma": "copine",
+     "pos": "n.f.",
+     "zh": "闺蜜/朋友"
+    }
+   ],
+   "i": 8
+  },
+  {
+   "start": 37.04,
+   "end": 41.96,
+   "fr": "Donc comme aujourd'hui c'est férié et que mon mec est à l'autre bout du monde, je vais passer la journée avec une copine.",
+   "zh": "所以既然今天是假日，而且我男朋友在世界的另一端，我将和一位朋友一起度过这一天。",
+   "words": [
+    {
+     "w": "férié",
+     "lemma": "férié",
+     "pos": "adj.",
+     "zh": "节假日"
+    },
+    {
+     "w": "mec",
+     "lemma": "mec",
+     "pos": "n.m.",
+     "zh": "男朋友"
+    },
+    {
+     "w": "à l'autre bout du monde",
+     "lemma": "à l'autre bout du monde",
+     "pos": "loc.",
+     "zh": "在世界的另一端"
+    }
+   ],
+   "i": 9
+  },
+  {
+   "start": 41.96,
+   "end": 44.8,
+   "fr": "Mon amie Alexia, d'ailleurs, que vous avez déjà vue dans ce vlog.",
+   "zh": "我的朋友阿莱克西亚，你们在这个Vlog里已经见过她了。",
+   "words": [
+    {
+     "w": "d'ailleurs",
+     "lemma": "d'ailleurs",
+     "pos": "adv.",
+     "zh": "顺便说一下"
+    },
+    {
+     "w": "vlog",
+     "lemma": "vlog",
+     "pos": "n.m.",
+     "zh": "视频博客"
+    }
+   ],
+   "i": 10
+  },
+  {
+   "start": 44.8,
+   "end": 49.4,
+   "fr": "Vous savez, c'est elle qui m'avait acheté mon plat en forme de chou là, chez Bordallo Pinheiro.",
+   "zh": "你们知道的，就是她给我买了那个Bordallo Pinheiro的卷心菜形状的盘子。",
+   "words": [],
+   "i": 11
+  },
+  {
+   "start": 49.4,
+   "end": 53.92,
+   "fr": "Je crois que c'est ça le nom de la marque.",
+   "zh": "我想这就是那个牌子的名字。",
+   "words": [],
+   "i": 12
+  },
+  {
+   "start": 53.92,
+   "end": 58.08,
+   "fr": "Donc on va prendre un petit déjeuner de reine et ce soir on va au théâtre.",
+   "zh": "所以我们要享用一顿丰盛的早餐，今晚还要去看戏。",
+   "words": [
+    {
+     "w": "petit déjeuner de reine",
+     "lemma": "petit déjeuner de reine",
+     "pos": "loc.",
+     "zh": "丰盛的早餐"
+    }
+   ],
+   "i": 13
+  },
+  {
+   "start": 58.08,
+   "end": 65.4,
+   "fr": "Petit outfit of the day. Donc le bas, j'ai mis mon pantalon qui vient de chez Uniqlo.",
+   "zh": "今日穿搭小分享。下半身，我穿的是优衣库的裤子。",
+   "words": [
+    {
+     "w": "outfit of the day",
+     "lemma": "outfit of the day",
+     "pos": "loc.",
+     "zh": "今日穿搭"
+    }
+   ],
+   "i": 14
+  },
+  {
+   "start": 65.4,
+   "end": 68.92,
+   "fr": "Il est super bien coupé. Vraiment, je l'adore.",
+   "zh": "剪裁超级好。我真的很喜欢它。",
+   "words": [
+    {
+     "w": "bien coupé",
+     "lemma": "bien coupé",
+     "pos": "loc.",
+     "zh": "剪裁好"
+    }
+   ],
+   "i": 15
+  },
+  {
+   "start": 68.92,
+   "end": 73.0,
+   "fr": "En haut, j'ai mis un t-shirt de chez Yad. Bon, je vais vous le sortir, mais ce qui est génial, c'est qu'en fait, il y a la brassière intégrée.",
+   "zh": "上半身，我穿的是Yad的T恤。嗯，我把它拿出来给你们看，但最棒的是，它其实自带文胸。",
+   "words": [
+    {
+     "w": "brassière intégrée",
+     "lemma": "brassière intégrée",
+     "pos": "n.f.",
+     "zh": "内置文胸"
+    }
+   ],
+   "i": 16
+  },
+  {
+   "start": 73.0,
+   "end": 77.8,
+   "fr": "Ça veut dire que je n'ai même pas besoin de mettre de soutien-gorge, de brassière ou quoi que ce soit en dessous.",
+   "zh": "这意味着我甚至不需要在里面穿胸罩、运动内衣或任何其他东西。",
+   "words": [
+    {
+     "w": "soutien-gorge",
+     "lemma": "soutien-gorge",
+     "pos": "n.m.",
+     "zh": "胸罩"
+    },
+    {
+     "w": "brassière",
+     "lemma": "brassière",
+     "pos": "n.f.",
+     "zh": "运动内衣"
+    },
+    {
+     "w": "quoi que ce soit",
+     "lemma": "quoi que ce soit",
+     "pos": "loc.",
+     "zh": "任何东西"
+    }
+   ],
+   "i": 17
+  },
+  {
+   "start": 77.8,
+   "end": 84.52,
+   "fr": "La ceinture, c'est une Sportmax que j'avais trouvée sur Vinted. Elle est rouge comme ça. Vraiment, je l'aime beaucoup.",
+   "zh": "这条腰带是Sportmax的，我在Vinted上找到的。它是红色的。我真的很喜欢它。",
+   "words": [
+    {
+     "w": "Vinted",
+     "lemma": "Vinted",
+     "pos": "n.m.",
+     "zh": "二手交易平台"
+    }
+   ],
+   "i": 18
+  },
+  {
+   "start": 84.52,
+   "end": 86.72,
+   "fr": "Pour les bijoux, j'ai mis ma montre March Lab, c'est la Au Long.",
+   "zh": "至于首饰，我戴了我的March Lab手表，是Au Long款。",
+   "words": [],
+   "i": 19
+  },
+  {
+   "start": 86.72,
+   "end": 90.64,
+   "fr": "Un petit bracelet, je sais plus d'où il vient celui-ci.",
+   "zh": "还有一个小手链，我记不清这个是哪里来的了。",
+   "words": [],
+   "i": 20
+  },
+  {
+   "start": 90.64,
+   "end": 94.0,
+   "fr": "Mes boucles d'oreilles, ce sont des Ags.",
+   "zh": "我的耳环是Ags的。",
+   "words": [
+    {
+     "w": "boucles d'oreilles",
+     "lemma": "boucle d'oreille",
+     "pos": "n.f.",
+     "zh": "耳环"
+    }
+   ],
+   "i": 21
+  },
+  {
+   "start": 94.0,
+   "end": 100.72,
+   "fr": "Je me suis fait une petite queue de cheval. J'en fais pas souvent, mais je me suis pas lavé les cheveux. Donc, ouais. Et voilà pour la tenue du jour.",
+   "zh": "我扎了一个小马尾。我不太常扎，但我没洗头。所以，就这样吧。这就是今天的穿搭。",
+   "words": [
+    {
+     "w": "queue de cheval",
+     "lemma": "queue de cheval",
+     "pos": "n.f.",
+     "zh": "马尾辫"
+    },
+    {
+     "w": "tenue du jour",
+     "lemma": "tenue du jour",
+     "pos": "loc.",
+     "zh": "今日穿搭"
+    }
+   ],
+   "i": 22
+  },
+  {
+   "start": 100.72,
+   "end": 108.13,
+   "fr": "Quelle heure là ? J'ai encore un petit peu de temps. Donc ce que je vais faire, c'est que je vais vite fait ranger ma maison et après j'y vais.",
+   "zh": "现在几点了？我还有一点时间。所以我要做的就是快速整理一下我的家，然后我就走了。",
+   "words": [
+    {
+     "w": "vite fait",
+     "lemma": "vite fait",
+     "pos": "loc.",
+     "zh": "快速地"
+    }
+   ],
+   "i": 23
+  },
+  {
+   "start": 110.4,
+   "end": 116.08,
+   "fr": "On s'était dit, toi et moi, c'est pas comme les autres.",
+   "zh": "我们曾说过，你和我，与众不同。",
+   "words": [
+    {
+     "w": "c'est pas comme les autres",
+     "lemma": "ce n'est pas comme les autres",
+     "pos": "loc.",
+     "zh": "与众不同"
+    }
+   ],
+   "i": 24
+  },
+  {
+   "start": 116.2,
+   "end": 121.36,
+   "fr": "On s'était cru, toi et moi, c'est différent.",
+   "zh": "我们曾相信，你和我，是不同的。",
+   "words": [],
+   "i": 25
+  },
+  {
+   "start": 122.0,
+   "end": 127.13,
+   "fr": "De ton côté, tu collectionnais les minettes.",
+   "zh": "你那边，你收集着小猫咪（指年轻女孩）。",
+   "words": [
+    {
+     "w": "collectionnais",
+     "lemma": "collectionner",
+     "pos": "v.",
+     "zh": "收集"
+    },
+    {
+     "w": "minettes",
+     "lemma": "minette",
+     "pos": "n.f.",
+     "zh": "小猫咪/年轻女孩"
+    }
+   ],
+   "i": 26
+  },
+  {
+   "start": 127.84,
+   "end": 131.84,
+   "fr": "Moi, amusée, je te confiais ma préférée.",
+   "zh": "我呢，觉得有趣，就把我最喜欢的那只托付给你。",
+   "words": [
+    {
+     "w": "amusée",
+     "lemma": "amuser",
+     "pos": "adj.",
+     "zh": "感到有趣的"
+    },
+    {
+     "w": "confiais",
+     "lemma": "confier",
+     "pos": "v.",
+     "zh": "托付"
+    }
+   ],
+   "i": 27
+  },
+  {
+   "start": 131.84,
+   "end": 138.72,
+   "fr": "Puis j'ai compris que tu étais toujours ailleurs.",
+   "zh": "然后我明白了，你总是心不在焉。",
+   "words": [
+    {
+     "w": "ailleurs",
+     "lemma": "ailleurs",
+     "pos": "adv.",
+     "zh": "别处/心不在焉"
+    }
+   ],
+   "i": 28
+  },
+  {
+   "start": 138.72,
+   "end": 144.56,
+   "fr": "Tu m'as dit : je te vois comme une sœur.",
+   "zh": "你对我说：我把你当作妹妹。",
+   "words": [],
+   "i": 29
+  },
+  {
+   "start": 144.56,
+   "end": 150.4,
+   "fr": "Toute une vie passée à se rater de si près.",
+   "zh": "一生都在如此近的距离擦肩而过。",
+   "words": [
+    {
+     "w": "se rater de si près",
+     "lemma": "se rater de si près",
+     "pos": "loc.",
+     "zh": "如此近的距离擦肩而过"
+    }
+   ],
+   "i": 30
+  },
+  {
+   "start": 150.4,
+   "end": 155.89,
+   "fr": "Comme moi, tu sais pas ce que tu veux.",
+   "zh": "像我一样，你也不知道你想要什么。",
+   "words": [],
+   "i": 31
+  },
+  {
+   "start": 155.89,
+   "end": 174.8,
+   "fr": "Nos 18 ans et nos grandes idées sur l'amour.",
+   "zh": "我们18岁时对爱情的伟大想法。",
+   "words": [],
+   "i": 32
+  },
+  {
+   "start": 174.8,
+   "end": 178.04,
+   "fr": "Merci, très belle sélection.",
+   "zh": "谢谢，非常棒的选择。",
+   "words": [],
+   "i": 33
+  },
+  {
+   "start": 178.04,
+   "end": 181.52,
+   "fr": "Donc vous savez bien, aujourd'hui on a des croissants et des pains au chocolat.",
+   "zh": "所以你们都知道，今天我们有羊角面包和巧克力面包。",
+   "words": [],
+   "i": 34
+  },
+  {
+   "start": 181.52,
+   "end": 183.2,
+   "fr": "Et bien, on s'est dit qu'on allait tout prendre.",
+   "zh": "嗯，我们想，那就全点了吧。",
+   "words": [
+    {
+     "w": "s'est dit",
+     "lemma": "se dire",
+     "pos": "v.",
+     "zh": "心想，觉得"
+    },
+    {
+     "w": "tout prendre",
+     "lemma": "tout prendre",
+     "pos": "loc.",
+     "zh": "全点，全拿"
+    }
+   ],
+   "i": 35
+  },
+  {
+   "start": 183.2,
+   "end": 185.68,
+   "fr": "Ouais, on va tout goûter.",
+   "zh": "是啊，我们要尝遍所有。",
+   "words": [
+    {
+     "w": "goûter",
+     "lemma": "goûter",
+     "pos": "v.",
+     "zh": "品尝"
+    }
+   ],
+   "i": 36
+  },
+  {
+   "start": 185.68,
+   "end": 191.24,
+   "fr": "C'est un choix. En plus, on est toutes seules là, on est les seules à prendre un petit-déjeuner. Il est déjà 11h, il n'y a personne.",
+   "zh": "这是个选择。而且，我们是这里唯一的客人，是唯一来吃早餐的。已经11点了，一个人都没有。",
+   "words": [
+    {
+     "w": "un choix",
+     "lemma": "choix",
+     "pos": "n.m.",
+     "zh": "选择"
+    },
+    {
+     "w": "toutes seules",
+     "lemma": "tout seul",
+     "pos": "adj.",
+     "zh": "独自一人（复数阴性）"
+    },
+    {
+     "w": "petit-déjeuner",
+     "lemma": "petit-déjeuner",
+     "pos": "n.m.",
+     "zh": "早餐"
+    }
+   ],
+   "i": 37
+  },
+  {
+   "start": 191.24,
+   "end": 197.84,
+   "fr": "Trop bien ! En fait, c'est le resto de Claude Lelouch et ça a ouvert il y a trois semaines. Voilà. Et il y a une salle de projection.",
+   "zh": "太棒了！其实，这是克洛德·勒鲁什的餐厅，三周前开业的。就是这样。而且还有一个放映厅。",
+   "words": [
+    {
+     "w": "resto",
+     "lemma": "restaurant",
+     "pos": "n.m.",
+     "zh": "餐厅（口语）"
+    },
+    {
+     "w": "ouvert",
+     "lemma": "ouvrir",
+     "pos": "v.",
+     "zh": "开业的，开放的"
+    },
+    {
+     "w": "salle de projection",
+     "lemma": "salle de projection",
+     "pos": "n.f.",
+     "zh": "放映厅"
+    }
+   ],
+   "i": 38
+  },
+  {
+   "start": 197.84,
+   "end": 203.11,
+   "fr": "J'ai vu, alors enfin j'ai vu ça, c'est trop canon !",
+   "zh": "我看到了，终于看到了，太棒了！",
+   "words": [
+    {
+     "w": "trop canon",
+     "lemma": "trop canon",
+     "pos": "loc.",
+     "zh": "太棒了，太酷了"
+    }
+   ],
+   "i": 39
+  },
+  {
+   "start": 204.96,
+   "end": 209.0,
+   "fr": "Ça y est, je suis rentrée à la maison. J'ai fait du montage.",
+   "zh": "好了，我回家了。我做了剪辑。",
+   "words": [
+    {
+     "w": "Ça y est",
+     "lemma": "ça y est",
+     "pos": "loc.",
+     "zh": "好了，完成了"
+    },
+    {
+     "w": "montage",
+     "lemma": "montage",
+     "pos": "n.m.",
+     "zh": "剪辑，组装"
+    }
+   ],
+   "i": 40
+  },
+  {
+   "start": 209.0,
+   "end": 213.6,
+   "fr": "En fait, l'endroit où j'étais pour le petit-déjeuner, alors c'est extraordinaire !",
+   "zh": "其实，我吃早餐的那个地方，简直太棒了！",
+   "words": [
+    {
+     "w": "extraordinaire",
+     "lemma": "extraordinaire",
+     "pos": "adj.",
+     "zh": "非凡的，特别棒的"
+    }
+   ],
+   "i": 41
+  },
+  {
+   "start": 213.6,
+   "end": 218.2,
+   "fr": "C'est un endroit qui s'appelle le Club 13, qui a été créé par Claude Lelouch.",
+   "zh": "那是一个叫做“Club 13”的地方，由克洛德·勒鲁什创建的。",
+   "words": [
+    {
+     "w": "créé par",
+     "lemma": "créer par",
+     "pos": "v.",
+     "zh": "由...创建"
+    }
+   ],
+   "i": 42
+  },
+  {
+   "start": 218.2,
+   "end": 222.08,
+   "fr": "Et c'est vraiment à côté du Royal Monceau. C'est un hôtel particulier, c'est magnifique.",
+   "zh": "它就在皇家蒙索酒店旁边。那是一座私人宅邸，非常宏伟。",
+   "words": [
+    {
+     "w": "hôtel particulier",
+     "lemma": "hôtel particulier",
+     "pos": "n.m.",
+     "zh": "私人宅邸"
+    },
+    {
+     "w": "magnifique",
+     "lemma": "magnifique",
+     "pos": "adj.",
+     "zh": "宏伟的，壮丽的"
+    }
+   ],
+   "i": 43
+  },
+  {
+   "start": 222.08,
+   "end": 229.08,
+   "fr": "Et c'est drôle parce que j'ai croisé le propriétaire. Je le connais parce que c'est l'un des meilleurs amis du père de ma copine.",
+   "zh": "很有趣的是，我碰到了老板。我认识他，因为他是我女朋友父亲最好的朋友之一。",
+   "words": [
+    {
+     "w": "croisé",
+     "lemma": "croiser",
+     "pos": "v.",
+     "zh": "遇到，碰见"
+    },
+    {
+     "w": "propriétaire",
+     "lemma": "propriétaire",
+     "pos": "n.m./n.f.",
+     "zh": "业主，老板"
+    },
+    {
+     "w": "meilleurs amis",
+     "lemma": "meilleur ami",
+     "pos": "n.m.",
+     "zh": "最好的朋友"
+    }
+   ],
+   "i": 44
+  },
+  {
+   "start": 229.08,
+   "end": 234.52,
+   "fr": "Et donc, je l'avais déjà croisé avec ma copine. C'est un très drôle hasard ! Et en fait, il y a un restaurant,",
+   "zh": "所以，我之前已经和我女朋友一起见过他了。真是个有趣的巧合！而且，其实那里有一家餐厅，",
+   "words": [
+    {
+     "w": "hasard",
+     "lemma": "hasard",
+     "pos": "n.m.",
+     "zh": "巧合，偶然"
+    }
+   ],
+   "i": 45
+  },
+  {
+   "start": 234.52,
+   "end": 240.0,
+   "fr": "je ne veux pas vous dire de bêtises, qui s'appelle Trédiré. Trédire, Trédiré.",
+   "zh": "我不想说错，它叫Trédiré。Trédire，Trédiré。",
+   "words": [
+    {
+     "w": "dire de bêtises",
+     "lemma": "dire des bêtises",
+     "pos": "loc.",
+     "zh": "说错话，胡说八道"
+    }
+   ],
+   "i": 46
+  },
+  {
+   "start": 240.0,
+   "end": 244.76,
+   "fr": "Voilà, c'est italien. Je ne sais pas comment ça se prononce. Je n'ai pas fait italien LV2.",
+   "zh": "就是这样，是意大利语。我不知道怎么发音。我没有学意大利语作为第二外语。",
+   "words": [
+    {
+     "w": "se prononce",
+     "lemma": "se prononcer",
+     "pos": "v.",
+     "zh": "发音"
+    },
+    {
+     "w": "LV2",
+     "lemma": "LV2",
+     "pos": "n.f.",
+     "zh": "第二外语"
+    }
+   ],
+   "i": 47
+  },
+  {
+   "start": 244.76,
+   "end": 249.56,
+   "fr": "Et ils ont une formule petit-déjeuner. Avec mon copain, on adore prendre des petits-déjeuners à Paris.",
+   "zh": "他们有一个早餐套餐。我和我男朋友都喜欢在巴黎吃早餐。",
+   "words": [
+    {
+     "w": "formule",
+     "lemma": "formule",
+     "pos": "n.f.",
+     "zh": "套餐，方案"
+    }
+   ],
+   "i": 48
+  },
+  {
+   "start": 249.56,
+   "end": 258.84,
+   "fr": "Soit on va chez Ladurée, soit on va chez Bacha. Et je pense que maintenant, on va aller là aussi parce que le petit-déjeuner est à 18 €.",
+   "zh": "要么我们去Ladurée，要么去Bacha。我想现在我们也会去那里了，因为早餐只要18欧元。",
+   "words": [],
+   "i": 49
+  },
+  {
+   "start": 258.84,
+   "end": 266.56,
+   "fr": "Et à 18 €, vous avez donc un jus d'orange pressé, une boisson chaude et trois viennoiseries sur le plateau qui vous est présenté.",
+   "zh": "18欧元，你就可以享用一杯鲜榨橙汁、一杯热饮和三份糕点，放在托盘上呈给你。",
+   "words": [
+    {
+     "w": "jus d'orange pressé",
+     "lemma": "jus d'orange pressé",
+     "pos": "n.m.",
+     "zh": "鲜榨橙汁"
+    },
+    {
+     "w": "boisson chaude",
+     "lemma": "boisson chaude",
+     "pos": "n.f.",
+     "zh": "热饮"
+    },
+    {
+     "w": "viennoiseries",
+     "lemma": "viennoiserie",
+     "pos": "n.f.",
+     "zh": "法式甜酥面包"
+    }
+   ],
+   "i": 50
+  },
+  {
+   "start": 266.56,
+   "end": 270.36,
+   "fr": "Donc, très sympa ! C'est vrai que quand on sort, on ne pense pas trop à se faire des petits déj'. Souvent, on se fait des déjeuners, des dîners au restaurant.",
+   "zh": "所以，非常棒！确实，当我们出门时，不太会想到去吃早餐。通常，我们会在餐厅吃午餐、晚餐。",
+   "words": [
+    {
+     "w": "petits déj'",
+     "lemma": "petit-déjeuner",
+     "pos": "n.m.",
+     "zh": "早餐（口语缩写）"
+    },
+    {
+     "w": "déjeuner",
+     "lemma": "déjeuner",
+     "pos": "n.m.",
+     "zh": "午餐"
+    },
+    {
+     "w": "dîner",
+     "lemma": "dîner",
+     "pos": "n.m.",
+     "zh": "晚餐"
+    }
+   ],
+   "i": 51
+  },
+  {
+   "start": 270.36,
+   "end": 276.16,
+   "fr": "Mais en fait, les petits-déjeuners, je trouve ça hyper sympa comme sortie.",
+   "zh": "但实际上，我觉得吃早餐作为一种外出活动，超级棒。",
+   "words": [
+    {
+     "w": "hyper sympa",
+     "lemma": "hyper sympa",
+     "pos": "loc.",
+     "zh": "超级棒的，非常好的"
+    },
+    {
+     "w": "sortie",
+     "lemma": "sortie",
+     "pos": "n.f.",
+     "zh": "外出活动"
+    }
+   ],
+   "i": 52
+  },
+  {
+   "start": 276.16,
+   "end": 279.0,
+   "fr": "Bah là, ce matin, j'étais avec une copine, c'était très chouette.",
+   "zh": "嗯，今天早上，我和一个朋友在一起，非常愉快。",
+   "words": [
+    {
+     "w": "chouette",
+     "lemma": "chouette",
+     "pos": "adj.",
+     "zh": "棒的，愉快的"
+    }
+   ],
+   "i": 53
+  },
+  {
+   "start": 279.0,
+   "end": 286.16,
+   "fr": "Et l'univers, si vous aimez le cinéma, c'est génial parce qu'on voit les anciennes bobines de film, notamment d'« Un homme et une femme ».",
+   "zh": "而且这里的氛围，如果你喜欢电影，那简直太棒了，因为可以看到旧的电影胶片，特别是《一个男人和一个女人》的。",
+   "words": [
+    {
+     "w": "univers",
+     "lemma": "univers",
+     "pos": "n.m.",
+     "zh": "氛围，世界"
+    },
+    {
+     "w": "génial",
+     "lemma": "génial",
+     "pos": "adj.",
+     "zh": "棒极了的"
+    },
+    {
+     "w": "bobines de film",
+     "lemma": "bobine de film",
+     "pos": "n.f.",
+     "zh": "电影胶片"
+    }
+   ],
+   "i": 54
+  },
+  {
+   "start": 286.16,
+   "end": 292.24,
+   "fr": "Euh, en fait, c'est toute la collection de Claude Lelouch pour son amour pour le cinéma.",
+   "zh": "呃，其实，这是克洛德·勒鲁什所有收藏，体现了他对电影的热爱。",
+   "words": [
+    {
+     "w": "collection",
+     "lemma": "collection",
+     "pos": "n.f.",
+     "zh": "收藏品"
+    },
+    {
+     "w": "amour pour",
+     "lemma": "amour pour",
+     "pos": "loc.",
+     "zh": "对...的热爱"
+    }
+   ],
+   "i": 55
+  },
+  {
+   "start": 292.24,
+   "end": 295.48,
+   "fr": "Il y a une collection de caméras vintage. Enfin, c'est très très chouette.",
+   "zh": "那里有一系列复古相机。总之，非常非常棒。",
+   "words": [
+    {
+     "w": "vintage",
+     "lemma": "vintage",
+     "pos": "adj.",
+     "zh": "复古的，经典的"
+    }
+   ],
+   "i": 56
+  },
+  {
+   "start": 295.48,
+   "end": 297.68,
+   "fr": "Et l'endroit est très sympa. J'ai été invitée.",
+   "zh": "而且这个地方非常不错。我受邀来的。",
+   "words": [
+    {
+     "w": "sympa",
+     "lemma": "sympa",
+     "pos": "adj.",
+     "zh": "友好的，不错的"
+    },
+    {
+     "w": "invitée",
+     "lemma": "inviter",
+     "pos": "v.",
+     "zh": "被邀请的（阴性）"
+    }
+   ],
+   "i": 57
+  },
+  {
+   "start": 297.68,
+   "end": 306.28,
+   "fr": "En fait, ce qui se passe, c'est que souvent, il y a des agences de presse qui représentent, bah, des restaurants notamment, qui veulent faire de la pub",
+   "zh": "实际上，通常会有一些新闻机构，它们代表着，嗯，特别是那些想要做广告的餐厅，",
+   "words": [
+    {
+     "w": "représentent",
+     "lemma": "représenter",
+     "pos": "v.",
+     "zh": "代表"
+    },
+    {
+     "w": "faire de la pub",
+     "lemma": "faire de la pub",
+     "pos": "loc.",
+     "zh": "做广告"
+    }
+   ],
+   "i": 58
+  },
+  {
+   "start": 306.28,
+   "end": 311.16,
+   "fr": "et ils invitent souvent des créateurs de contenu, des influenceurs pour qu'on essaie les restaurants.",
+   "zh": "它们经常邀请内容创作者、网红来试吃餐厅。",
+   "words": [
+    {
+     "w": "créateurs de contenu",
+     "lemma": "créateur de contenu",
+     "pos": "n.m.",
+     "zh": "内容创作者"
+    },
+    {
+     "w": "influenceurs",
+     "lemma": "influenceur",
+     "pos": "n.m.",
+     "zh": "网红，影响者"
+    },
+    {
+     "w": "essaie",
+     "lemma": "essayer",
+     "pos": "v.",
+     "zh": "尝试，试用"
+    }
+   ],
+   "i": 59
+  },
+  {
+   "start": 311.16,
+   "end": 315.6,
+   "fr": "Donc, on est invitées et si ça nous plaît, on peut en parler à notre communauté.",
+   "zh": "所以，我们受邀而来，如果喜欢，就可以向我们的社群推荐。",
+   "words": [
+    {
+     "w": "communauté",
+     "lemma": "communauté",
+     "pos": "n.f.",
+     "zh": "社群，社区"
+    }
+   ],
+   "i": 60
+  },
+  {
+   "start": 315.6,
+   "end": 318.44,
+   "fr": "Donc voilà, moi c'est vrai que c'est quelque chose qui m'a plu. Je n'ai pas été payée pour y aller.",
+   "zh": "所以，这就是了，我确实很喜欢。我不是收钱去的。",
+   "words": [
+    {
+     "w": "plu",
+     "lemma": "plaire",
+     "pos": "v.",
+     "zh": "喜欢，中意"
+    },
+    {
+     "w": "payée",
+     "lemma": "payer",
+     "pos": "v.",
+     "zh": "被支付的，收钱的（阴性）"
+    }
+   ],
+   "i": 61
+  },
+  {
+   "start": 318.44,
+   "end": 323.6,
+   "fr": "Je vous dis juste que voilà, j'ai été invitée et j'ai trouvé ça très sympa.",
+   "zh": "我只是告诉你们，我受邀去了，觉得非常不错。",
+   "words": [],
+   "i": 62
+  },
+  {
+   "start": 323.6,
+   "end": 327.08,
+   "fr": "Et d'ailleurs, je pense que je vais y aller de mon propre gré là-bas.",
+   "zh": "而且，我想我以后会自愿去那里的。",
+   "words": [
+    {
+     "w": "d'ailleurs",
+     "lemma": "d'ailleurs",
+     "pos": "adv.",
+     "zh": "而且，此外"
+    },
+    {
+     "w": "de mon propre gré",
+     "lemma": "de son propre gré",
+     "pos": "loc.",
+     "zh": "自愿地，主动地"
+    }
+   ],
+   "i": 63
+  },
+  {
+   "start": 327.08,
+   "end": 333.24,
+   "fr": "Ce soir, je retrouve encore Alexia. On va voir la pièce de théâtre « Big Mother » au Théâtre des Béliers.",
+   "zh": "今晚，我还要和Alexia见面。我们要去Béliers剧院看话剧《Big Mother》。",
+   "words": [
+    {
+     "w": "retrouve",
+     "lemma": "retrouver",
+     "pos": "v.",
+     "zh": "再次见到，与...会合"
+    },
+    {
+     "w": "pièce de théâtre",
+     "lemma": "pièce de théâtre",
+     "pos": "n.f.",
+     "zh": "话剧，戏剧"
+    },
+    {
+     "w": "Théâtre",
+     "lemma": "théâtre",
+     "pos": "n.m.",
+     "zh": "剧院"
+    }
+   ],
+   "i": 64
+  },
+  {
+   "start": 333.24,
+   "end": 336.52,
+   "fr": "Il paraît que ce théâtre est génial. On m'a recommandé toutes les pièces.",
+   "zh": "据说这个剧院很棒。他们向我推荐了所有的剧目。",
+   "words": [
+    {
+     "w": "Il paraît que",
+     "lemma": "il paraît que",
+     "pos": "loc.",
+     "zh": "据说，听起来"
+    },
+    {
+     "w": "recommandé",
+     "lemma": "recommander",
+     "pos": "v.",
+     "zh": "推荐"
+    }
+   ],
+   "i": 65
+  },
+  {
+   "start": 336.52,
+   "end": 341.48,
+   "fr": "Je crois qu'il y en a une qui s'appelle « Le Goût de la framboise » et une autre, je ne me souviens plus du tout du nom, mais en tout cas, il...",
+   "zh": "我记得其中一部叫《覆盆子的味道》，另一部我完全不记得名字了，但总之，它...",
+   "words": [
+    {
+     "w": "framboise",
+     "lemma": "framboise",
+     "pos": "n.f.",
+     "zh": "覆盆子"
+    },
+    {
+     "w": "en tout cas",
+     "lemma": "en tout cas",
+     "pos": "loc.",
+     "zh": "无论如何，总之"
+    }
+   ],
+   "i": 66
+  },
+  {
+   "start": 341.48,
+   "end": 346.72,
+   "fr": "Il paraît qu'elles sont toutes bien. Donc j'ai dit à Alexia : « Vas-y, qu'est-ce qui te tente le plus ? » Et donc elle a choisi...",
+   "zh": "据说它们都很好。所以我对亚历克西娅说：“去吧，你最想尝试什么？” 于是她选择了...",
+   "words": [
+    {
+     "w": "vas-y",
+     "lemma": "vas-y",
+     "pos": "loc.",
+     "zh": "去吧，加油"
+    }
+   ],
+   "i": 67
+  },
+  {
+   "start": 346.72,
+   "end": 353.7,
+   "fr": "« Big Mother ». Elle est trop mignonne, elle m'a invitée, elle a pris les places. Donc on se fait vraiment une journée entre girls.",
+   "zh": "《大母亲》。她太可爱了，她邀请了我，买了票。所以我们真的度过了一个女生日。",
+   "words": [
+    {
+     "w": "mignonne",
+     "lemma": "mignon",
+     "pos": "adj.",
+     "zh": "可爱的"
+    },
+    {
+     "w": "entre girls",
+     "lemma": "entre girls",
+     "pos": "loc.",
+     "zh": "女生之间"
+    }
+   ],
+   "i": 68
+  },
+  {
+   "start": 353.7,
+   "end": 355.72,
+   "fr": "[Musique]",
+   "zh": "[音乐]",
+   "words": [],
+   "i": 69
+  },
+  {
+   "start": 360.04,
+   "end": 365.52,
+   "fr": "Mission du matin : ne pas avoir trop une sale tronche. Je suis explosée.",
+   "zh": "早晨的任务：不要看起来太糟糕。我累坏了。",
+   "words": [
+    {
+     "w": "sale tronche",
+     "lemma": "sale tronche",
+     "pos": "loc.",
+     "zh": "糟糕的脸色，丑脸"
+    },
+    {
+     "w": "explosée",
+     "lemma": "explosé",
+     "pos": "adj.",
+     "zh": "累坏了的"
+    }
+   ],
+   "i": 70
+  },
+  {
+   "start": 365.52,
+   "end": 371.2,
+   "fr": "Alors hier, j'étais au théâtre, c'était très bien, franchement, avec Alexia. On a adoré...",
+   "zh": "所以昨天，我和亚历克西娅去剧院了，说实话，非常棒。我们非常喜欢...",
+   "words": [
+    {
+     "w": "franchement",
+     "lemma": "franchement",
+     "pos": "adv.",
+     "zh": "说实话，坦率地"
+    }
+   ],
+   "i": 71
+  },
+  {
+   "start": 371.2,
+   "end": 375.4,
+   "fr": "...la pièce « Big Mother ». En fait, j'ai été voir la pièce « Denny » au Théâtre de Paris.",
+   "zh": "...《大母亲》这部剧。实际上，我去巴黎剧院看了《丹尼》这部剧。",
+   "words": [
+    {
+     "w": "pièce",
+     "lemma": "pièce",
+     "pos": "n.f.",
+     "zh": "戏剧，剧本"
+    },
+    {
+     "w": "en fait",
+     "lemma": "en fait",
+     "pos": "loc.",
+     "zh": "实际上"
+    }
+   ],
+   "i": 72
+  },
+  {
+   "start": 375.4,
+   "end": 379.88,
+   "fr": "C'est la directrice com qui m'avait invitée parce que c'est une abonnée de longue date. Elle m'avait dit :",
+   "zh": "是公关总监邀请我的，因为她是很久以前的订阅者了。她对我说：",
+   "words": [
+    {
+     "w": "directrice com",
+     "lemma": "directrice com",
+     "pos": "n.f.",
+     "zh": "公关总监"
+    },
+    {
+     "w": "abonnée",
+     "lemma": "abonné",
+     "pos": "n.f.",
+     "zh": "订阅者，会员"
+    },
+    {
+     "w": "de longue date",
+     "lemma": "de longue date",
+     "pos": "loc.",
+     "zh": "长期以来，很久以前"
+    }
+   ],
+   "i": 73
+  },
+  {
+   "start": 379.88,
+   "end": 382.32,
+   "fr": "« Oh, j'ai vu que tu avais été... j'ai vu que tu avais travaillé pour les Molières.",
+   "zh": "“哦，我看到你曾... 我看到你曾为莫里哀奖工作过。",
+   "words": [
+    {
+     "w": "les Molières",
+     "lemma": "les Molières",
+     "pos": "n.m.pl.",
+     "zh": "莫里哀奖（法国戏剧奖项）"
+    }
+   ],
+   "i": 74
+  },
+  {
+   "start": 382.32,
+   "end": 387.6,
+   "fr": "Écoute, ça me ferait plaisir de t'inviter. J'ai adoré cette pièce,",
+   "zh": "听着，我很乐意邀请你。我非常喜欢这部剧，",
+   "words": [],
+   "i": 75
+  },
+  {
+   "start": 387.6,
+   "end": 389.0,
+   "fr": "c'est important que tu la voies. » C'était génial. Et après, je l'avais remerciée.",
+   "zh": "你去看很重要。” 太棒了。之后，我感谢了她。",
+   "words": [
+    {
+     "w": "génial",
+     "lemma": "génial",
+     "pos": "adj.",
+     "zh": "棒极了的"
+    }
+   ],
+   "i": 76
+  },
+  {
+   "start": 389.0,
+   "end": 393.76,
+   "fr": "Elle m'a dit : « Ah bah, je te conseille aussi toutes les pièces du Théâtre des Béliers. Malheureusement, je travaille...",
+   "zh": "她对我说：“啊，我向你推荐贝利耶剧院的所有剧目。不幸的是，我不在那里工作，",
+   "words": [
+    {
+     "w": "malheureusement",
+     "lemma": "malheureusement",
+     "pos": "adv.",
+     "zh": "不幸地"
+    }
+   ],
+   "i": 77
+  },
+  {
+   "start": 393.76,
+   "end": 395.12,
+   "fr": "...pas là-bas, donc je ne peux pas t'inviter.",
+   "zh": "所以我不能邀请你。",
+   "words": [],
+   "i": 78
+  },
+  {
+   "start": 395.12,
+   "end": 401.24,
+   "fr": "Mais vraiment tu vas adorer. Donc avec Alexia, on a réservé nos places pour le...",
+   "zh": "但你真的会喜欢。所以和亚历克西娅，我们预订了...",
+   "words": [
+    {
+     "w": "adorer",
+     "lemma": "adorer",
+     "pos": "v.",
+     "zh": "非常喜欢"
+    }
+   ],
+   "i": 79
+  },
+  {
+   "start": 401.24,
+   "end": 404.08,
+   "fr": "...Théâtre des Béliers. C'était incroyable.",
+   "zh": "...贝利耶剧院的票。太棒了。",
+   "words": [
+    {
+     "w": "incroyable",
+     "lemma": "incroyable",
+     "pos": "adj.",
+     "zh": "令人难以置信的，棒极了的"
+    }
+   ],
+   "i": 80
+  },
+  {
+   "start": 404.08,
+   "end": 413.0,
+   "fr": "On a adoré. En fait, c'est un thriller politique sur une campagne présidentielle. Donc, c'est très actuel et ça montre les magouilles du milieu.",
+   "zh": "我们非常喜欢。实际上，这是一部关于总统竞选的政治惊悚片。所以，它非常贴近现实，揭示了圈子里的猫腻。",
+   "words": [
+    {
+     "w": "thriller politique",
+     "lemma": "thriller politique",
+     "pos": "n.m.",
+     "zh": "政治惊悚片"
+    },
+    {
+     "w": "campagne présidentielle",
+     "lemma": "campagne présidentielle",
+     "pos": "n.f.",
+     "zh": "总统竞选"
+    },
+    {
+     "w": "magouilles",
+     "lemma": "magouille",
+     "pos": "n.f.pl.",
+     "zh": "阴谋诡计，猫腻"
+    }
+   ],
+   "i": 81
+  },
+  {
+   "start": 413.0,
+   "end": 416.88,
+   "fr": "La mise en scène était incroyable. Vraiment, ils sont trop doués.",
+   "zh": "舞台布景令人难以置信。他们真的太有才华了。",
+   "words": [
+    {
+     "w": "mise en scène",
+     "lemma": "mise en scène",
+     "pos": "loc.",
+     "zh": "舞台布景，导演"
+    },
+    {
+     "w": "doués",
+     "lemma": "doué",
+     "pos": "adj.",
+     "zh": "有天赋的，有才华的"
+    }
+   ],
+   "i": 82
+  },
+  {
+   "start": 416.88,
+   "end": 420.16,
+   "fr": "De toute façon, pour que quelqu'un du milieu du théâtre, c'est-à-dire qui s'y connaissent bien,",
+   "zh": "无论如何，对于剧院圈子里的人，也就是说，那些非常了解的人，",
+   "words": [
+    {
+     "w": "de toute façon",
+     "lemma": "de toute façon",
+     "pos": "loc.",
+     "zh": "无论如何，反正"
+    },
+    {
+     "w": "milieu du théâtre",
+     "lemma": "milieu du théâtre",
+     "pos": "loc.",
+     "zh": "戏剧界"
+    },
+    {
+     "w": "s'y connaissent bien",
+     "lemma": "s'y connaître bien",
+     "pos": "loc.",
+     "zh": "精通，了解"
+    }
+   ],
+   "i": 83
+  },
+  {
+   "start": 420.16,
+   "end": 422.68,
+   "fr": "qui aille voir plein de pièces me dit : « Ah, je te conseille...",
+   "zh": "如果他们看了很多剧目后对我说：“啊，我建议你...",
+   "words": [
+    {
+     "w": "conseille",
+     "lemma": "conseiller",
+     "pos": "v.",
+     "zh": "建议"
+    }
+   ],
+   "i": 84
+  },
+  {
+   "start": 422.68,
+   "end": 426.4,
+   "fr": "...d'aller voir ça, c'est génial. Même si j'y travaille pas, c'est que c'est bien...",
+   "zh": "...去看那个，太棒了。即使我不在那里工作，那也一定是好的...",
+   "words": [
+    {
+     "w": "génial",
+     "lemma": "génial",
+     "pos": "adj.",
+     "zh": "棒极了的"
+    }
+   ],
+   "i": 85
+  },
+  {
+   "start": 426.4,
+   "end": 429.48,
+   "fr": "...et je n'ai pas du tout été déçu. »",
+   "zh": "...而且我一点也没有失望。”",
+   "words": [
+    {
+     "w": "pas du tout",
+     "lemma": "pas du tout",
+     "pos": "loc.",
+     "zh": "一点也不"
+    },
+    {
+     "w": "déçu",
+     "lemma": "déçu",
+     "pos": "adj.",
+     "zh": "失望的"
+    }
+   ],
+   "i": 86
+  },
+  {
+   "start": 429.48,
+   "end": 433.68,
+   "fr": "Donc à tel point qu'avec Alexia, on y retourne dimanche pour aller voir cette fois-ci...",
+   "zh": "所以，我和亚历克西娅周日会再去，这次去看...",
+   "words": [
+    {
+     "w": "y retourne",
+     "lemma": "y retourner",
+     "pos": "loc.",
+     "zh": "再回去"
+    },
+    {
+     "w": "cette fois-ci",
+     "lemma": "cette fois-ci",
+     "pos": "loc.",
+     "zh": "这次"
+    }
+   ],
+   "i": 87
+  },
+  {
+   "start": 433.68,
+   "end": 436.32,
+   "fr": "...la pièce qui s'appelle « Le Goût de la framboise ».",
+   "zh": "...一部叫做《覆盆子的味道》的剧。",
+   "words": [
+    {
+     "w": "pièce",
+     "lemma": "pièce",
+     "pos": "n.f.",
+     "zh": "戏剧，剧本"
+    },
+    {
+     "w": "framboise",
+     "lemma": "framboise",
+     "pos": "n.f.",
+     "zh": "覆盆子"
+    }
+   ],
+   "i": 88
+  },
+  {
+   "start": 436.32,
+   "end": 437.68,
+   "fr": "J'ai une copine qui est allée le voir et qui m'a dit que c'était génial.",
+   "zh": "我有个朋友去看过，她告诉我那很棒。",
+   "words": [
+    {
+     "w": "copine",
+     "lemma": "copine",
+     "pos": "n.f.",
+     "zh": "朋友，女友"
+    },
+    {
+     "w": "génial",
+     "lemma": "génial",
+     "pos": "adj.",
+     "zh": "棒极了的"
+    }
+   ],
+   "i": 89
+  },
+  {
+   "start": 437.68,
+   "end": 440.6,
+   "fr": "Mettre un petit peu de blush parce que là, on dirait que je suis morte.",
+   "zh": "涂一点腮红，因为现在我看起来像死了一样。",
+   "words": [
+    {
+     "w": "blush",
+     "lemma": "blush",
+     "pos": "n.m.",
+     "zh": "腮红"
+    },
+    {
+     "w": "on dirait que",
+     "lemma": "on dirait que",
+     "pos": "loc.",
+     "zh": "看起来好像"
+    }
+   ],
+   "i": 90
+  },
+  {
+   "start": 440.6,
+   "end": 443.2,
+   "fr": "Et donc, pourquoi euh... je suis aussi fatiguée ?",
+   "zh": "那么，为什么我这么累呢？",
+   "words": [
+    {
+     "w": "fatiguée",
+     "lemma": "fatigué",
+     "pos": "adj.",
+     "zh": "疲惫的"
+    }
+   ],
+   "i": 91
+  },
+  {
+   "start": 443.2,
+   "end": 445.56,
+   "fr": "Ce n'est pas du tout le théâtre. Non, non, parce que je suis rentrée à 21h hier chez moi.",
+   "zh": "根本不是因为剧院。不，不，因为我昨天晚上9点就回家了。",
+   "words": [
+    {
+     "w": "pas du tout",
+     "lemma": "pas du tout",
+     "pos": "loc.",
+     "zh": "一点也不"
+    }
+   ],
+   "i": 92
+  },
+  {
+   "start": 445.56,
+   "end": 449.92,
+   "fr": "C'est qu'Olga a été malade toute la nuit et donc toute la nuit...",
+   "zh": "是奥尔加生病了一整夜，所以一整夜...",
+   "words": [
+    {
+     "w": "malade",
+     "lemma": "malade",
+     "pos": "adj.",
+     "zh": "生病的"
+    },
+    {
+     "w": "toute la nuit",
+     "lemma": "toute la nuit",
+     "pos": "loc.",
+     "zh": "整夜"
+    }
+   ],
+   "i": 93
+  },
+  {
+   "start": 449.92,
+   "end": 453.92,
+   "fr": "...il a fallu sortir pour qu'elle fasse ses besoins. [Soupir]",
+   "zh": "...都得带她出去大小便。 [叹气]",
+   "words": [
+    {
+     "w": "il a fallu",
+     "lemma": "il falloir",
+     "pos": "loc.",
+     "zh": "必须，需要"
+    },
+    {
+     "w": "fasse ses besoins",
+     "lemma": "faire ses besoins",
+     "pos": "loc.",
+     "zh": "大小便"
+    }
+   ],
+   "i": 94
+  },
+  {
+   "start": 453.92,
+   "end": 459.16,
+   "fr": "Elle est trop mignonne en revanche parce que, en fait, elle me communique dès qu'elle a besoin de sortir. Elle se met...",
+   "zh": "不过她太可爱了，因为实际上，她一想出去就会告诉我。她会走到我面前...",
+   "words": [
+    {
+     "w": "en revanche",
+     "lemma": "en revanche",
+     "pos": "loc.",
+     "zh": "相反，然而"
+    }
+   ],
+   "i": 95
+  },
+  {
+   "start": 459.16,
+   "end": 463.0,
+   "fr": "...devant moi, elle fait : « Voilà », elle me parle.",
+   "zh": "...我面前，她会说：“好了”，她会跟我说话。",
+   "words": [],
+   "i": 96
+  },
+  {
+   "start": 463.0,
+   "end": 464.92,
+   "fr": "Donc ça, c'est bien parce qu'elle me prévient. Parfois, j'étais trop...",
+   "zh": "所以这很好，因为她会提醒我。有时我太...",
+   "words": [
+    {
+     "w": "prévient",
+     "lemma": "prévenir",
+     "pos": "v.",
+     "zh": "提醒，预先告知"
+    }
+   ],
+   "i": 97
+  },
+  {
+   "start": 464.92,
+   "end": 468.52,
+   "fr": "...fatiguée, je lui dis : « Regarde, je te mets du sopalin partout. Vas-y, fais-la.",
+   "zh": "...累了，我对她说：“看，我给你到处铺上吸水纸。去吧，就在这儿解决。",
+   "words": [
+    {
+     "w": "fatiguée",
+     "lemma": "fatigué",
+     "pos": "adj.",
+     "zh": "疲惫的"
+    },
+    {
+     "w": "sopalin",
+     "lemma": "sopalin",
+     "pos": "n.m.",
+     "zh": "厨房纸巾"
+    },
+    {
+     "w": "vas-y",
+     "lemma": "vas-y",
+     "pos": "loc.",
+     "zh": "去吧，加油"
+    }
+   ],
+   "i": 98
+  },
+  {
+   "start": 468.52,
+   "end": 473.92,
+   "fr": "Maman, elle a trop besoin de dormir, mais elle ne le fait pas. »",
+   "zh": "妈妈太需要睡觉了，但她不肯。”",
+   "words": [
+    {
+     "w": "besoin de",
+     "lemma": "avoir besoin de",
+     "pos": "loc.",
+     "zh": "需要"
+    }
+   ],
+   "i": 99
+  },
+  {
+   "start": 473.92,
+   "end": 475.2,
+   "fr": "Donc en fait, quand elle était petite, je ne lui ai jamais mis de...",
+   "zh": "所以实际上，当她还小的时候，我从来没有给她铺过...",
+   "words": [
+    {
+     "w": "en fait",
+     "lemma": "en fait",
+     "pos": "loc.",
+     "zh": "实际上"
+    }
+   ],
+   "i": 100
+  },
+  {
+   "start": 475.2,
+   "end": 479.08,
+   "fr": "...vous savez, de papier au sol pour qu'elle fasse ses besoins.",
+   "zh": "...你知道的，那种在地上让她大小便的纸。",
+   "words": [
+    {
+     "w": "fasse ses besoins",
+     "lemma": "faire ses besoins",
+     "pos": "loc.",
+     "zh": "大小便"
+    }
+   ],
+   "i": 101
+  },
+  {
+   "start": 479.08,
+   "end": 481.8,
+   "fr": "On m'a toujours dit que ce n'était pas bien parce que sinon, après, elle continuait.",
+   "zh": "人们总是告诉我那样不好，因为否则之后她会一直那样做。",
+   "words": [
+    {
+     "w": "sinon",
+     "lemma": "sinon",
+     "pos": "adv.",
+     "zh": "否则"
+    }
+   ],
+   "i": 102
+  },
+  {
+   "start": 481.8,
+   "end": 485.64,
+   "fr": "Mais en fait, bah, c'est un truc que je regrette un peu de ne pas avoir fait parce que ça m'aurait bien arrangé...",
+   "zh": "但实际上，我有点后悔没有那样做，因为那样会很方便我...",
+   "words": [
+    {
+     "w": "regrette",
+     "lemma": "regretter",
+     "pos": "v.",
+     "zh": "后悔"
+    },
+    {
+     "w": "arrangé",
+     "lemma": "arranger",
+     "pos": "v.",
+     "zh": "安排，方便"
+    },
+    {
+     "w": "en fait",
+     "lemma": "en fait",
+     "pos": "loc.",
+     "zh": "实际上"
+    }
+   ],
+   "i": 103
+  },
+  {
+   "start": 485.64,
+   "end": 491.52,
+   "fr": "...en fait, dans les moments où elle est malade, de mettre un papier par terre plutôt que...",
+   "zh": "...实际上，在她生病的时候，把纸铺在地上，而不是...",
+   "words": [
+    {
+     "w": "malade",
+     "lemma": "malade",
+     "pos": "adj.",
+     "zh": "生病的"
+    },
+    {
+     "w": "plutôt que",
+     "lemma": "plutôt que",
+     "pos": "loc.",
+     "zh": "而不是"
+    }
+   ],
+   "i": 104
+  },
+  {
+   "start": 491.52,
+   "end": 495.32,
+   "fr": "...de sortir, en fait, toutes les heures et de ne pas avoir de nuit, quoi. Je préfère...",
+   "zh": "...实际上每小时都出去，然后就没法睡觉了。我宁愿...",
+   "words": [
+    {
+     "w": "toutes les heures",
+     "lemma": "toutes les heures",
+     "pos": "loc.",
+     "zh": "每小时"
+    },
+    {
+     "w": "avoir de nuit",
+     "lemma": "avoir de nuit",
+     "pos": "loc.",
+     "zh": "睡觉，有夜晚休息"
+    }
+   ],
+   "i": 105
+  },
+  {
+   "start": 495.32,
+   "end": 498.44,
+   "fr": "...nettoyer le lendemain que...",
+   "zh": "...第二天打扫，而不是...",
+   "words": [
+    {
+     "w": "le lendemain",
+     "lemma": "le lendemain",
+     "pos": "loc.",
+     "zh": "第二天"
+    }
+   ],
+   "i": 106
+  },
+  {
+   "start": 498.44,
+   "end": 501.12,
+   "fr": "Passer une nuit pareille parce qu'au final, ma journée, je pense qu'elle va être très compliquée.",
+   "zh": "度过这样一个夜晚，因为最终，我的一天，我想会非常复杂。",
+   "words": [
+    {
+     "w": "pareille",
+     "lemma": "pareil",
+     "pos": "adj.",
+     "zh": "类似的，这样的"
+    },
+    {
+     "w": "au final",
+     "lemma": "au final",
+     "pos": "loc.",
+     "zh": "最终，结果"
+    },
+    {
+     "w": "compliquée",
+     "lemma": "compliqué",
+     "pos": "adj.",
+     "zh": "复杂的，困难的"
+    }
+   ],
+   "i": 107
+  },
+  {
+   "start": 501.12,
+   "end": 506.12,
+   "fr": "Et alors ce matin, heureusement, j'ai un rendez-vous qui ne me demande pas trop de concentration.",
+   "zh": "所以今天早上，幸运的是，我有一个不需要我太多注意力的约会。",
+   "words": [
+    {
+     "w": "heureusement",
+     "lemma": "heureusement",
+     "pos": "adv.",
+     "zh": "幸运地，幸好"
+    },
+    {
+     "w": "rendez-vous",
+     "lemma": "rendez-vous",
+     "pos": "n.m.",
+     "zh": "约会，会面"
+    },
+    {
+     "w": "concentration",
+     "lemma": "concentration",
+     "pos": "n.f.",
+     "zh": "专注，集中"
+    }
+   ],
+   "i": 108
+  },
+  {
+   "start": 506.12,
+   "end": 507.84,
+   "fr": "Je vais me refaire les ongles.",
+   "zh": "我要去做指甲。",
+   "words": [
+    {
+     "w": "me refaire les ongles",
+     "lemma": "se refaire les ongles",
+     "pos": "loc.",
+     "zh": "重新做指甲，美甲"
+    }
+   ],
+   "i": 109
+  },
+  {
+   "start": 507.84,
+   "end": 512.28,
+   "fr": "Mais en fait, je préfère un truc punchy parce que, tu sais, quand tu te fais les ongles, tu es là et tu t'endors, quoi.",
+   "zh": "但实际上，我更喜欢一些有活力的事情，因为你知道，当你做指甲的时候，你就在那里，然后就睡着了。",
+   "words": [
+    {
+     "w": "punchy",
+     "lemma": "punchy",
+     "pos": "adj.",
+     "zh": "有活力的，有冲击力的"
+    },
+    {
+     "w": "t'endors",
+     "lemma": "s'endormir",
+     "pos": "v.",
+     "zh": "睡着，入睡"
+    }
+   ],
+   "i": 110
+  },
+  {
+   "start": 512.28,
+   "end": 513.4,
+   "fr": "C'est comme quand tu vas chez le coiffeur.",
+   "zh": "这就像你去理发店一样。",
+   "words": [
+    {
+     "w": "coiffeur",
+     "lemma": "coiffeur",
+     "pos": "n.m.",
+     "zh": "理发师"
+    }
+   ],
+   "i": 111
+  },
+  {
+   "start": 513.4,
+   "end": 516.16,
+   "fr": "C'est le genre de truc, je le fais parce que faut le faire.",
+   "zh": "这种事情，我做是因为必须做。",
+   "words": [
+    {
+     "w": "faut le faire",
+     "lemma": "falloir le faire",
+     "pos": "loc.",
+     "zh": "必须做，有必要做"
+    }
+   ],
+   "i": 112
+  },
+  {
+   "start": 516.16,
+   "end": 522.24,
+   "fr": "Mais moi, ça ne me fait pas du bien de rester comme ça sans rien faire pendant deux heures.",
+   "zh": "但对我来说，像这样什么都不做地待上两个小时，对我没有好处。",
+   "words": [],
+   "i": 113
+  },
+  {
+   "start": 522.24,
+   "end": 524.76,
+   "fr": "Au contraire, là, j'ai plutôt envie d'être active qu'inactive.",
+   "zh": "相反，我现在更想保持活跃而不是不活跃。",
+   "words": [
+    {
+     "w": "Au contraire",
+     "lemma": "au contraire",
+     "pos": "loc.",
+     "zh": "相反地"
+    },
+    {
+     "w": "active",
+     "lemma": "actif",
+     "pos": "adj.",
+     "zh": "活跃的，积极的"
+    },
+    {
+     "w": "inactive",
+     "lemma": "inactif",
+     "pos": "adj.",
+     "zh": "不活跃的，不积极的"
+    }
+   ],
+   "i": 114
+  },
+  {
+   "start": 524.76,
+   "end": 526.8,
+   "fr": "Je dors sur place.",
+   "zh": "我就地睡着了。",
+   "words": [
+    {
+     "w": "sur place",
+     "lemma": "sur place",
+     "pos": "loc.",
+     "zh": "就地，当场"
+    }
+   ],
+   "i": 115
+  },
+  {
+   "start": 526.8,
+   "end": 528.2,
+   "fr": "Je ne sais pas si je me maquille les yeux.",
+   "zh": "我不知道我是否要化眼妆。",
+   "words": [
+    {
+     "w": "me maquille les yeux",
+     "lemma": "se maquiller les yeux",
+     "pos": "loc.",
+     "zh": "化眼妆"
+    }
+   ],
+   "i": 116
+  },
+  {
+   "start": 528.2,
+   "end": 532.84,
+   "fr": "Avant d'y aller, faut que j'envoie une vidéo pour le travail et que j'en poste une autre.",
+   "zh": "在去之前，我得发一个工作视频，再发另一个。",
+   "words": [
+    {
+     "w": "poste",
+     "lemma": "poster",
+     "pos": "v.",
+     "zh": "发布，张贴"
+    }
+   ],
+   "i": 117
+  },
+  {
+   "start": 532.84,
+   "end": 534.64,
+   "fr": "En fait, j'ai tout fait hier.",
+   "zh": "实际上，我昨天都做完了。",
+   "words": [
+    {
+     "w": "En fait",
+     "lemma": "en fait",
+     "pos": "loc.",
+     "zh": "实际上，事实上"
+    }
+   ],
+   "i": 118
+  },
+  {
+   "start": 534.64,
+   "end": 538.32,
+   "fr": "Comme je savais que ce matin, j'allais être mobilisée pour me faire les ongles.",
+   "zh": "因为我知道今天早上，我会被占用时间去做指甲。",
+   "words": [
+    {
+     "w": "mobilisée",
+     "lemma": "mobilisé",
+     "pos": "adj.",
+     "zh": "被动员的，被占用的"
+    }
+   ],
+   "i": 119
+  },
+  {
+   "start": 538.32,
+   "end": 542.12,
+   "fr": "Non mais ça prend du temps, ces trucs-là, hein.",
+   "zh": "不，这些事情很费时间，你知道的。",
+   "words": [
+    {
+     "w": "prend du temps",
+     "lemma": "prendre du temps",
+     "pos": "loc.",
+     "zh": "耗费时间"
+    }
+   ],
+   "i": 120
+  },
+  {
+   "start": 542.12,
+   "end": 546.6,
+   "fr": "En tout, comptes l'heure de transport, le temps que ça se passe, tu en as pour trois heures, quoi.",
+   "zh": "总的来说，算上交通时间，以及事情进行的时间，你得花上三个小时呢。",
+   "words": [
+    {
+     "w": "En tout",
+     "lemma": "en tout",
+     "pos": "loc.",
+     "zh": "总共，总计"
+    },
+    {
+     "w": "comptes",
+     "lemma": "compter",
+     "pos": "v.",
+     "zh": "计算，算上"
+    },
+    {
+     "w": "en as pour",
+     "lemma": "en avoir pour",
+     "pos": "loc.",
+     "zh": "花费（时间/金钱）"
+    }
+   ],
+   "i": 121
+  },
+  {
+   "start": 546.6,
+   "end": 547.64,
+   "fr": "Ça, c'est pareil.",
+   "zh": "这，也是一样。",
+   "words": [
+    {
+     "w": "pareil",
+     "lemma": "pareil",
+     "pos": "adj.",
+     "zh": "相同的，一样的"
+    }
+   ],
+   "i": 122
+  },
+  {
+   "start": 547.64,
+   "end": 549.08,
+   "fr": "J'en ai marre de prendre le métro à chaque fois.",
+   "zh": "我每次都受够了坐地铁。",
+   "words": [
+    {
+     "w": "en ai marre de",
+     "lemma": "en avoir marre de",
+     "pos": "loc.",
+     "zh": "受够了，厌倦了"
+    }
+   ],
+   "i": 123
+  },
+  {
+   "start": 549.08,
+   "end": 551.08,
+   "fr": "C'est une heure.",
+   "zh": "这要一个小时。",
+   "words": [],
+   "i": 124
+  },
+  {
+   "start": 551.08,
+   "end": 553.16,
+   "fr": "Je n'y crois pas trop à ces trucs-là.",
+   "zh": "我对这些事情不太相信。",
+   "words": [
+    {
+     "w": "y crois",
+     "lemma": "y croire",
+     "pos": "loc.",
+     "zh": "相信（某事）"
+    }
+   ],
+   "i": 125
+  },
+  {
+   "start": 553.16,
+   "end": 557.04,
+   "fr": "Alors je suis tellement à côté de la plaque que je veux bien y croire.",
+   "zh": "所以我现在完全不在状态，以至于我都愿意相信了。",
+   "words": [
+    {
+     "w": "à côté de la plaque",
+     "lemma": "à côté de la plaque",
+     "pos": "loc.",
+     "zh": "不在状态，离题"
+    }
+   ],
+   "i": 126
+  },
+  {
+   "start": 557.04,
+   "end": 559.84,
+   "fr": "Bref, du coup, je disais, comme je savais que ce matin, j'allais être mobilisée,",
+   "zh": "总之，所以，我刚才说，因为我知道今天早上我会被占用时间，",
+   "words": [
+    {
+     "w": "Bref",
+     "lemma": "bref",
+     "pos": "adv.",
+     "zh": "简而言之，总之"
+    },
+    {
+     "w": "du coup",
+     "lemma": "du coup",
+     "pos": "loc.",
+     "zh": "于是，结果"
+    }
+   ],
+   "i": 127
+  },
+  {
+   "start": 559.84,
+   "end": 566.16,
+   "fr": "J'ai bossé hier après-midi, comme ça, je peux tout envoyer ce matin et on verra le résultat.",
+   "zh": "我昨天下午工作了，这样我今天早上就可以把所有东西都发出去，然后我们再看结果。",
+   "words": [
+    {
+     "w": "bossé",
+     "lemma": "bosser",
+     "pos": "v.",
+     "zh": "工作，学习（familier）"
+    },
+    {
+     "w": "comme ça",
+     "lemma": "comme ça",
+     "pos": "loc.",
+     "zh": "这样，如此"
+    }
+   ],
+   "i": 128
+  },
+  {
+   "start": 566.16,
+   "end": 567.36,
+   "fr": "Je vais laisser mes cheveux naturels.",
+   "zh": "我打算让我的头发保持自然状态。",
+   "words": [
+    {
+     "w": "naturels",
+     "lemma": "naturel",
+     "pos": "adj.",
+     "zh": "自然的"
+    }
+   ],
+   "i": 129
+  },
+  {
+   "start": 567.36,
+   "end": 570.48,
+   "fr": "Je n'ai pas la force de me coiffer et je ne vais pas me faire les yeux, ils sont déjà trop défoncés.",
+   "zh": "我没有力气做发型，也不打算化眼妆了，我的眼睛已经太疲惫了。",
+   "words": [
+    {
+     "w": "me coiffer",
+     "lemma": "se coiffer",
+     "pos": "loc.",
+     "zh": "做发型，梳头"
+    },
+    {
+     "w": "défoncés",
+     "lemma": "défoncé",
+     "pos": "adj.",
+     "zh": "疲惫不堪的，憔悴的（familier）"
+    }
+   ],
+   "i": 130
+  },
+  {
+   "start": 570.48,
+   "end": 573.13,
+   "fr": "Allez, c'est parti !",
+   "zh": "好了，开始吧！",
+   "words": [
+    {
+     "w": "c'est parti",
+     "lemma": "c'est parti",
+     "pos": "loc.",
+     "zh": "开始了，走吧"
+    }
+   ],
+   "i": 131
+  },
+  {
+   "start": 573.13,
+   "end": 579.2,
+   "fr": "[Musique]",
+   "zh": "[音乐]",
+   "words": [],
+   "i": 132
+  },
+  {
+   "start": 579.2,
+   "end": 597.42,
+   "fr": "[Musique]",
+   "zh": "[音乐]",
+   "words": [],
+   "i": 133
+  },
+  {
+   "start": 606.96,
+   "end": 609.52,
+   "fr": "Quand je vous dis, la journée est dure.",
+   "zh": "我跟你们说，这一天真难熬。",
+   "words": [
+    {
+     "w": "dure",
+     "lemma": "dur",
+     "pos": "adj.",
+     "zh": "艰难的，辛苦的"
+    }
+   ],
+   "i": 134
+  },
+  {
+   "start": 609.52,
+   "end": 612.28,
+   "fr": "Là, je viens de recevoir le colis de mon agence.",
+   "zh": "这不，我刚收到了我经纪公司的包裹。",
+   "words": [
+    {
+     "w": "colis",
+     "lemma": "colis",
+     "pos": "n.m.",
+     "zh": "包裹"
+    },
+    {
+     "w": "agence",
+     "lemma": "agence",
+     "pos": "n.f.",
+     "zh": "机构，公司"
+    }
+   ],
+   "i": 135
+  },
+  {
+   "start": 612.28,
+   "end": 614.32,
+   "fr": "J'ai reçu le livre La Vague.",
+   "zh": "我收到了《浪潮》这本书。",
+   "words": [],
+   "i": 136
+  },
+  {
+   "start": 614.32,
+   "end": 621.6,
+   "fr": "C'est Pockets qui me l'ont envoyé parce que l'autre jour, je voulais absolument montrer le film à mon chéri.",
+   "zh": "是Pockets寄给我的，因为前几天，我特别想把那部电影给我男朋友看。",
+   "words": [
+    {
+     "w": "absolument",
+     "lemma": "absolument",
+     "pos": "adv.",
+     "zh": "绝对地，一定要"
+    },
+    {
+     "w": "chéri",
+     "lemma": "chéri",
+     "pos": "n.m./n.f.",
+     "zh": "亲爱的，宝贝"
+    }
+   ],
+   "i": 137
+  },
+  {
+   "start": 621.6,
+   "end": 623.88,
+   "fr": "Je l'avais déjà vu il y a dix ans et j'en ai parlé en story.",
+   "zh": "我十年前就看过了，还在故事里提到了它。",
+   "words": [
+    {
+     "w": "story",
+     "lemma": "story",
+     "pos": "n.f.",
+     "zh": "故事（这里指Instagram story）"
+    }
+   ],
+   "i": 138
+  },
+  {
+   "start": 623.88,
+   "end": 626.16,
+   "fr": "Et en fait, apparemment, c'est un livre.",
+   "zh": "而实际上，它竟然是一本书。",
+   "words": [
+    {
+     "w": "apparemment",
+     "lemma": "apparemment",
+     "pos": "adv.",
+     "zh": "显然，看来"
+    }
+   ],
+   "i": 139
+  },
+  {
+   "start": 626.16,
+   "end": 628.48,
+   "fr": "Donc j'ai hâte de lire le livre.",
+   "zh": "所以我迫不及待想读这本书。",
+   "words": [
+    {
+     "w": "ai hâte de",
+     "lemma": "avoir hâte de",
+     "pos": "loc.",
+     "zh": "迫不及待地想"
+    }
+   ],
+   "i": 140
+  },
+  {
+   "start": 628.48,
+   "end": 631.08,
+   "fr": "Et d'ailleurs, on va le lire dans le club de lecture, je crois, en février.",
+   "zh": "而且，我记得我们二月份会在读书俱乐部读它。",
+   "words": [
+    {
+     "w": "d'ailleurs",
+     "lemma": "d'ailleurs",
+     "pos": "adv.",
+     "zh": "而且，顺便说一下"
+    },
+    {
+     "w": "club de lecture",
+     "lemma": "club de lecture",
+     "pos": "n.m.",
+     "zh": "读书俱乐部"
+    }
+   ],
+   "i": 141
+  },
+  {
+   "start": 631.08,
+   "end": 633.76,
+   "fr": "Je n'ai pas encore totalement fixé la date, mais ils m'ont envoyé le livre.",
+   "zh": "我还没有完全确定日期，但他们已经把书寄给我了。",
+   "words": [
+    {
+     "w": "fixé la date",
+     "lemma": "fixer la date",
+     "pos": "loc.",
+     "zh": "确定日期"
+    }
+   ],
+   "i": 142
+  },
+  {
+   "start": 633.76,
+   "end": 636.84,
+   "fr": "C'est trop sympa.",
+   "zh": "这太好了。",
+   "words": [
+    {
+     "w": "sympa",
+     "lemma": "sympa",
+     "pos": "adj.",
+     "zh": "友好的，好的（familier）"
+    }
+   ],
+   "i": 143
+  },
+  {
+   "start": 636.84,
+   "end": 640.08,
+   "fr": "J'allais l'acheter en librairie.",
+   "zh": "我本来打算去书店买的。",
+   "words": [
+    {
+     "w": "librairie",
+     "lemma": "librairie",
+     "pos": "n.f.",
+     "zh": "书店"
+    }
+   ],
+   "i": 144
+  },
+  {
+   "start": 640.08,
+   "end": 643.8,
+   "fr": "Et ça, c'est Lexon.",
+   "zh": "而这个，是Lexon。",
+   "words": [],
+   "i": 145
+  },
+  {
+   "start": 643.8,
+   "end": 649.36,
+   "fr": "Alors en plus, vous savez, je suis cliente de chez eux parce que j'ai ma petite radio dans ma salle de bain.",
+   "zh": "而且你们知道，我是他们的顾客，因为我浴室里有一台小收音机。",
+   "words": [
+    {
+     "w": "cliente",
+     "lemma": "client",
+     "pos": "n.f.",
+     "zh": "顾客，客户"
+    },
+    {
+     "w": "salle de bain",
+     "lemma": "salle de bain",
+     "pos": "n.f.",
+     "zh": "浴室"
+    }
+   ],
+   "i": 146
+  },
+  {
+   "start": 649.36,
+   "end": 650.92,
+   "fr": "Que j'utilise tout le temps.",
+   "zh": "我一直都在用它。",
+   "words": [
+    {
+     "w": "tout le temps",
+     "lemma": "tout le temps",
+     "pos": "loc.",
+     "zh": "一直，总是"
+    }
+   ],
+   "i": 147
+  },
+  {
+   "start": 650.92,
+   "end": 653.28,
+   "fr": "Et la radio que j'ai achetée à Alexia parce que, quand elle est venue à la maison garder Olga,",
+   "zh": "还有我给艾莉西亚买的收音机，因为她来我家照看奥尔加的时候，",
+   "words": [
+    {
+     "w": "garder",
+     "lemma": "garder",
+     "pos": "v.",
+     "zh": "照看，照料"
+    }
+   ],
+   "i": 148
+  },
+  {
+   "start": 653.28,
+   "end": 655.68,
+   "fr": "elle m'a dit : « Mais Soline, ta radio, elle est trop bien, je veux la même. »",
+   "zh": "她对我说：“索琳，你的收音机太棒了，我也想要一个。”",
+   "words": [
+    {
+     "w": "trop bien",
+     "lemma": "trop bien",
+     "pos": "loc.",
+     "zh": "太棒了，很好（familier）"
+    }
+   ],
+   "i": 149
+  },
+  {
+   "start": 655.68,
+   "end": 660.72,
+   "fr": "Si tu veux, on a des petites lampes et en fait, c'est les petites lampes LED comme ça.",
+   "zh": "如果你想看，我们有一些小灯，实际上，就是这种LED小灯。",
+   "words": [
+    {
+     "w": "lampes",
+     "lemma": "lampe",
+     "pos": "n.f.",
+     "zh": "灯"
+    },
+    {
+     "w": "LED",
+     "lemma": "LED",
+     "pos": "n.f.",
+     "zh": "LED（发光二极管）"
+    }
+   ],
+   "i": 150
+  },
+  {
+   "start": 660.72,
+   "end": 664.04,
+   "fr": "Attendez, est-ce qu'il y a assez de batterie ?",
+   "zh": "等等，电池够吗？",
+   "words": [
+    {
+     "w": "batterie",
+     "lemma": "batterie",
+     "pos": "n.f.",
+     "zh": "电池"
+    }
+   ],
+   "i": 151
+  },
+  {
+   "start": 664.04,
+   "end": 666.08,
+   "fr": "Non, faut que je la charge. J'avais très...",
+   "zh": "不，我得充电。我本来很...",
+   "words": [
+    {
+     "w": "charge",
+     "lemma": "charger",
+     "pos": "v.",
+     "zh": "充电"
+    }
+   ],
+   "i": 152
+  },
+  {
+   "start": 666.08,
+   "end": 671.0,
+   "fr": "Envie de prendre ça. Voilà, elle est en train de charger.",
+   "zh": "想买这个。看，它正在充电。",
+   "words": [
+    {
+     "w": "en train de",
+     "lemma": "être en train de",
+     "pos": "loc.",
+     "zh": "正在做某事"
+    },
+    {
+     "w": "charger",
+     "lemma": "charger",
+     "pos": "v.",
+     "zh": "充电"
+    }
+   ],
+   "i": 153
+  },
+  {
+   "start": 671.0,
+   "end": 674.64,
+   "fr": "J'avais trop envie d'avoir une lampe comme ça pour mettre dans ma salle de bain.",
+   "zh": "我太想有这样一盏灯放在我的浴室里了。",
+   "words": [
+    {
+     "w": "lampe",
+     "lemma": "lampe",
+     "pos": "n.f.",
+     "zh": "灯"
+    },
+    {
+     "w": "salle de bain",
+     "lemma": "salle de bain",
+     "pos": "n.f.",
+     "zh": "浴室"
+    }
+   ],
+   "i": 154
+  },
+  {
+   "start": 674.64,
+   "end": 677.16,
+   "fr": "Il y a des jours où j'ai un peu envie de me doucher à la bougie.",
+   "zh": "有些日子我有点想在烛光下洗澡。",
+   "words": [
+    {
+     "w": "bougie",
+     "lemma": "bougie",
+     "pos": "n.f.",
+     "zh": "蜡烛"
+    }
+   ],
+   "i": 155
+  },
+  {
+   "start": 677.16,
+   "end": 680.76,
+   "fr": "Sauf que ma bougie, enfin en fait, j'ai une grande salle de bain, donc elle est toute petite ma bougie, ça n'éclaire pas grand-chose.",
+   "zh": "只是我的蜡烛，其实我的浴室很大，所以我的蜡烛很小，照不亮什么。",
+   "words": [
+    {
+     "w": "sauf que",
+     "lemma": "sauf que",
+     "pos": "loc.",
+     "zh": "除了...之外，只是"
+    },
+    {
+     "w": "en fait",
+     "lemma": "en fait",
+     "pos": "loc.",
+     "zh": "事实上，其实"
+    }
+   ],
+   "i": 156
+  },
+  {
+   "start": 680.76,
+   "end": 683.68,
+   "fr": "Et je me suis dit : avoir une petite lampe comme ça, ce serait sympa.",
+   "zh": "于是我想：有这样一盏小灯，会很不错。",
+   "words": [
+    {
+     "w": "sympa",
+     "lemma": "sympa",
+     "pos": "adj.",
+     "zh": "友好的，不错的"
+    }
+   ],
+   "i": 157
+  },
+  {
+   "start": 683.68,
+   "end": 684.84,
+   "fr": "Et donc, ils m'ont proposé de choisir parmi leurs lampes.",
+   "zh": "所以，他们提议我从他们的灯具中选择。",
+   "words": [
+    {
+     "w": "choisir",
+     "lemma": "choisir",
+     "pos": "v.",
+     "zh": "选择"
+    },
+    {
+     "w": "parmi",
+     "lemma": "parmi",
+     "pos": "prep.",
+     "zh": "在...之中"
+    }
+   ],
+   "i": 158
+  },
+  {
+   "start": 684.84,
+   "end": 686.08,
+   "fr": "Et en fait, ils ont ça.",
+   "zh": "而实际上，他们有这个。",
+   "words": [],
+   "i": 159
+  },
+  {
+   "start": 686.08,
+   "end": 688.52,
+   "fr": "Et c'est vrai que Lexon, si vous voulez, c'est beaucoup les lampes que l'on voit dans les restaurants.",
+   "zh": "确实，Lexon，如果你想知道，很多餐厅里看到的灯都是它家的。",
+   "words": [
+    {
+     "w": "restaurant",
+     "lemma": "restaurant",
+     "pos": "n.m.",
+     "zh": "餐厅"
+    }
+   ],
+   "i": 160
+  },
+  {
+   "start": 688.52,
+   "end": 691.52,
+   "fr": "Vous savez, les petites lampes individuelles là.",
+   "zh": "就是那种，你知道的，小小的独立台灯。",
+   "words": [
+    {
+     "w": "individuelles",
+     "lemma": "individuel",
+     "pos": "adj.",
+     "zh": "单独的，个体的"
+    }
+   ],
+   "i": 161
+  },
+  {
+   "start": 691.52,
+   "end": 696.28,
+   "fr": "Bon, je vais attendre que ça charge et ce soir, je vais me doucher avec.",
+   "zh": "好吧，我等它充好电，今晚就用它洗澡。",
+   "words": [
+    {
+     "w": "attendre que",
+     "lemma": "attendre que",
+     "pos": "loc.",
+     "zh": "等待...发生"
+    }
+   ],
+   "i": 162
+  },
+  {
+   "start": 696.28,
+   "end": 699.88,
+   "fr": "Je vais aller voir en cuisine ce qui se passe parce que je suis en train de me faire mes carottes.",
+   "zh": "我要去厨房看看怎么回事，因为我正在做我的胡萝卜。",
+   "words": [
+    {
+     "w": "cuisine",
+     "lemma": "cuisine",
+     "pos": "n.f.",
+     "zh": "厨房"
+    },
+    {
+     "w": "carottes",
+     "lemma": "carotte",
+     "pos": "n.f.",
+     "zh": "胡萝卜"
+    }
+   ],
+   "i": 163
+  },
+  {
+   "start": 699.88,
+   "end": 707.08,
+   "fr": "Je suis en train de finir le frigo là. Vraiment, il me reste presque plus rien.",
+   "zh": "我正在清空冰箱。真的，几乎什么都不剩了。",
+   "words": [
+    {
+     "w": "finir",
+     "lemma": "finir",
+     "pos": "v.",
+     "zh": "结束，用完"
+    },
+    {
+     "w": "frigo",
+     "lemma": "frigo",
+     "pos": "n.m.",
+     "zh": "冰箱 (familier)"
+    },
+    {
+     "w": "presque plus rien",
+     "lemma": "presque plus rien",
+     "pos": "loc.",
+     "zh": "几乎什么都没有了"
+    }
+   ],
+   "i": 164
+  },
+  {
+   "start": 707.08,
+   "end": 710.12,
+   "fr": "J'ai refait ma commande Grand Frais. Je la reçois demain.",
+   "zh": "我重新下了Grand Frais的订单。我明天会收到。",
+   "words": [
+    {
+     "w": "refait",
+     "lemma": "refaire",
+     "pos": "v.",
+     "zh": "重做，重新下订单"
+    },
+    {
+     "w": "commande",
+     "lemma": "commande",
+     "pos": "n.f.",
+     "zh": "订单"
+    },
+    {
+     "w": "reçois",
+     "lemma": "recevoir",
+     "pos": "v.",
+     "zh": "收到"
+    }
+   ],
+   "i": 165
+  },
+  {
+   "start": 710.12,
+   "end": 712.52,
+   "fr": "C'est pas prêt.",
+   "zh": "还没准备好。",
+   "words": [],
+   "i": 166
+  },
+  {
+   "start": 712.52,
+   "end": 713.8,
+   "fr": "Ça ne va pas beaucoup mieux, mon petit An.",
+   "zh": "我的小An，情况没有好转多少。",
+   "words": [],
+   "i": 167
+  },
+  {
+   "start": 713.8,
+   "end": 718.36,
+   "fr": "Tu vas manger les croquettes ? Vas-y, mange.",
+   "zh": "你要吃狗粮吗？去吧，吃吧。",
+   "words": [
+    {
+     "w": "croquettes",
+     "lemma": "croquette",
+     "pos": "n.f.pl.",
+     "zh": "狗粮，猫粮"
+    },
+    {
+     "w": "Vas-y",
+     "lemma": "vas-y",
+     "pos": "loc.",
+     "zh": "去吧，行了"
+    }
+   ],
+   "i": 168
+  },
+  {
+   "start": 718.36,
+   "end": 721.84,
+   "fr": "Tu veux un bisou ?",
+   "zh": "你想要一个亲亲吗？",
+   "words": [
+    {
+     "w": "bisou",
+     "lemma": "bisou",
+     "pos": "n.m.",
+     "zh": "亲吻 (familier)"
+    }
+   ],
+   "i": 169
+  },
+  {
+   "start": 721.84,
+   "end": 728.72,
+   "fr": "Oh, c'est Miss Câlin. Elle ne peut faire que des câlins, cette petite puce.",
+   "zh": "哦，这是拥抱小姐。这小家伙只会撒娇。",
+   "words": [
+    {
+     "w": "Câlin",
+     "lemma": "câlin",
+     "pos": "n.m.",
+     "zh": "拥抱，爱抚"
+    },
+    {
+     "w": "puce",
+     "lemma": "puce",
+     "pos": "n.f.",
+     "zh": "小家伙 (affectueux)"
+    }
+   ],
+   "i": 170
+  },
+  {
+   "start": 729.02,
+   "end": 736.36,
+   "fr": "Je m'appelle Carl.",
+   "zh": "我叫卡尔。",
+   "words": [],
+   "i": 171
+  },
+  {
+   "start": 736.36,
+   "end": 740.76,
+   "fr": "Oh là là ! Oh là là ! Maman, elle a eu un cadeau.",
+   "zh": "哎呀！哎呀！妈妈收到了一份礼物。",
+   "words": [
+    {
+     "w": "cadeau",
+     "lemma": "cadeau",
+     "pos": "n.m.",
+     "zh": "礼物"
+    }
+   ],
+   "i": 172
+  },
+  {
+   "start": 740.76,
+   "end": 744.0,
+   "fr": "Pourquoi on fait des cadeaux à maman comme ça ?",
+   "zh": "为什么这样给妈妈送礼物呢？",
+   "words": [],
+   "i": 173
+  },
+  {
+   "start": 744.0,
+   "end": 747.8,
+   "fr": "C'est un cadeau pour les chiens ? Non, je crois pas.",
+   "zh": "这是给狗狗的礼物吗？不，我不觉得。",
+   "words": [
+    {
+     "w": "crois",
+     "lemma": "croire",
+     "pos": "v.",
+     "zh": "相信，认为"
+    }
+   ],
+   "i": 174
+  },
+  {
+   "start": 748.0,
+   "end": 753.56,
+   "fr": "Bon, bon, Sandro m'ont prévenu que j'allais recevoir un cadeau ce matin.",
+   "zh": "嗯，嗯，Sandro告诉我今天早上我会收到一份礼物。",
+   "words": [
+    {
+     "w": "prévenu",
+     "lemma": "prévenir",
+     "pos": "v.",
+     "zh": "通知，告知"
+    },
+    {
+     "w": "recevoir",
+     "lemma": "recevoir",
+     "pos": "v.",
+     "zh": "收到"
+    }
+   ],
+   "i": 175
+  },
+  {
+   "start": 753.56,
+   "end": 754.96,
+   "fr": "Enfin, apparemment, deux cadeaux.",
+   "zh": "嗯，看来是两份礼物。",
+   "words": [
+    {
+     "w": "apparemment",
+     "lemma": "apparemment",
+     "pos": "adv.",
+     "zh": "显然，看来"
+    }
+   ],
+   "i": 176
+  },
+  {
+   "start": 754.96,
+   "end": 758.36,
+   "fr": "Il y en a un, je sais ce que c'est parce que j'ai choisi la couleur et la pointure.",
+   "zh": "其中一份我知道是什么，因为我选了颜色和尺码。",
+   "words": [
+    {
+     "w": "choisi",
+     "lemma": "choisir",
+     "pos": "v.",
+     "zh": "选择"
+    },
+    {
+     "w": "couleur",
+     "lemma": "couleur",
+     "pos": "n.f.",
+     "zh": "颜色"
+    },
+    {
+     "w": "pointure",
+     "lemma": "pointure",
+     "pos": "n.f.",
+     "zh": "鞋码"
+    }
+   ],
+   "i": 177
+  },
+  {
+   "start": 758.36,
+   "end": 760.08,
+   "fr": "Toi, tu es curieuse.",
+   "zh": "你呀，真好奇。",
+   "words": [
+    {
+     "w": "curieuse",
+     "lemma": "curieux",
+     "pos": "adj.",
+     "zh": "好奇的"
+    }
+   ],
+   "i": 178
+  },
+  {
+   "start": 760.08,
+   "end": 761.6,
+   "fr": "C'est pas pour toi.",
+   "zh": "这不是给你的。",
+   "words": [],
+   "i": 179
+  },
+  {
+   "start": 761.6,
+   "end": 765.68,
+   "fr": "Tu aimerais bien avoir les baskets, je vais leur dire.",
+   "zh": "你很想要那双运动鞋吧，我会告诉他们的。",
+   "words": [
+    {
+     "w": "aimerais bien",
+     "lemma": "aimer bien",
+     "pos": "loc.",
+     "zh": "很喜欢，很想要"
+    }
+   ],
+   "i": 180
+  },
+  {
+   "start": 765.68,
+   "end": 767.84,
+   "fr": "Regarde.",
+   "zh": "看。",
+   "words": [],
+   "i": 181
+  },
+  {
+   "start": 767.84,
+   "end": 774.76,
+   "fr": "Fait : « Allô Sandro, bonjour. Est-ce que vous pouvez faire des baskets jaunes pour Olga ? »",
+   "zh": "她说：“喂，Sandro，你好。你们能为Olga做黄色的运动鞋吗？”",
+   "words": [
+    {
+     "w": "faire",
+     "lemma": "faire",
+     "pos": "v.",
+     "zh": "做，制作"
+    },
+    {
+     "w": "jaunes",
+     "lemma": "jaune",
+     "pos": "adj.",
+     "zh": "黄色的"
+    }
+   ],
+   "i": 182
+  },
+  {
+   "start": 774.76,
+   "end": 777.4,
+   "fr": "D'accord.",
+   "zh": "好的。",
+   "words": [],
+   "i": 183
+  },
+  {
+   "start": 777.4,
+   "end": 782.76,
+   "fr": "D'accord, ils ont dit qu'on pouvait aller se faire voir, qu'ils ne feraient pas de baskets jaunes pour les chiens.",
+   "zh": "好吧，他们说我们可以滚蛋了，他们不会为狗狗做黄色运动鞋的。",
+   "words": [
+    {
+     "w": "ne feraient pas",
+     "lemma": "ne...pas",
+     "pos": "loc.",
+     "zh": "不"
+    }
+   ],
+   "i": 184
+  },
+  {
+   "start": 782.76,
+   "end": 785.4,
+   "fr": "Elle est tellement expressive.",
+   "zh": "她真是太有表现力了。",
+   "words": [
+    {
+     "w": "expressive",
+     "lemma": "expressif",
+     "pos": "adj.",
+     "zh": "有表现力的"
+    }
+   ],
+   "i": 185
+  },
+  {
+   "start": 785.4,
+   "end": 786.76,
+   "fr": "Regardez, elles sont trop belles.",
+   "zh": "看，它们太漂亮了。",
+   "words": [
+    {
+     "w": "belles",
+     "lemma": "beau",
+     "pos": "adj.",
+     "zh": "美丽的，漂亮的"
+    }
+   ],
+   "i": 186
+  },
+  {
+   "start": 786.76,
+   "end": 789.72,
+   "fr": "Il y a les deux lacets là.",
+   "zh": "那里有两根鞋带。",
+   "words": [
+    {
+     "w": "lacets",
+     "lemma": "lacet",
+     "pos": "n.m.",
+     "zh": "鞋带"
+    }
+   ],
+   "i": 187
+  },
+  {
+   "start": 789.72,
+   "end": 795.92,
+   "fr": "En fait, c'est les... en fait, depuis que New Balance et Miu Miu ont fait leur collab ensemble.",
+   "zh": "实际上，自从New Balance和Miu Miu一起合作以来，...",
+   "words": [
+    {
+     "w": "collab",
+     "lemma": "collab",
+     "pos": "n.f.",
+     "zh": "合作 (familier)"
+    },
+    {
+     "w": "ensemble",
+     "lemma": "ensemble",
+     "pos": "adv.",
+     "zh": "一起"
+    }
+   ],
+   "i": 188
+  },
+  {
+   "start": 795.92,
+   "end": 800.76,
+   "fr": "C'est vraiment la mode d'avoir deux lacets comme ça, et ça, j'aime beaucoup.",
+   "zh": "现在真的很流行有两根这样的鞋带，我非常喜欢。",
+   "words": [
+    {
+     "w": "mode",
+     "lemma": "mode",
+     "pos": "n.f.",
+     "zh": "时尚，潮流"
+    },
+    {
+     "w": "beaucoup",
+     "lemma": "beaucoup",
+     "pos": "adv.",
+     "zh": "非常，很多"
+    }
+   ],
+   "i": 189
+  },
+  {
+   "start": 800.76,
+   "end": 803.6,
+   "fr": "Alors, j'ai déjà des Steve Madden comme ça.",
+   "zh": "所以，我本来就有Steve Madden的这种鞋子。",
+   "words": [
+    {
+     "w": "déjà",
+     "lemma": "déjà",
+     "pos": "adv.",
+     "zh": "已经"
+    }
+   ],
+   "i": 190
+  },
+  {
+   "start": 803.6,
+   "end": 805.04,
+   "fr": "Et là, ils m'en ont proposé.",
+   "zh": "然后，他们就给我推荐了这种。",
+   "words": [
+    {
+     "w": "proposé",
+     "lemma": "proposer",
+     "pos": "v.",
+     "zh": "提议，推荐"
+    }
+   ],
+   "i": 191
+  },
+  {
+   "start": 805.04,
+   "end": 809.64,
+   "fr": "Alors, je crois qu'il y avait les jaunes, il y avait les roses et il y avait les bleus ciel.",
+   "zh": "嗯，我记得有黄色的，有粉色的，还有天蓝色的。",
+   "words": [
+    {
+     "w": "roses",
+     "lemma": "rose",
+     "pos": "adj.",
+     "zh": "粉色的"
+    },
+    {
+     "w": "bleus ciel",
+     "lemma": "bleu ciel",
+     "pos": "n.m.",
+     "zh": "天蓝色"
+    }
+   ],
+   "i": 192
+  },
+  {
+   "start": 809.64,
+   "end": 812.24,
+   "fr": "Après, je me suis dit : ça ne va pas aller avec grand-chose.",
+   "zh": "后来我想：它配什么都不太好看。",
+   "words": [
+    {
+     "w": "aller avec",
+     "lemma": "aller avec",
+     "pos": "loc.",
+     "zh": "搭配"
+    },
+    {
+     "w": "grand-chose",
+     "lemma": "grand-chose",
+     "pos": "n.m.",
+     "zh": "很多东西 (常用于否定句)"
+    }
+   ],
+   "i": 193
+  },
+  {
+   "start": 812.24,
+   "end": 818.88,
+   "fr": "Alors que les jaunes beurre avec un jean, je trouve ça vraiment trop mimi, même un pantalon blanc.",
+   "zh": "然而黄油色配牛仔裤，我觉得真的太可爱了，甚至配白色裤子也行。",
+   "words": [
+    {
+     "w": "jaunes beurre",
+     "lemma": "jaune beurre",
+     "pos": "n.m.",
+     "zh": "黄油色"
+    },
+    {
+     "w": "jean",
+     "lemma": "jean",
+     "pos": "n.m.",
+     "zh": "牛仔裤"
+    },
+    {
+     "w": "mimi",
+     "lemma": "mimi",
+     "pos": "adj.",
+     "zh": "可爱的 (familier)"
+    }
+   ],
+   "i": 194
+  },
+  {
+   "start": 818.88,
+   "end": 821.12,
+   "fr": "Donc voilà, je vais les essayer tout de suite pour vous dire si c'est confortable.",
+   "zh": "所以，我马上试穿一下，告诉你们是否舒服。",
+   "words": [
+    {
+     "w": "essayer",
+     "lemma": "essayer",
+     "pos": "v.",
+     "zh": "试穿"
+    },
+    {
+     "w": "tout de suite",
+     "lemma": "tout de suite",
+     "pos": "loc.",
+     "zh": "立刻，马上"
+    },
+    {
+     "w": "confortable",
+     "lemma": "confortable",
+     "pos": "adj.",
+     "zh": "舒适的"
+    }
+   ],
+   "i": 195
+  },
+  {
+   "start": 821.12,
+   "end": 822.03,
+   "fr": "Il faut souvent des belles chaussures, je trouve.",
+   "zh": "我觉得，常常需要漂亮的鞋子。",
+   "words": [
+    {
+     "w": "souvent",
+     "lemma": "souvent",
+     "pos": "adv.",
+     "zh": "经常"
+    },
+    {
+     "w": "chaussures",
+     "lemma": "chaussure",
+     "pos": "n.f.",
+     "zh": "鞋子"
+    }
+   ],
+   "i": 196
+  },
+  {
+   "start": 822.03,
+   "end": 824.2,
+   "fr": "Sandro, regardez,",
+   "zh": "Sandro，看，",
+   "words": [],
+   "i": 197
+  },
+  {
+   "start": 824.2,
+   "end": 825.68,
+   "fr": "Elles sont jolies.",
+   "zh": "它们很漂亮。",
+   "words": [
+    {
+     "w": "jolies",
+     "lemma": "joli",
+     "pos": "adj.",
+     "zh": "漂亮的"
+    }
+   ],
+   "i": 198
+  },
+  {
+   "start": 825.68,
+   "end": 829.0,
+   "fr": "J'aime bien.",
+   "zh": "我喜欢。",
+   "words": [],
+   "i": 199
+  },
+  {
+   "start": 829.24,
+   "end": 832.28,
+   "fr": "Tac. Voilà.",
+   "zh": "好的。就是这样。",
+   "words": [],
+   "i": 200
+  },
+  {
+   "start": 832.28,
+   "end": 835.28,
+   "fr": "Bon, les lacets traînent vraiment par terre.",
+   "zh": "嗯，鞋带真的拖到地上了。",
+   "words": [
+    {
+     "w": "lacets",
+     "lemma": "lacet",
+     "pos": "n.m.",
+     "zh": "鞋带"
+    },
+    {
+     "w": "traînent",
+     "lemma": "traîner",
+     "pos": "v.",
+     "zh": "拖着"
+    }
+   ],
+   "i": 201
+  },
+  {
+   "start": 835.28,
+   "end": 836.92,
+   "fr": "C'est un style. Mais moi, j'aime bien.",
+   "zh": "这是一种风格。但我挺喜欢的。",
+   "words": [],
+   "i": 202
+  },
+  {
+   "start": 836.92,
+   "end": 840.68,
+   "fr": "OK. Trop bien.",
+   "zh": "好的。太棒了。",
+   "words": [],
+   "i": 203
+  },
+  {
+   "start": 840.68,
+   "end": 843.56,
+   "fr": "Ols, tu n'es pas vitré là ? Regarde, regarde là là.",
+   "zh": "奥尔斯，你不是被玻璃罩住了吗？看，看这里。",
+   "words": [
+    {
+     "w": "vitré",
+     "lemma": "vitré",
+     "pos": "adj.",
+     "zh": "玻璃的，被玻璃罩住的"
+    }
+   ],
+   "i": 204
+  },
+  {
+   "start": 843.56,
+   "end": 846.32,
+   "fr": "Il y a une caméra ici.",
+   "zh": "这里有一台摄像机。",
+   "words": [
+    {
+     "w": "caméra",
+     "lemma": "caméra",
+     "pos": "n.f.",
+     "zh": "摄像机"
+    }
+   ],
+   "i": 205
+  },
+  {
+   "start": 846.32,
+   "end": 847.44,
+   "fr": "Oui. Non. Et ça, je ne sais pas du tout ce que c'est.",
+   "zh": "是的。不。这个，我完全不知道是什么。",
+   "words": [
+    {
+     "w": "du tout",
+     "lemma": "du tout",
+     "pos": "loc.",
+     "zh": "一点也不"
+    }
+   ],
+   "i": 206
+  },
+  {
+   "start": 847.44,
+   "end": 852.24,
+   "fr": "Ça, c'est un cadeau. Qu'est-ce qu'il y a là-dedans ?",
+   "zh": "这个，是一个礼物。里面有什么？",
+   "words": [
+    {
+     "w": "cadeau",
+     "lemma": "cadeau",
+     "pos": "n.m.",
+     "zh": "礼物"
+    }
+   ],
+   "i": 207
+  },
+  {
+   "start": 853.84,
+   "end": 857.4,
+   "fr": "Elle est trop curieuse. Elle me fait rire.",
+   "zh": "她太好奇了。她让我发笑。",
+   "words": [
+    {
+     "w": "curieuse",
+     "lemma": "curieux",
+     "pos": "adj.",
+     "zh": "好奇的"
+    }
+   ],
+   "i": 208
+  },
+  {
+   "start": 857.4,
+   "end": 860.8,
+   "fr": "Oh ! C'est une écharpe et c'est un bonnet. Oh ! Oh !",
+   "zh": "哦！这是一条围巾，这是一个帽子。哦！哦！",
+   "words": [
+    {
+     "w": "écharpe",
+     "lemma": "écharpe",
+     "pos": "n.f.",
+     "zh": "围巾"
+    },
+    {
+     "w": "bonnet",
+     "lemma": "bonnet",
+     "pos": "n.m.",
+     "zh": "帽子"
+    }
+   ],
+   "i": 209
+  },
+  {
+   "start": 860.8,
+   "end": 863.48,
+   "fr": "Ah non non.",
+   "zh": "啊，不不。",
+   "words": [],
+   "i": 210
+  },
+  {
+   "start": 863.48,
+   "end": 866.04,
+   "fr": "Alors toi, je te préviens, non, tu ne vas pas commencer à faire le...",
+   "zh": "那么你，我警告你，不，你别想开始做...",
+   "words": [
+    {
+     "w": "préviens",
+     "lemma": "prévenir",
+     "pos": "v.",
+     "zh": "警告"
+    }
+   ],
+   "i": 211
+  },
+  {
+   "start": 866.04,
+   "end": 868.32,
+   "fr": "Elle a une passion pour les bonnets, mais vraiment...",
+   "zh": "她对帽子情有独钟，但真的...",
+   "words": [
+    {
+     "w": "passion",
+     "lemma": "passion",
+     "pos": "n.f.",
+     "zh": "热情，爱好"
+    },
+    {
+     "w": "bonnets",
+     "lemma": "bonnet",
+     "pos": "n.m.",
+     "zh": "帽子"
+    }
+   ],
+   "i": 212
+  },
+  {
+   "start": 868.32,
+   "end": 872.44,
+   "fr": "Dès qu'elle me voit sortir mon bonnet, elle me le vole. Elle adore les bonnets.",
+   "zh": "只要她看到我拿出帽子，她就会偷走。她超爱帽子。",
+   "words": [
+    {
+     "w": "vole",
+     "lemma": "voler",
+     "pos": "v.",
+     "zh": "偷窃"
+    }
+   ],
+   "i": 213
+  },
+  {
+   "start": 872.44,
+   "end": 873.8,
+   "fr": "Il est beau.",
+   "zh": "它很漂亮。",
+   "words": [],
+   "i": 214
+  },
+  {
+   "start": 873.8,
+   "end": 879.16,
+   "fr": "Alors, j'en ai déjà un comme ça, un custeten. J'ai vraiment déjà la même couleur parce que vous savez, ça c'est ma couleur.",
+   "zh": "所以，我本来就有一个这样的，一个custeten。我真的已经有相同的颜色了，因为你们知道，这是我的颜色。",
+   "words": [],
+   "i": 215
+  },
+  {
+   "start": 879.16,
+   "end": 882.28,
+   "fr": "Mais merci beaucoup, Sandro. De toute façon, ça ne va pas manquer. Et ça, qu'est-ce que c'est ?",
+   "zh": "但非常感谢桑德罗。反正，这不会缺的。还有这个，这是什么？",
+   "words": [
+    {
+     "w": "de toute façon",
+     "lemma": "de toute façon",
+     "pos": "loc.",
+     "zh": "无论如何，反正"
+    }
+   ],
+   "i": 216
+  },
+  {
+   "start": 882.28,
+   "end": 887.16,
+   "fr": "Ah, c'est une écharpe, ouh là ! Ah ouais, je sais.",
+   "zh": "啊，这是一条围巾，哇！啊，我知道了。",
+   "words": [
+    {
+     "w": "écharpe",
+     "lemma": "écharpe",
+     "pos": "n.f.",
+     "zh": "围巾"
+    }
+   ],
+   "i": 217
+  },
+  {
+   "start": 887.16,
+   "end": 893.92,
+   "fr": "C'est une écharpe où tu peux mettre tes mains comme ça. Sauf que pour ça, il faut être grande et que moi, mes mains arrivent avant les poches.",
+   "zh": "这是一条你可以把手这样放进去的围巾。只不过，要用它得个子高，而我的手在口袋之前就到了。",
+   "words": [
+    {
+     "w": "poches",
+     "lemma": "poche",
+     "pos": "n.f.",
+     "zh": "口袋"
+    }
+   ],
+   "i": 218
+  },
+  {
+   "start": 893.92,
+   "end": 899.2,
+   "fr": "Je suis désolée pour le bruit derrière. C'est mon robot aspirateur qui est en train de tourner. Voilà.",
+   "zh": "很抱歉后面的噪音。那是我的扫地机器人正在工作。就是这样。",
+   "words": [
+    {
+     "w": "désolée",
+     "lemma": "désolé",
+     "pos": "adj.",
+     "zh": "抱歉的"
+    },
+    {
+     "w": "aspirateur",
+     "lemma": "aspirateur",
+     "pos": "n.m.",
+     "zh": "吸尘器"
+    }
+   ],
+   "i": 219
+  },
+  {
+   "start": 899.2,
+   "end": 901.6,
+   "fr": "Ah mais non, je suis bête.",
+   "zh": "啊，不，我真笨。",
+   "words": [
+    {
+     "w": "bête",
+     "lemma": "bête",
+     "pos": "adj.",
+     "zh": "笨的"
+    }
+   ],
+   "i": 220
+  },
+  {
+   "start": 901.6,
+   "end": 906.12,
+   "fr": "Le but d'une écharpe, c'est de faire un tour. Voilà. Et si tu fais un tour...",
+   "zh": "围巾的目的是绕一圈。就是这样。如果你绕一圈...",
+   "words": [
+    {
+     "w": "but",
+     "lemma": "but",
+     "pos": "n.m.",
+     "zh": "目的"
+    }
+   ],
+   "i": 221
+  },
+  {
+   "start": 906.12,
+   "end": 912.76,
+   "fr": "Ouh là, il est en train de lutter là, mon rock. Ça y est, ça rentre. Voilà.",
+   "zh": "哇，我的摇滚（机器人）正在挣扎。好了，它进去了。就是这样。",
+   "words": [
+    {
+     "w": "lutter",
+     "lemma": "lutter",
+     "pos": "v.",
+     "zh": "挣扎，奋斗"
+    }
+   ],
+   "i": 222
+  },
+  {
+   "start": 915.32,
+   "end": 917.36,
+   "fr": "Attention !",
+   "zh": "小心！",
+   "words": [],
+   "i": 223
+  },
+  {
+   "start": 917.36,
+   "end": 920.96,
+   "fr": "Non non, mon pacha !",
+   "zh": "不不，我的帕夏！",
+   "words": [
+    {
+     "w": "pacha",
+     "lemma": "pacha",
+     "pos": "n.m.",
+     "zh": "帕夏（土耳其高级官员头衔，此处可能指宠物或亲近的人）"
+    }
+   ],
+   "i": 224
+  },
+  {
+   "start": 920.96,
+   "end": 930.24,
+   "fr": "Non non non non ! Tu vas l'abîmer !",
+   "zh": "不不不不！你会把它弄坏的！",
+   "words": [
+    {
+     "w": "abîmer",
+     "lemma": "abîmer",
+     "pos": "v.",
+     "zh": "损坏"
+    }
+   ],
+   "i": 225
+  },
+  {
+   "start": 930.24,
+   "end": 932.56,
+   "fr": "Ah mais c'est pas possible, hein.",
+   "zh": "啊，但这不可能，是吧。",
+   "words": [],
+   "i": 226
+  },
+  {
+   "start": 932.56,
+   "end": 935.44,
+   "fr": "Je remets mes chaussons isotonnaires.",
+   "zh": "我穿上我的等渗拖鞋。",
+   "words": [
+    {
+     "w": "chaussons",
+     "lemma": "chausson",
+     "pos": "n.m.",
+     "zh": "拖鞋"
+    }
+   ],
+   "i": 227
+  },
+  {
+   "start": 935.44,
+   "end": 938.96,
+   "fr": "Mon comptable m'a envoyé les factures qu'il n'a pas trouvées, donc je dois lui envoyer ça.",
+   "zh": "我的会计师把那些他没找到的发票发给我了，所以我得把这个寄给他。",
+   "words": [
+    {
+     "w": "comptable",
+     "lemma": "comptable",
+     "pos": "n.m./n.f.",
+     "zh": "会计师"
+    },
+    {
+     "w": "factures",
+     "lemma": "facture",
+     "pos": "n.f.",
+     "zh": "发票"
+    }
+   ],
+   "i": 228
+  },
+  {
+   "start": 938.96,
+   "end": 942.88,
+   "fr": "Ça va, il n'y a pas grand-chose, ça devrait aller assez vite. Mais je m'occupe de ça.",
+   "zh": "没关系，没什么大事，应该会很快。但我会处理这件事。",
+   "words": [],
+   "i": 229
+  },
+  {
+   "start": 942.88,
+   "end": 945.76,
+   "fr": "Il faut que je l'appelle parce qu'il y a un truc, je ne comprends rien.",
+   "zh": "我得给他打电话，因为有件事我完全不明白。",
+   "words": [
+    {
+     "w": "truc",
+     "lemma": "truc",
+     "pos": "n.m.",
+     "zh": "东西，事情（口语）"
+    }
+   ],
+   "i": 230
+  },
+  {
+   "start": 945.76,
+   "end": 952.92,
+   "fr": "Et mon robot est en train de s'emmêler les par là. Il fait un bruit pas possible. Au boulot.",
+   "zh": "我的机器人正在那里缠绕。它发出巨大的噪音。开始工作吧。",
+   "words": [
+    {
+     "w": "s'emmêler",
+     "lemma": "s'emmêler",
+     "pos": "v.",
+     "zh": "缠绕，纠缠"
+    },
+    {
+     "w": "pas possible",
+     "lemma": "pas possible",
+     "pos": "loc.",
+     "zh": "不可能的，非常（口语）"
+    }
+   ],
+   "i": 231
+  },
+  {
+   "start": 953.69,
+   "end": 969.24,
+   "fr": "Tu cherches des idées pour me plaire.",
+   "zh": "你寻找着取悦我的主意。",
+   "words": [
+    {
+     "w": "plaire",
+     "lemma": "plaire",
+     "pos": "v.",
+     "zh": "取悦"
+    }
+   ],
+   "i": 232
+  },
+  {
+   "start": 969.24,
+   "end": 972.2,
+   "fr": "Tu sembles un peu perdu.",
+   "zh": "你似乎有点迷茫。",
+   "words": [
+    {
+     "w": "sembles",
+     "lemma": "sembler",
+     "pos": "v.",
+     "zh": "似乎"
+    }
+   ],
+   "i": 233
+  },
+  {
+   "start": 972.2,
+   "end": 976.64,
+   "fr": "Tu joues les temps de rouler, va en guerre.",
+   "zh": "你扮演着滚动的时光，去打仗吧。",
+   "words": [
+    {
+     "w": "guerre",
+     "lemma": "guerre",
+     "pos": "n.f.",
+     "zh": "战争"
+    }
+   ],
+   "i": 234
+  },
+  {
+   "start": 976.64,
+   "end": 979.6,
+   "fr": "Mais au fond, que veux-tu ?",
+   "zh": "但归根结底，你想要什么？",
+   "words": [
+    {
+     "w": "au fond",
+     "lemma": "au fond",
+     "pos": "loc.",
+     "zh": "归根结底，实际上"
+    }
+   ],
+   "i": 235
+  },
+  {
+   "start": 979.6,
+   "end": 984.0,
+   "fr": "Plus je t'ignore et plus tu t'entêtes.",
+   "zh": "我越是忽视你，你就越是固执。",
+   "words": [
+    {
+     "w": "ignore",
+     "lemma": "ignorer",
+     "pos": "v.",
+     "zh": "忽视"
+    },
+    {
+     "w": "t'entêtes",
+     "lemma": "s'entêter",
+     "pos": "v.",
+     "zh": "固执己见"
+    }
+   ],
+   "i": 236
+  },
+  {
+   "start": 984.0,
+   "end": 988.36,
+   "fr": "Comme un petit garçon, tu dis qu'il...",
+   "zh": "像个小男孩，你说他...",
+   "words": [],
+   "i": 237
+  },
+  {
+   "start": 988.36,
+   "end": 991.96,
+   "fr": "Comme nous sommes vendredi, qu'il est déjà 15h30 et que la vidéo doit sortir à 18h...",
+   "zh": "因为今天是星期五，已经下午3点半了，而且视频必须在晚上6点发布...",
+   "words": [
+    {
+     "w": "vendredi",
+     "lemma": "vendredi",
+     "pos": "n.m.",
+     "zh": "星期五"
+    },
+    {
+     "w": "sortir",
+     "lemma": "sortir",
+     "pos": "v.",
+     "zh": "发布，出来"
+    }
+   ],
+   "i": 238
+  },
+  {
+   "start": 991.96,
+   "end": 994.56,
+   "fr": "Je m'y suis encore bien prise cette semaine-là. Oh là là là là !",
+   "zh": "我这周又搞砸了。哦，天哪！",
+   "words": [
+    {
+     "w": "prise",
+     "lemma": "prendre",
+     "pos": "v.",
+     "zh": "处理，安排（这里指时间安排）"
+    },
+    {
+     "w": "semaine-là",
+     "lemma": "semaine",
+     "pos": "n.f.",
+     "zh": "那一周"
+    }
+   ],
+   "i": 239
+  },
+  {
+   "start": 994.56,
+   "end": 999.44,
+   "fr": "Ça y est, il faut que je reprenne mes bonnes habitudes d'avoir deux vidéos d'avance, que je me pose bien.",
+   "zh": "好了，我得重新养成好习惯，提前准备好两段视频，让我能好好放松一下。",
+   "words": [
+    {
+     "w": "habitudes",
+     "lemma": "habitude",
+     "pos": "n.f.",
+     "zh": "习惯"
+    },
+    {
+     "w": "d'avance",
+     "lemma": "d'avance",
+     "pos": "loc.",
+     "zh": "提前"
+    }
+   ],
+   "i": 240
+  },
+  {
+   "start": 999.44,
+   "end": 1003.76,
+   "fr": "Mais j'avais quand même envie de vous sortir une vidéo parce que j'ai envie d'être régulière.",
+   "zh": "但我还是想给你们发布一个视频，因为我想保持规律。",
+   "words": [
+    {
+     "w": "régulière",
+     "lemma": "régulier",
+     "pos": "adj.",
+     "zh": "规律的，定期的"
+    }
+   ],
+   "i": 241
+  },
+  {
+   "start": 1003.76,
+   "end": 1008.48,
+   "fr": "J'ai envie que ce soit notre rendez-vous et que même si la vidéo n'est pas très chiée.",
+   "zh": "我希望这是我们的约定，即使视频做得不怎么样。",
+   "words": [
+    {
+     "w": "rendez-vous",
+     "lemma": "rendez-vous",
+     "pos": "n.m.",
+     "zh": "约会，约定"
+    },
+    {
+     "w": "chiée",
+     "lemma": "chier",
+     "pos": "v.",
+     "zh": "（粗俗）做得差劲的"
+    }
+   ],
+   "i": 242
+  },
+  {
+   "start": 1008.48,
+   "end": 1010.44,
+   "fr": "Bah, ça me fait quand même plaisir qu'on se retrouve.",
+   "zh": "嗯，能和大家见面我还是很开心。",
+   "words": [
+    {
+     "w": "plaisir",
+     "lemma": "plaisir",
+     "pos": "n.m.",
+     "zh": "乐趣，高兴"
+    },
+    {
+     "w": "se retrouve",
+     "lemma": "se retrouver",
+     "pos": "v.",
+     "zh": "再次见面"
+    }
+   ],
+   "i": 243
+  },
+  {
+   "start": 1010.44,
+   "end": 1011.96,
+   "fr": "Merci d'être là toujours au rendez-vous.",
+   "zh": "谢谢大家一直都在。",
+   "words": [
+    {
+     "w": "rendez-vous",
+     "lemma": "rendez-vous",
+     "pos": "n.m.",
+     "zh": "约会，约定"
+    }
+   ],
+   "i": 244
+  },
+  {
+   "start": 1011.96,
+   "end": 1015.28,
+   "fr": "N'hésitez pas toujours à me mettre un petit cœur en commentaire comme ça je sais...",
+   "zh": "请随时在评论里给我点个小心心，这样我就知道...",
+   "words": [
+    {
+     "w": "N'hésitez pas",
+     "lemma": "hésiter",
+     "pos": "v.",
+     "zh": "不要犹豫"
+    },
+    {
+     "w": "commentaire",
+     "lemma": "commentaire",
+     "pos": "n.m.",
+     "zh": "评论"
+    }
+   ],
+   "i": 245
+  },
+  {
+   "start": 1015.28,
+   "end": 1016.56,
+   "fr": "Si vous avez regardé jusqu'au bout.",
+   "zh": "你们有没有看到最后了。",
+   "words": [
+    {
+     "w": "jusqu'au bout",
+     "lemma": "jusqu'au bout",
+     "pos": "loc.",
+     "zh": "直到最后"
+    }
+   ],
+   "i": 246
+  },
+  {
+   "start": 1016.56,
+   "end": 1019.52,
+   "fr": "Et le vlog était un petit peu plus court que...",
+   "zh": "而且这个Vlog比...",
+   "words": [
+    {
+     "w": "vlog",
+     "lemma": "vlog",
+     "pos": "n.m.",
+     "zh": "视频博客"
+    }
+   ],
+   "i": 247
+  },
+  {
+   "start": 1019.52,
+   "end": 1023.92,
+   "fr": "D'habitude, mais normalement, on se retrouve la semaine prochaine pour une vidéo avec les idées cadeaux de Noël.",
+   "zh": "通常，但正常情况下，我们下周会再见面，制作一期关于圣诞礼物创意的视频。",
+   "words": [
+    {
+     "w": "d'habitude",
+     "lemma": "habitude",
+     "pos": "adv.",
+     "zh": "通常"
+    },
+    {
+     "w": "se retrouve",
+     "lemma": "se retrouver",
+     "pos": "v.",
+     "zh": "见面，聚会"
+    },
+    {
+     "w": "idées cadeaux",
+     "lemma": "idée cadeau",
+     "pos": "loc.",
+     "zh": "礼物创意"
+    }
+   ],
+   "i": 248
+  },
+  {
+   "start": 1023.92,
+   "end": 1029.52,
+   "fr": "Parce que j'ai déjà commencé les miens et je me suis dit qu'en fait ce serait cool de faire une vidéo à ce sujet.",
+   "zh": "因为我已经开始准备我的礼物了，我觉得制作一期关于这个主题的视频会很棒。",
+   "words": [
+    {
+     "w": "les miens",
+     "lemma": "le mien",
+     "pos": "pron. poss.",
+     "zh": "我的（礼物）"
+    },
+    {
+     "w": "me suis dit",
+     "lemma": "se dire",
+     "pos": "v.",
+     "zh": "心想，认为"
+    },
+    {
+     "w": "à ce sujet",
+     "lemma": "à ce sujet",
+     "pos": "loc.",
+     "zh": "关于这个主题"
+    }
+   ],
+   "i": 249
+  },
+  {
+   "start": 1029.52,
+   "end": 1035.32,
+   "fr": "Pour, bah, pour vous donner les idées parce que je me suis beaucoup remué les méninges pour faire mes cadeaux de Noël.",
+   "zh": "嗯，是为了给你们一些想法，因为我为了准备我的圣诞礼物绞尽脑汁。",
+   "words": [
+    {
+     "w": "bah",
+     "lemma": "bah",
+     "pos": "interj.",
+     "zh": "嗯，好吧"
+    },
+    {
+     "w": "remué les méninges",
+     "lemma": "se remuer les méninges",
+     "pos": "loc.",
+     "zh": "绞尽脑汁，冥思苦想"
+    }
+   ],
+   "i": 250
+  },
+  {
+   "start": 1035.32,
+   "end": 1040.12,
+   "fr": "Donc, c'est toujours cool d'avoir une petite vidéo comme ça pour donner des idées.",
+   "zh": "所以，能有这样一期提供创意的短视频总是很不错的。",
+   "words": [
+    {
+     "w": "comme ça",
+     "lemma": "comme ça",
+     "pos": "loc.",
+     "zh": "像这样，如此"
+    },
+    {
+     "w": "donner des idées",
+     "lemma": "donner des idées",
+     "pos": "loc.",
+     "zh": "提供想法/创意"
+    }
+   ],
+   "i": 251
+  },
+  {
+   "start": 1040.12,
+   "end": 1042.2,
+   "fr": "Je vous fais de gros bisous et je vous dis à vendredi prochain à 18h.",
+   "zh": "我给你们一个大大的吻，我们下周五下午六点见。",
+   "words": [
+    {
+     "w": "fais de gros bisous",
+     "lemma": "faire de gros bisous",
+     "pos": "loc.",
+     "zh": "献上大大的吻"
+    },
+    {
+     "w": "vendredi prochain",
+     "lemma": "vendredi prochain",
+     "pos": "loc.",
+     "zh": "下周五"
+    }
+   ],
+   "i": 252
+  },
+  {
+   "start": 1042.2,
+   "end": 1044.74,
+   "fr": "Bisous.",
+   "zh": "吻别。",
+   "words": [],
+   "i": 253
+  },
+  {
+   "start": 1044.74,
+   "end": 1055.76,
+   "fr": "Que nos cœurs mal tomberaient dans le piège de ce jeu amoureux, amoureux.",
+   "zh": "愿我们的心不要不幸地落入这场爱情游戏的陷阱，爱情。",
+   "words": [
+    {
+     "w": "tomberaient dans le piège",
+     "lemma": "tomber dans le piège",
+     "pos": "loc.",
+     "zh": "落入陷阱"
+    },
+    {
+     "w": "amoureux",
+     "lemma": "amoureux",
+     "pos": "adj.",
+     "zh": "爱情的，恋爱的"
+    },
+    {
+     "w": "jeu amoureux",
+     "lemma": "jeu amoureux",
+     "pos": "loc.",
+     "zh": "爱情游戏"
+    }
+   ],
+   "i": 254
+  }
+ ]
+}
