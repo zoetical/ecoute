@@ -159,6 +159,12 @@ const Auth = (() => {
     box.className = 'acct';
     if (!me) {
       box.innerHTML = `<a class="btn primary" href="${loginUrl()}">登录</a>`;
+      const m = meta();
+      if (m.u && !m.n) {   // session gone: signed in elsewhere (device limit) or expired
+        setMeta({ ...m, n: 1 });
+        modal(`<h2>登录已失效</h2><p class="muted">同一个账号最多同时在 2 台设备登录，可能是在别的设备登录了，或者太久没用。</p>
+          <a class="btn primary wide" href="${loginUrl()}">重新登录</a>`);
+      }
     } else {
       box.innerHTML = `<button class="av" aria-haspopup="menu"><b>${h(me.username[0].toUpperCase())}</b><span>${h(me.username)}</span></button>
         <div class="amenu" hidden><div class="who"><b>${h(me.username)}</b><div class="muted small">${me.access_until > Date.now() ? '资料库已解锁' : '未开通资料库'}</div></div>

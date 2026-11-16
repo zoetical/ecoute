@@ -32,4 +32,6 @@
 - YouTube 自动字幕：`yt-dlp --write-auto-subs --sub-langs fr-orig --sub-format json3` → `tools/json3_to_srt.py`
 - Gemini 免费档每模型每天 20 次且慢；`LLM=kimi` 可切 Kimi（需余额）
 - 忘记密码 = 用户找客服，`admin.py reset`；绑定手机号不发短信验证
-- R2 的 r2.dev 公开地址还开着；上了付费期后要关掉（`npx wrangler r2 bucket dev-url disable ecoute-media`），否则视频可绕过登录直接访问
+- R2 的 r2.dev 公开地址已关（2026-11-16），视频只能经 Worker 鉴权拿；别再打开
+- 一个账号最多同时 2 台设备（`worker.js` 的 `MAX_DEVICES`），第 3 台登录会挤掉最早的；登录连错 5 次锁 10 分钟，兑换码连错 10 次锁 1 小时
+- 退款/封号：`admin.py grant 用户名 0` 收回权益

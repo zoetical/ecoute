@@ -2,6 +2,7 @@
 const PERMANENT = 4102444800000;          // 2100-01-01
 const ITER = 30000;                        // PBKDF2 iterations (kept low for the Workers CPU limit)
 const SESSION_MS = 30 * 864e5;
+const MAX_DEVICES = 2;                     // logging in on a 3rd device signs out the oldest one
 const enc = new TextEncoder();
 const b64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
 const unb64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -28,6 +29,8 @@ async function newSession(env, userId) {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now),
     env.DB.prepare('INSERT INTO sessions (token, user_id, expires_at) VALUES (?, ?, ?)').bind(await sha(token), userId, now + SESSION_MS),
+    env.DB.prepare(`DELETE FROM sessions WHERE user_id = ?1 AND token NOT IN
+      (SELECT token FROM sessions WHERE user_id = ?1 ORDER BY expires_at DESC LIMIT ?2)`).bind(userId, MAX_DEVICES),
   ]);
   return { 'set-cookie': cookie(token, SESSION_MS / 1000) };
 }
@@ -36,6 +39,16 @@ async function currentUser(req, env) {
   if (!m) return null;
   return env.DB.prepare(`SELECT u.* FROM sessions s JOIN users u ON u.id = s.user_id
     WHERE s.token = ? AND s.expires_at > ?`).bind(await sha(m[1]), Date.now()).first();
+}
+// Failed-attempt counter (login / redeem). Returns minutes left if locked, else 0.
+async function locked(env, key, max) {
+  const r = await env.DB.prepare('SELECT n, until FROM login_fails WHERE key = ?').bind(key).first();
+  return r && r.n >= max && r.until > Date.now() ? Math.ceil((r.until - Date.now()) / 60000) : 0;
+}
+async function bump(env, key, ms) {
+  const now = Date.now();
+  await env.DB.prepare(`INSERT INTO login_fails (key, n, until) VALUES (?1, 1, ?2)
+    ON CONFLICT(key) DO UPDATE SET n = CASE WHEN until > ?3 THEN n + 1 ELSE 1 END, until = ?2`).bind(key, now + ms, now).run();
 }
 const pub = u => ({ username: u.username, email: u.email, phone: u.phone, access_until: u.access_until, created_at: u.created_at });
 
@@ -63,13 +76,12 @@ const api = {
   async 'POST login'(req, env, body) {
     const login = String(body.login || '').trim(), password = String(body.password || '');
     if (!login || !password) return fail('请输入账号和密码');
-    const key = login.toLowerCase(), now = Date.now();
-    const lock = await env.DB.prepare('SELECT n, until FROM login_fails WHERE key = ?').bind(key).first();
-    if (lock && lock.n >= 5 && lock.until > now) return fail(`尝试次数过多，请 ${Math.ceil((lock.until - now) / 60000)} 分钟后再试`, 429);
+    const key = login.toLowerCase();
+    const wait = await locked(env, key, 5);
+    if (wait) return fail(`尝试次数过多，请 ${wait} 分钟后再试`, 429);
     const u = await env.DB.prepare('SELECT * FROM users WHERE username = ? OR email = ? OR phone = ?').bind(login, login, login).first();
     if (!u || !(await checkPw(password, u.pw))) {
-      const n = lock && lock.until > now ? lock.n + 1 : 1;
-      await env.DB.prepare('INSERT OR REPLACE INTO login_fails (key, n, until) VALUES (?, ?, ?)').bind(key, n, now + 10 * 60000).run();
+      await bump(env, key, 10 * 60000);
       return fail('账号或密码错误', 401);
     }
     await env.DB.prepare('DELETE FROM login_fails WHERE key = ?').bind(key).run();
@@ -95,9 +107,11 @@ const api = {
     if (!u) return fail('请先登录', 401);
     const code = String(body.code || '').trim().toUpperCase();
     if (!code) return fail('请输入兑换码');
+    const key = 'redeem:' + u.id, wait = await locked(env, key, 10);
+    if (wait) return fail(`输错次数太多，请 ${wait} 分钟后再试`, 429);
     const h = await sha(code);
     const c = await env.DB.prepare('SELECT * FROM codes WHERE hash = ?').bind(h).first();
-    if (!c) return fail('兑换码无效');
+    if (!c) { await bump(env, key, 60 * 60000); return fail('兑换码无效'); }
     if (c.used_by) return fail(c.used_by === u.id ? '你已经用过这个兑换码了' : '兑换码已被使用');
     const now = Date.now();
     const r = await env.DB.prepare('UPDATE codes SET used_by = ?, used_at = ? WHERE hash = ? AND used_by IS NULL').bind(u.id, now, h).run();
