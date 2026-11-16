@@ -18,7 +18,7 @@
 
 ## 待办
 - 线上：https://ecoute.zmzoetical.workers.dev （`npx wrangler deploy`）；媒体在 R2 桶 `ecoute-media`，公开地址写在 `config.js`
-- 新一期上线：`make_episode.py` → `npx wrangler r2 object put ecoute-media/media/<slug>/video.mp4 --file media/<slug>/video.mp4 --content-type video/mp4 --remote`（cover.jpg 同理）→ `npx wrangler deploy`
+- 新一期上线：`make_episode.py` → `tools/enrich_vocab.py <slug>`（给重点词补音标/释义/例句/CEFR，单词卡用）→ `npx wrangler r2 object put ecoute-media/media/<slug>/video.mp4 --file media/<slug>/video.mp4 --content-type video/mp4 --remote`（cover.jpg 同理）→ `npx wrangler deploy`
 - YouTube 自动字幕：`yt-dlp --write-auto-subs --sub-langs fr-orig --sub-format json3` → `tools/json3_to_srt.py`
 - Gemini 免费档每模型每天 20 次且慢；`LLM=kimi` 可切 Kimi（需余额）
 - 兑换码现在是纯前端校验，视频地址未鉴权；量起来后换成 Worker 签名 URL

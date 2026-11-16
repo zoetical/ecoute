@@ -20,13 +20,23 @@
      "w": "j'espère",
      "lemma": "espérer",
      "pos": "v.",
-     "zh": "希望"
+     "zh": "希望",
+     "ipa": "ɛspeʁe",
+     "def": "Avoir le souhait que quelque chose arrive ou se réalise.",
+     "ex_fr": "J'espère que tu passeras une bonne journée.",
+     "ex_zh": "我希望你度过愉快的一天。",
+     "cefr": "A1"
     },
     {
      "w": "allez bien",
      "lemma": "aller bien",
      "pos": "loc.",
-     "zh": "一切都好"
+     "zh": "一切都好",
+     "ipa": "ale bjɛ̃",
+     "def": "Être en bonne santé ou se sentir bien.",
+     "ex_fr": "Comment vas-tu ? J'espère que tout va bien.",
+     "ex_zh": "你好吗？我希望一切都好。",
+     "cefr": "A1"
     }
    ],
    "i": 0
@@ -41,7 +51,12 @@
      "w": "gamelle d'eau",
      "lemma": "gamelle d'eau",
      "pos": "n.f.",
-     "zh": "水碗"
+     "zh": "水碗",
+     "ipa": "gamɛl do",
+     "def": "Récipient, souvent en métal ou en plastique, pour donner à boire à un animal.",
+     "ex_fr": "Le chien a bu toute l'eau de sa gamelle.",
+     "ex_zh": "狗喝光了它食盆里的所有水。",
+     "cefr": "B1"
     }
    ],
    "i": 1
@@ -56,7 +71,12 @@
      "w": "table basse",
      "lemma": "table basse",
      "pos": "n.f.",
-     "zh": "茶几"
+     "zh": "茶几",
+     "ipa": "tabl bas",
+     "def": "Petite table, généralement placée devant un canapé dans un salon.",
+     "ex_fr": "Pose ton livre sur la table basse.",
+     "ex_zh": "把你的书放在茶几上。",
+     "cefr": "A2"
     }
    ],
    "i": 2
@@ -71,13 +91,23 @@
      "w": "interrompue",
      "lemma": "interrompre",
      "pos": "v.",
-     "zh": "打断"
+     "zh": "打断",
+     "ipa": "ɛ̃teʁɔ̃pʁ",
+     "def": "Arrêter quelqu'un pendant qu'il parle ou agit.",
+     "ex_fr": "Excusez-moi de vous interrompre, mais j'ai une question.",
+     "ex_zh": "抱歉打断您，但我有一个问题。",
+     "cefr": "B1"
     },
     {
      "w": "vlog",
      "lemma": "vlog",
      "pos": "n.m.",
-     "zh": "视频博客"
+     "zh": "视频博客",
+     "ipa": "vlɔɡ",
+     "def": "Vidéo personnelle, souvent publiée sur internet, où quelqu'un raconte sa vie ou ses activités.",
+     "ex_fr": "Elle a publié un vlog de ses vacances à la montagne.",
+     "ex_zh": "她发布了一个关于她在山区度假的视频博客。",
+     "cefr": "B1"
     }
    ],
    "i": 3
@@ -92,13 +122,23 @@
      "w": "filmer",
      "lemma": "filmer",
      "pos": "v.",
-     "zh": "拍摄"
+     "zh": "拍摄",
+     "ipa": "filme",
+     "def": "Enregistrer des images avec une caméra.",
+     "ex_fr": "Il aime filmer les paysages pendant ses voyages.",
+     "ex_zh": "他喜欢在旅行中拍摄风景。",
+     "cefr": "A2"
     },
     {
      "w": "sympas",
      "lemma": "sympa",
      "pos": "adj.",
-     "zh": "有趣的"
+     "zh": "有趣的",
+     "ipa": "sɛ̃pa",
+     "def": "Abréviation de \"sympathique\", qui est agréable, gentil.",
+     "ex_fr": "C'est une personne très sympa, j'aime passer du temps avec elle.",
+     "ex_zh": "她是一个非常友好的人，我喜欢和她一起度过时光。",
+     "cefr": "A2"
     }
    ],
    "i": 4
@@ -113,7 +153,12 @@
      "w": "férié",
      "lemma": "férié",
      "pos": "adj.",
-     "zh": "节假日"
+     "zh": "节假日",
+     "ipa": "feʁije",
+     "def": "Jour où l'on ne travaille pas, souvent pour une fête nationale ou religieuse.",
+     "ex_fr": "Le 1er mai est un jour férié en France.",
+     "ex_zh": "5月1日是法国的公共假日。",
+     "cefr": "B1"
     }
    ],
    "i": 5
@@ -128,19 +173,34 @@
      "w": "chéri",
      "lemma": "chéri",
      "pos": "n.m.",
-     "zh": "亲爱的"
+     "zh": "亲爱的",
+     "ipa": "ʃeʁi",
+     "def": "Terme affectueux pour désigner une personne aimée (mari, femme, petit ami, petite amie).",
+     "ex_fr": "Mon chéri, tu peux m'aider à porter ça ?",
+     "ex_zh": "亲爱的，你能帮我拿一下这个吗？",
+     "cefr": "A2"
     },
     {
      "w": "formations",
      "lemma": "formation",
      "pos": "n.f.",
-     "zh": "培训"
+     "zh": "培训",
+     "ipa": "fɔʁmasjɔ̃",
+     "def": "Action d'enseigner ou d'apprendre des connaissances et des compétences.",
+     "ex_fr": "J'ai suivi une formation intensive en informatique.",
+     "ex_zh": "我参加了一个密集的计算机培训。",
+     "cefr": "B1"
     },
     {
      "w": "dentistes",
      "lemma": "dentiste",
      "pos": "n.m.",
-     "zh": "牙医"
+     "zh": "牙医",
+     "ipa": "dɑ̃tist",
+     "def": "Médecin spécialisé dans les soins des dents.",
+     "ex_fr": "J'ai rendez-vous chez le dentiste la semaine prochaine.",
+     "ex_zh": "我下周和牙医有预约。",
+     "cefr": "A2"
     }
    ],
    "i": 6
@@ -155,13 +215,23 @@
      "w": "fière",
      "lemma": "fier",
      "pos": "adj.",
-     "zh": "骄傲的"
+     "zh": "骄傲的",
+     "ipa": "fjɛʁ",
+     "def": "Ressentir de la satisfaction ou de l'orgueil pour soi-même ou pour quelqu'un d'autre.",
+     "ex_fr": "Je suis très fier de mes enfants.",
+     "ex_zh": "我为我的孩子们感到非常骄傲。",
+     "cefr": "B1"
     },
     {
      "w": "toute seule",
      "lemma": "tout seul",
      "pos": "loc.",
-     "zh": "独自一人"
+     "zh": "独自一人",
+     "ipa": "tu sœl",
+     "def": "Sans personne d'autre, en solitaire.",
+     "ex_fr": "Il a voyagé tout seul en Asie.",
+     "ex_zh": "他独自一人去了亚洲旅行。",
+     "cefr": "A2"
     }
    ],
    "i": 7
@@ -176,7 +246,12 @@
      "w": "copines",
      "lemma": "copine",
      "pos": "n.f.",
-     "zh": "闺蜜/朋友"
+     "zh": "闺蜜/朋友",
+     "ipa": "kɔpin",
+     "def": "Amie proche (familier). Peut aussi désigner une petite amie.",
+     "ex_fr": "Je vais passer la soirée avec mes copines.",
+     "ex_zh": "我将和我的女朋友们一起度过这个晚上。",
+     "cefr": "A2"
     }
    ],
    "i": 8
@@ -191,19 +266,34 @@
      "w": "férié",
      "lemma": "férié",
      "pos": "adj.",
-     "zh": "节假日"
+     "zh": "节假日",
+     "ipa": "feʁije",
+     "def": "Jour où l'on ne travaille pas, souvent pour une fête nationale ou religieuse.",
+     "ex_fr": "Le 1er mai est un jour férié en France.",
+     "ex_zh": "5月1日是法国的公共假日。",
+     "cefr": "B1"
     },
     {
      "w": "mec",
      "lemma": "mec",
      "pos": "n.m.",
-     "zh": "男朋友"
+     "zh": "男朋友",
+     "ipa": "mɛk",
+     "def": "Homme, garçon (familier). Peut aussi désigner un petit ami.",
+     "ex_fr": "Mon mec m'a offert des fleurs.",
+     "ex_zh": "我男朋友送了我花。",
+     "cefr": "B1"
     },
     {
      "w": "à l'autre bout du monde",
      "lemma": "à l'autre bout du monde",
      "pos": "loc.",
-     "zh": "在世界的另一端"
+     "zh": "在世界的另一端",
+     "ipa": "a lotʁ bu dy mɔ̃d",
+     "def": "Très loin, dans un endroit très éloigné.",
+     "ex_fr": "Il est parti vivre à l'autre bout du monde.",
+     "ex_zh": "他去了世界的另一端生活。",
+     "cefr": "B2"
     }
    ],
    "i": 9
@@ -218,13 +308,23 @@
      "w": "d'ailleurs",
      "lemma": "d'ailleurs",
      "pos": "adv.",
-     "zh": "顺便说一下"
+     "zh": "顺便说一下",
+     "ipa": "dajœʁ",
+     "def": "Introduit une information supplémentaire ou une précision.",
+     "ex_fr": "J'ai faim, d'ailleurs, il est l'heure de manger.",
+     "ex_zh": "我饿了，顺便说一句，该吃饭了。",
+     "cefr": "B1"
     },
     {
      "w": "vlog",
      "lemma": "vlog",
      "pos": "n.m.",
-     "zh": "视频博客"
+     "zh": "视频博客",
+     "ipa": "vlɔɡ",
+     "def": "Vidéo personnelle, souvent publiée sur internet, où quelqu'un raconte sa vie ou ses activités.",
+     "ex_fr": "Elle a publié un vlog de ses vacances à la montagne.",
+     "ex_zh": "她发布了一个关于她在山区度假的视频博客。",
+     "cefr": "B1"
     }
    ],
    "i": 10
@@ -255,7 +355,12 @@
      "w": "petit déjeuner de reine",
      "lemma": "petit déjeuner de reine",
      "pos": "loc.",
-     "zh": "丰盛的早餐"
+     "zh": "丰盛的早餐",
+     "ipa": "pəti deʒœne də ʁɛn",
+     "def": "Un petit déjeuner très copieux, luxueux et délicieux.",
+     "ex_fr": "Pour son anniversaire, elle a eu un petit déjeuner de reine.",
+     "ex_zh": "为了她的生日，她享用了一顿丰盛的早餐。",
+     "cefr": "C1"
     }
    ],
    "i": 13
@@ -270,7 +375,12 @@
      "w": "outfit of the day",
      "lemma": "outfit of the day",
      "pos": "loc.",
-     "zh": "今日穿搭"
+     "zh": "今日穿搭",
+     "ipa": "ˈaʊtfɪt əv ðə deɪ",
+     "def": "Expression anglaise signifiant \"la tenue du jour\", l'ensemble des vêtements portés ce jour-là.",
+     "ex_fr": "Elle a posté son \"outfit of the day\" sur Instagram.",
+     "ex_zh": "她在Instagram上发布了她的“今日穿搭”。",
+     "cefr": "B2"
     }
    ],
    "i": 14
@@ -285,7 +395,12 @@
      "w": "bien coupé",
      "lemma": "bien coupé",
      "pos": "loc.",
-     "zh": "剪裁好"
+     "zh": "剪裁好",
+     "ipa": "bjɛ̃ kupe",
+     "def": "Se dit d'un vêtement dont la forme et la taille sont parfaites, qui tombe bien.",
+     "ex_fr": "Cette veste est très bien coupée, elle te va parfaitement.",
+     "ex_zh": "这件夹克剪裁得很好，非常适合你。",
+     "cefr": "B1"
     }
    ],
    "i": 15
@@ -300,7 +415,12 @@
      "w": "brassière intégrée",
      "lemma": "brassière intégrée",
      "pos": "n.f.",
-     "zh": "内置文胸"
+     "zh": "内置文胸",
+     "ipa": "bʁasjɛʁ ɛ̃teɡʁe",
+     "def": "Soutien-gorge ou haut de sport intégré directement dans un autre vêtement (comme un t-shirt).",
+     "ex_fr": "Ce débardeur a une brassière intégrée, c'est très pratique.",
+     "ex_zh": "这件背心内置了运动内衣，非常实用。",
+     "cefr": "B2"
     }
    ],
    "i": 16
@@ -315,19 +435,34 @@
      "w": "soutien-gorge",
      "lemma": "soutien-gorge",
      "pos": "n.m.",
-     "zh": "胸罩"
+     "zh": "胸罩",
+     "ipa": "sutjɛ̃ ɡɔʁʒ",
+     "def": "Vêtement féminin qui soutient la poitrine.",
+     "ex_fr": "Elle a acheté un nouveau soutien-gorge en dentelle.",
+     "ex_zh": "她买了一件新的蕾丝胸罩。",
+     "cefr": "B1"
     },
     {
      "w": "brassière",
      "lemma": "brassière",
      "pos": "n.f.",
-     "zh": "运动内衣"
+     "zh": "运动内衣",
+     "ipa": "bʁasjɛʁ",
+     "def": "1. Vêtement de sport qui soutient la poitrine. 2. Vêtement de bébé.",
+     "ex_fr": "Pour faire du sport, je porte toujours une brassière.",
+     "ex_zh": "运动时我总是穿运动内衣。",
+     "cefr": "B1"
     },
     {
      "w": "quoi que ce soit",
      "lemma": "quoi que ce soit",
      "pos": "loc.",
-     "zh": "任何东西"
+     "zh": "任何东西",
+     "ipa": "kwa kə sə swa",
+     "def": "N'importe quelle chose, peu importe ce que c'est. Souvent utilisé dans des phrases négatives ou interrogatives.",
+     "ex_fr": "Je ne veux pas manger quoi que ce soit pour l'instant.",
+     "ex_zh": "我现在什么都不想吃。",
+     "cefr": "B2"
     }
    ],
    "i": 17
@@ -342,7 +477,12 @@
      "w": "Vinted",
      "lemma": "Vinted",
      "pos": "n.m.",
-     "zh": "二手交易平台"
+     "zh": "二手交易平台",
+     "ipa": "vintɛd",
+     "def": "Plateforme en ligne où l'on peut acheter et vendre des vêtements d'occasion.",
+     "ex_fr": "J'ai trouvé une super robe sur Vinted.",
+     "ex_zh": "我在Vinted上找到了一条很棒的裙子。",
+     "cefr": "B1"
     }
    ],
    "i": 18
@@ -373,7 +513,12 @@
      "w": "boucles d'oreilles",
      "lemma": "boucle d'oreille",
      "pos": "n.f.",
-     "zh": "耳环"
+     "zh": "耳环",
+     "ipa": "bukl dɔʁɛj",
+     "def": "Bijou que l'on porte à l'oreille.",
+     "ex_fr": "Elle a mis de jolies boucles d'oreilles pour la fête.",
+     "ex_zh": "她戴上了漂亮的耳环去参加派对。",
+     "cefr": "A2"
     }
    ],
    "i": 21
@@ -388,13 +533,23 @@
      "w": "queue de cheval",
      "lemma": "queue de cheval",
      "pos": "n.f.",
-     "zh": "马尾辫"
+     "zh": "马尾辫",
+     "ipa": "kø də ʃəval",
+     "def": "Coiffure où les cheveux sont attachés en arrière et pendent comme une queue de cheval.",
+     "ex_fr": "Elle a fait une queue de cheval haute pour courir.",
+     "ex_zh": "她扎了一个高马尾去跑步。",
+     "cefr": "B1"
     },
     {
      "w": "tenue du jour",
      "lemma": "tenue du jour",
      "pos": "loc.",
-     "zh": "今日穿搭"
+     "zh": "今日穿搭",
+     "ipa": "təny dy ʒuʁ",
+     "def": "L'ensemble des vêtements portés pendant la journée.",
+     "ex_fr": "Ma tenue du jour est simple : un jean et un t-shirt.",
+     "ex_zh": "我今天的穿着很简单：一条牛仔裤和一件T恤。",
+     "cefr": "B1"
     }
    ],
    "i": 22
@@ -409,7 +564,12 @@
      "w": "vite fait",
      "lemma": "vite fait",
      "pos": "loc.",
-     "zh": "快速地"
+     "zh": "快速地",
+     "ipa": "vit fɛ",
+     "def": "Rapidement, en peu de temps (familier).",
+     "ex_fr": "Je vais juste manger un sandwich vite fait.",
+     "ex_zh": "我就随便吃个三明治。",
+     "cefr": "B1"
     }
    ],
    "i": 23
@@ -424,7 +584,12 @@
      "w": "c'est pas comme les autres",
      "lemma": "ce n'est pas comme les autres",
      "pos": "loc.",
-     "zh": "与众不同"
+     "zh": "与众不同",
+     "ipa": "sə nɛ pa kɔm le zotʁ",
+     "def": "C'est unique, différent des autres, spécial.",
+     "ex_fr": "Notre amitié, ce n'est pas comme les autres.",
+     "ex_zh": "我们的友谊与众不同。",
+     "cefr": "B2"
     }
    ],
    "i": 24
@@ -447,13 +612,23 @@
      "w": "collectionnais",
      "lemma": "collectionner",
      "pos": "v.",
-     "zh": "收集"
+     "zh": "收集",
+     "ipa": "kɔlɛksjɔne",
+     "def": "Rassembler des objets similaires par intérêt ou passion.",
+     "ex_fr": "Il collectionne les timbres depuis son enfance.",
+     "ex_zh": "他从小就收集邮票。",
+     "cefr": "B1"
     },
     {
      "w": "minettes",
      "lemma": "minette",
      "pos": "n.f.",
-     "zh": "小猫咪/年轻女孩"
+     "zh": "小猫咪/年轻女孩",
+     "ipa": "minɛt",
+     "def": "1. Jeune chatte. 2. Jeune femme, souvent avec une connotation un peu familière ou légère.",
+     "ex_fr": "Il aimait bien sortir avec des minettes.",
+     "ex_zh": "他喜欢和年轻女孩出去玩。",
+     "cefr": "C1"
     }
    ],
    "i": 26
@@ -468,13 +643,23 @@
      "w": "amusée",
      "lemma": "amuser",
      "pos": "adj.",
-     "zh": "感到有趣的"
+     "zh": "感到有趣的",
+     "ipa": "amyze",
+     "def": "Divertir, faire rire ou passer un bon moment.",
+     "ex_fr": "Ce film m'a beaucoup amusé.",
+     "ex_zh": "这部电影让我很开心。",
+     "cefr": "A2"
     },
     {
      "w": "confiais",
      "lemma": "confier",
      "pos": "v.",
-     "zh": "托付"
+     "zh": "托付",
+     "ipa": "kɔ̃fje",
+     "def": "Révéler un secret ou une information personnelle à quelqu'un en qui on a confiance.",
+     "ex_fr": "Elle m'a confié ses soucis.",
+     "ex_zh": "她向我倾诉了她的烦恼。",
+     "cefr": "B1"
     }
    ],
    "i": 27
@@ -489,7 +674,12 @@
      "w": "ailleurs",
      "lemma": "ailleurs",
      "pos": "adv.",
-     "zh": "别处/心不在焉"
+     "zh": "别处/心不在焉",
+     "ipa": "ajœʁ",
+     "def": "Dans un autre endroit.",
+     "ex_fr": "Je ne le trouve pas ici, il doit être ailleurs.",
+     "ex_zh": "我不在这里找到他，他一定在别处。",
+     "cefr": "A2"
     }
    ],
    "i": 28
@@ -512,7 +702,12 @@
      "w": "se rater de si près",
      "lemma": "se rater de si près",
      "pos": "loc.",
-     "zh": "如此近的距离擦肩而过"
+     "zh": "如此近的距离擦肩而过",
+     "ipa": "sə ʁate də si pʁɛ",
+     "def": "Manquer de peu une occasion, une rencontre importante, ou passer à côté de quelque chose de significatif.",
+     "ex_fr": "C'est dommage de se rater de si près après tant d'efforts.",
+     "ex_zh": "努力了这么久却功亏一篑，真是可惜。",
+     "cefr": "C1"
     }
    ],
    "i": 30
@@ -559,13 +754,23 @@
      "w": "s'est dit",
      "lemma": "se dire",
      "pos": "v.",
-     "zh": "心想，觉得"
+     "zh": "心想，觉得",
+     "ipa": "sə diʁ",
+     "def": "Se faire une promesse, prendre une décision ensemble.",
+     "ex_fr": "On s'est dit qu'on irait au cinéma ce soir.",
+     "ex_zh": "我们说好今晚去看电影。",
+     "cefr": "B1"
     },
     {
      "w": "tout prendre",
      "lemma": "tout prendre",
      "pos": "loc.",
-     "zh": "全点，全拿"
+     "zh": "全点，全拿",
+     "ipa": "tu pʁɑ̃dʁ",
+     "def": "Choisir de prendre toutes les options disponibles, ne rien laisser.",
+     "ex_fr": "Au buffet, j'ai décidé de tout prendre pour goûter à tout.",
+     "ex_zh": "在自助餐上，我决定每样都拿一点尝尝。",
+     "cefr": "B1"
     }
    ],
    "i": 35
@@ -580,7 +785,12 @@
      "w": "goûter",
      "lemma": "goûter",
      "pos": "v.",
-     "zh": "品尝"
+     "zh": "品尝",
+     "ipa": "gûte",
+     "def": "Manger une petite quantité de quelque chose pour en apprécier la saveur.",
+     "ex_fr": "Tu veux goûter mon gâteau ?",
+     "ex_zh": "你想尝尝我的蛋糕吗？",
+     "cefr": "A1"
     }
    ],
    "i": 36
@@ -595,19 +805,34 @@
      "w": "un choix",
      "lemma": "choix",
      "pos": "n.m.",
-     "zh": "选择"
+     "zh": "选择",
+     "ipa": "ʃwa",
+     "def": "Action de choisir, possibilité de sélectionner entre plusieurs options.",
+     "ex_fr": "Tu as le choix entre deux desserts.",
+     "ex_zh": "你可以在两种甜点中选择。",
+     "cefr": "A2"
     },
     {
      "w": "toutes seules",
      "lemma": "tout seul",
      "pos": "adj.",
-     "zh": "独自一人（复数阴性）"
+     "zh": "独自一人（复数阴性）",
+     "ipa": "tu sœl",
+     "def": "Sans personne d'autre, en solitaire.",
+     "ex_fr": "Il a voyagé tout seul en Asie.",
+     "ex_zh": "他独自一人去了亚洲旅行。",
+     "cefr": "A2"
     },
     {
      "w": "petit-déjeuner",
      "lemma": "petit-déjeuner",
      "pos": "n.m.",
-     "zh": "早餐"
+     "zh": "早餐",
+     "ipa": "pəti deʒœne",
+     "def": "Premier repas de la journée, pris le matin.",
+     "ex_fr": "Je prends toujours un café et des tartines au petit-déjeuner.",
+     "ex_zh": "我早餐总是喝咖啡和吃吐司。",
+     "cefr": "A1"
     }
    ],
    "i": 37
@@ -622,19 +847,34 @@
      "w": "resto",
      "lemma": "restaurant",
      "pos": "n.m.",
-     "zh": "餐厅（口语）"
+     "zh": "餐厅（口语）",
+     "ipa": "ʁɛstoʁɑ̃",
+     "def": "Établissement où l'on sert des repas.",
+     "ex_fr": "Nous avons dîné dans un excellent restaurant italien.",
+     "ex_zh": "我们在一家很棒的意大利餐厅吃了晚餐。",
+     "cefr": "A1"
     },
     {
      "w": "ouvert",
      "lemma": "ouvrir",
      "pos": "v.",
-     "zh": "开业的，开放的"
+     "zh": "开业的，开放的",
+     "ipa": "uvʁiʁ",
+     "def": "Rendre accessible, faire passer d'un état fermé à un état ouvert.",
+     "ex_fr": "Peux-tu ouvrir la fenêtre, s'il te plaît ?",
+     "ex_zh": "请你打开窗户好吗？",
+     "cefr": "A1"
     },
     {
      "w": "salle de projection",
      "lemma": "salle de projection",
      "pos": "n.f.",
-     "zh": "放映厅"
+     "zh": "放映厅",
+     "ipa": "sal də pʁɔʒɛksjɔ̃",
+     "def": "Pièce équipée pour projeter des films ou des images sur un écran.",
+     "ex_fr": "Le cinéma a plusieurs salles de projection.",
+     "ex_zh": "这家电影院有多个放映厅。",
+     "cefr": "B2"
     }
    ],
    "i": 38
@@ -649,7 +889,12 @@
      "w": "trop canon",
      "lemma": "trop canon",
      "pos": "loc.",
-     "zh": "太棒了，太酷了"
+     "zh": "太棒了，太酷了",
+     "ipa": "tʁo kanɔ̃",
+     "def": "Très beau, magnifique, super (familier).",
+     "ex_fr": "Ta nouvelle robe est trop canon !",
+     "ex_zh": "你的新裙子太漂亮了！",
+     "cefr": "B2"
     }
    ],
    "i": 39
@@ -664,13 +909,23 @@
      "w": "Ça y est",
      "lemma": "ça y est",
      "pos": "loc.",
-     "zh": "好了，完成了"
+     "zh": "好了，完成了",
+     "ipa": "sa i ɛ",
+     "def": "Indique qu'une action est terminée ou qu'un événement attendu se produit enfin.",
+     "ex_fr": "Ça y est, j'ai fini mon travail !",
+     "ex_zh": "好了，我工作做完了！",
+     "cefr": "A2"
     },
     {
      "w": "montage",
      "lemma": "montage",
      "pos": "n.m.",
-     "zh": "剪辑，组装"
+     "zh": "剪辑，组装",
+     "ipa": "mɔ̃taʒ",
+     "def": "Action d'assembler des éléments (vidéo, photo, texte) pour créer un ensemble cohérent.",
+     "ex_fr": "Le montage de ce film est très réussi.",
+     "ex_zh": "这部电影的剪辑非常成功。",
+     "cefr": "B1"
     }
    ],
    "i": 40
@@ -685,7 +940,12 @@
      "w": "extraordinaire",
      "lemma": "extraordinaire",
      "pos": "adj.",
-     "zh": "非凡的，特别棒的"
+     "zh": "非凡的，特别棒的",
+     "ipa": "ɛkstʁaɔʁdinɛʁ",
+     "def": "Qui sort de l'ordinaire, remarquable, exceptionnel.",
+     "ex_fr": "Nous avons passé une soirée extraordinaire.",
+     "ex_zh": "我们度过了一个非凡的夜晚。",
+     "cefr": "B1"
     }
    ],
    "i": 41
@@ -700,7 +960,12 @@
      "w": "créé par",
      "lemma": "créer par",
      "pos": "v.",
-     "zh": "由...创建"
+     "zh": "由...创建",
+     "ipa": "kʁee paʁ",
+     "def": "Être l'œuvre de, avoir été conçu ou réalisé par.",
+     "ex_fr": "Ce tableau a été créé par un artiste célèbre.",
+     "ex_zh": "这幅画是由一位著名艺术家创作的。",
+     "cefr": "B1"
     }
    ],
    "i": 42
@@ -715,13 +980,23 @@
      "w": "hôtel particulier",
      "lemma": "hôtel particulier",
      "pos": "n.m.",
-     "zh": "私人宅邸"
+     "zh": "私人宅邸",
+     "ipa": "otɛl paʁtikylje",
+     "def": "Grande et belle maison de ville, souvent ancienne, appartenant à une seule famille.",
+     "ex_fr": "Ils habitent dans un magnifique hôtel particulier au centre de Paris.",
+     "ex_zh": "他们住在巴黎市中心一栋宏伟的私人宅邸里。",
+     "cefr": "C1"
     },
     {
      "w": "magnifique",
      "lemma": "magnifique",
      "pos": "adj.",
-     "zh": "宏伟的，壮丽的"
+     "zh": "宏伟的，壮丽的",
+     "ipa": "maɲifik",
+     "def": "Très beau, splendide.",
+     "ex_fr": "Le paysage depuis la montagne est magnifique.",
+     "ex_zh": "从山上看到的风景非常壮丽。",
+     "cefr": "A2"
     }
    ],
    "i": 43
@@ -736,19 +1011,34 @@
      "w": "croisé",
      "lemma": "croiser",
      "pos": "v.",
-     "zh": "遇到，碰见"
+     "zh": "遇到，碰见",
+     "ipa": "kʁwaze",
+     "def": "Rencontrer quelqu'un par hasard.",
+     "ex_fr": "J'ai croisé mon ancien professeur dans la rue.",
+     "ex_zh": "我在街上偶然遇到了我的老教授。",
+     "cefr": "B1"
     },
     {
      "w": "propriétaire",
      "lemma": "propriétaire",
      "pos": "n.m./n.f.",
-     "zh": "业主，老板"
+     "zh": "业主，老板",
+     "ipa": "pʁɔpʁijetɛʁ",
+     "def": "Personne qui possède quelque chose (une maison, une entreprise, etc.).",
+     "ex_fr": "Le propriétaire de l'appartement est très gentil.",
+     "ex_zh": "这套公寓的房东人很好。",
+     "cefr": "B1"
     },
     {
      "w": "meilleurs amis",
      "lemma": "meilleur ami",
      "pos": "n.m.",
-     "zh": "最好的朋友"
+     "zh": "最好的朋友",
+     "ipa": "mɛjœʁ ami",
+     "def": "L'ami le plus proche, le plus cher.",
+     "ex_fr": "Mon meilleur ami et moi, on se connaît depuis l'enfance.",
+     "ex_zh": "我最好的朋友和我从小就认识。",
+     "cefr": "A2"
     }
    ],
    "i": 44
@@ -763,7 +1053,12 @@
      "w": "hasard",
      "lemma": "hasard",
      "pos": "n.m.",
-     "zh": "巧合，偶然"
+     "zh": "巧合，偶然",
+     "ipa": "azaʁ",
+     "def": "Ce qui arrive de manière imprévue, sans cause apparente.",
+     "ex_fr": "Nous nous sommes rencontrés par hasard.",
+     "ex_zh": "我们是偶然相遇的。",
+     "cefr": "B1"
     }
    ],
    "i": 45
@@ -778,7 +1073,12 @@
      "w": "dire de bêtises",
      "lemma": "dire des bêtises",
      "pos": "loc.",
-     "zh": "说错话，胡说八道"
+     "zh": "说错话，胡说八道",
+     "ipa": "diʁ de betiz",
+     "def": "Dire des choses fausses, stupides ou sans importance.",
+     "ex_fr": "Arrête de dire des bêtises et sois sérieux !",
+     "ex_zh": "别胡说八道了，认真点！",
+     "cefr": "B1"
     }
    ],
    "i": 46
@@ -793,13 +1093,23 @@
      "w": "se prononce",
      "lemma": "se prononcer",
      "pos": "v.",
-     "zh": "发音"
+     "zh": "发音",
+     "ipa": "sə pʁɔnɔ̃se",
+     "def": "Articuler les sons d'un mot.",
+     "ex_fr": "Comment se prononce ce mot en français ?",
+     "ex_zh": "这个法语单词怎么发音？",
+     "cefr": "A2"
     },
     {
      "w": "LV2",
      "lemma": "LV2",
      "pos": "n.f.",
-     "zh": "第二外语"
+     "zh": "第二外语",
+     "ipa": "ɛl ve dø",
+     "def": "Abréviation de \"Langue Vivante 2\", la deuxième langue étrangère étudiée à l'école.",
+     "ex_fr": "J'ai choisi l'espagnol comme LV2 au lycée.",
+     "ex_zh": "我高中时选择了西班牙语作为第二外语。",
+     "cefr": "B1"
     }
    ],
    "i": 47
@@ -814,7 +1124,12 @@
      "w": "formule",
      "lemma": "formule",
      "pos": "n.f.",
-     "zh": "套餐，方案"
+     "zh": "套餐，方案",
+     "ipa": "fɔʁmyl",
+     "def": "Ensemble de plats ou de services proposés à un prix fixe (par exemple, \"formule déjeuner\").",
+     "ex_fr": "Ce restaurant propose une formule midi très intéressante.",
+     "ex_zh": "这家餐厅提供一个非常划算的中午套餐。",
+     "cefr": "B1"
     }
    ],
    "i": 48
@@ -837,19 +1152,34 @@
      "w": "jus d'orange pressé",
      "lemma": "jus d'orange pressé",
      "pos": "n.m.",
-     "zh": "鲜榨橙汁"
+     "zh": "鲜榨橙汁",
+     "ipa": "ʒy dɔʁɑ̃ʒ pʁɛse",
+     "def": "Boisson faite avec des oranges dont on a extrait le jus juste avant de la boire.",
+     "ex_fr": "J'aime commencer ma journée avec un grand verre de jus d'orange pressé.",
+     "ex_zh": "我喜欢以一大杯鲜榨橙汁开始我的一天。",
+     "cefr": "A2"
     },
     {
      "w": "boisson chaude",
      "lemma": "boisson chaude",
      "pos": "n.f.",
-     "zh": "热饮"
+     "zh": "热饮",
+     "ipa": "bwasɔ̃ ʃod",
+     "def": "Liquide que l'on boit chaud, comme le café, le thé ou le chocolat.",
+     "ex_fr": "Après une longue marche en hiver, une boisson chaude est très réconfortante.",
+     "ex_zh": "在冬天长途步行后，一杯热饮非常暖心。",
+     "cefr": "A1"
     },
     {
      "w": "viennoiseries",
      "lemma": "viennoiserie",
      "pos": "n.f.",
-     "zh": "法式甜酥面包"
+     "zh": "法式甜酥面包",
+     "ipa": "vjɛnwazʁi",
+     "def": "Pâtisserie faite avec une pâte levée, souvent consommée au petit-déjeuner, comme un croissant ou un pain au chocolat.",
+     "ex_fr": "Pour le petit-déjeuner, j'ai mangé une viennoiserie et bu un café.",
+     "ex_zh": "早餐我吃了一个维也纳甜点，喝了一杯咖啡。",
+     "cefr": "A2"
     }
    ],
    "i": 50
@@ -864,19 +1194,34 @@
      "w": "petits déj'",
      "lemma": "petit-déjeuner",
      "pos": "n.m.",
-     "zh": "早餐（口语缩写）"
+     "zh": "早餐（口语缩写）",
+     "ipa": "pəti deʒœne",
+     "def": "Premier repas de la journée, pris le matin.",
+     "ex_fr": "Je prends toujours un café et des tartines au petit-déjeuner.",
+     "ex_zh": "我早餐总是喝咖啡和吃吐司。",
+     "cefr": "A1"
     },
     {
      "w": "déjeuner",
      "lemma": "déjeuner",
      "pos": "n.m.",
-     "zh": "午餐"
+     "zh": "午餐",
+     "ipa": "deʒœne",
+     "def": "Le repas que l'on prend au milieu de la journée, généralement entre midi et 14h.",
+     "ex_fr": "Nous allons déjeuner ensemble au restaurant italien du coin.",
+     "ex_zh": "我们将在街角的意大利餐厅一起吃午饭。",
+     "cefr": "A1"
     },
     {
      "w": "dîner",
      "lemma": "dîner",
      "pos": "n.m.",
-     "zh": "晚餐"
+     "zh": "晚餐",
+     "ipa": "dine",
+     "def": "Le repas que l'on prend le soir.",
+     "ex_fr": "Qu'est-ce qu'on mange pour le dîner ce soir ? J'ai faim !",
+     "ex_zh": "今晚晚餐吃什么？我饿了！",
+     "cefr": "A1"
     }
    ],
    "i": 51
@@ -891,13 +1236,23 @@
      "w": "hyper sympa",
      "lemma": "hyper sympa",
      "pos": "loc.",
-     "zh": "超级棒的，非常好的"
+     "zh": "超级棒的，非常好的",
+     "ipa": "ipɛʁ sɛ̃pa",
+     "def": "Très agréable, très gentil, très bien (familier).",
+     "ex_fr": "Ton nouveau pull est hyper sympa, j'adore la couleur !",
+     "ex_zh": "你的新毛衣超好看，我喜欢这个颜色！",
+     "cefr": "B1"
     },
     {
      "w": "sortie",
      "lemma": "sortie",
      "pos": "n.f.",
-     "zh": "外出活动"
+     "zh": "外出活动",
+     "ipa": "sɔʁti",
+     "def": "Action d'aller quelque part pour se divertir ou se promener (cinéma, restaurant, parc, etc.).",
+     "ex_fr": "On a prévu une sortie au musée ce week-end avec les enfants.",
+     "ex_zh": "我们计划这个周末和孩子们一起去博物馆玩。",
+     "cefr": "A2"
     }
    ],
    "i": 52
@@ -912,7 +1267,12 @@
      "w": "chouette",
      "lemma": "chouette",
      "pos": "adj.",
-     "zh": "棒的，愉快的"
+     "zh": "棒的，愉快的",
+     "ipa": "ʃwɛt",
+     "def": "Très bien, agréable, joli (familier).",
+     "ex_fr": "C'est une chouette idée de faire un pique-nique au bord de la rivière.",
+     "ex_zh": "在河边野餐真是个好主意。",
+     "cefr": "A2"
     }
    ],
    "i": 53
@@ -927,19 +1287,34 @@
      "w": "univers",
      "lemma": "univers",
      "pos": "n.m.",
-     "zh": "氛围，世界"
+     "zh": "氛围，世界",
+     "ipa": "ynivɛʁ",
+     "def": "Ensemble des éléments qui caractérisent un lieu, une œuvre, une personne ou un domaine.",
+     "ex_fr": "Ce café a un univers très original avec des livres partout et une musique douce.",
+     "ex_zh": "这家咖啡馆的氛围非常独特，到处都是书，还有轻柔的音乐。",
+     "cefr": "B1"
     },
     {
      "w": "génial",
      "lemma": "génial",
      "pos": "adj.",
-     "zh": "棒极了的"
+     "zh": "棒极了的",
+     "ipa": "ʒenjal",
+     "def": "Excellent, formidable, très bien, extraordinaire.",
+     "ex_fr": "Ce film est génial, tu devrais absolument le regarder !",
+     "ex_zh": "这部电影太棒了，你绝对应该看看！",
+     "cefr": "A2"
     },
     {
      "w": "bobines de film",
      "lemma": "bobine de film",
      "pos": "n.f.",
-     "zh": "电影胶片"
+     "zh": "电影胶片",
+     "ipa": "bɔbin də film",
+     "def": "Rouleau sur lequel est enroulée une pellicule de cinéma ou une bande magnétique.",
+     "ex_fr": "Les anciennes bobines de film sont des objets de collection pour les cinéphiles.",
+     "ex_zh": "老电影胶片是电影爱好者的收藏品。",
+     "cefr": "B2"
     }
    ],
    "i": 54
@@ -954,13 +1329,23 @@
      "w": "collection",
      "lemma": "collection",
      "pos": "n.f.",
-     "zh": "收藏品"
+     "zh": "收藏品",
+     "ipa": "kɔlɛksjɔ̃",
+     "def": "Ensemble d'objets rassemblés par une personne, souvent par intérêt ou passion.",
+     "ex_fr": "Il a une impressionnante collection de timbres du monde entier.",
+     "ex_zh": "他收藏了大量的世界邮票。",
+     "cefr": "A2"
     },
     {
      "w": "amour pour",
      "lemma": "amour pour",
      "pos": "loc.",
-     "zh": "对...的热爱"
+     "zh": "对...的热爱",
+     "ipa": "amuʁ puʁ",
+     "def": "Sentiment d'affection ou de passion très fort envers quelque chose ou quelqu'un.",
+     "ex_fr": "Son amour pour la musique est évident dans tout ce qu'il compose.",
+     "ex_zh": "他对音乐的热爱在他所创作的一切中都显而易见。",
+     "cefr": "B1"
     }
    ],
    "i": 55
@@ -975,7 +1360,12 @@
      "w": "vintage",
      "lemma": "vintage",
      "pos": "adj.",
-     "zh": "复古的，经典的"
+     "zh": "复古的，经典的",
+     "ipa": "vintɑʒ",
+     "def": "Qui date d'une époque ancienne mais qui est toujours à la mode, apprécié ou de bonne qualité.",
+     "ex_fr": "J'ai trouvé une robe vintage magnifique dans une friperie.",
+     "ex_zh": "我在一家旧货店找到了一件漂亮的复古连衣裙。",
+     "cefr": "B1"
     }
    ],
    "i": 56
@@ -990,13 +1380,23 @@
      "w": "sympa",
      "lemma": "sympa",
      "pos": "adj.",
-     "zh": "友好的，不错的"
+     "zh": "友好的，不错的",
+     "ipa": "sɛ̃pa",
+     "def": "Abréviation de \"sympathique\", qui est agréable, gentil.",
+     "ex_fr": "C'est une personne très sympa, j'aime passer du temps avec elle.",
+     "ex_zh": "她是一个非常友好的人，我喜欢和她一起度过时光。",
+     "cefr": "A2"
     },
     {
      "w": "invitée",
      "lemma": "inviter",
      "pos": "v.",
-     "zh": "被邀请的（阴性）"
+     "zh": "被邀请的（阴性）",
+     "ipa": "ɛ̃vite",
+     "def": "Demander à quelqu'un de venir à un événement, dans un lieu ou à un repas.",
+     "ex_fr": "J'ai invité mes amis à dîner chez moi ce samedi soir.",
+     "ex_zh": "我邀请了我的朋友们这个周六晚上来我家吃晚饭。",
+     "cefr": "A1"
     }
    ],
    "i": 57
@@ -1011,13 +1411,23 @@
      "w": "représentent",
      "lemma": "représenter",
      "pos": "v.",
-     "zh": "代表"
+     "zh": "代表",
+     "ipa": "ʁəpʁezɑ̃te",
+     "def": "Agir au nom de quelqu'un ou de quelque chose, défendre ses intérêts ou le symboliser.",
+     "ex_fr": "Cette agence représente plusieurs artistes célèbres dans le monde du cinéma.",
+     "ex_zh": "这家经纪公司代理着几位著名电影艺术家。",
+     "cefr": "B1"
     },
     {
      "w": "faire de la pub",
      "lemma": "faire de la pub",
      "pos": "loc.",
-     "zh": "做广告"
+     "zh": "做广告",
+     "ipa": "fɛʁ də la pyb",
+     "def": "Promouvoir un produit, un service ou une entreprise par la publicité (familier).",
+     "ex_fr": "Pour vendre plus de produits, il faut faire de la pub à la télévision et sur internet.",
+     "ex_zh": "为了销售更多产品，需要在电视和互联网上做广告。",
+     "cefr": "B1"
     }
    ],
    "i": 58
@@ -1032,19 +1442,34 @@
      "w": "créateurs de contenu",
      "lemma": "créateur de contenu",
      "pos": "n.m.",
-     "zh": "内容创作者"
+     "zh": "内容创作者",
+     "ipa": "kʁeatœʁ də kɔ̃tny",
+     "def": "Personne qui produit du contenu original (vidéos, articles, photos, podcasts) pour internet ou les réseaux sociaux.",
+     "ex_fr": "De nombreux créateurs de contenu vivent de leurs vidéos en ligne et de leurs partenariats.",
+     "ex_zh": "许多内容创作者通过在线视频和合作谋生。",
+     "cefr": "B2"
     },
     {
      "w": "influenceurs",
      "lemma": "influenceur",
      "pos": "n.m.",
-     "zh": "网红，影响者"
+     "zh": "网红，影响者",
+     "ipa": "ɛ̃flyɑ̃sœʁ",
+     "def": "Personne qui a une grande audience sur les réseaux sociaux et qui peut influencer les opinions ou les achats de sa communauté.",
+     "ex_fr": "Les marques collaborent avec des influenceurs pour toucher un public plus jeune et plus large.",
+     "ex_zh": "品牌与网红合作以触达更年轻、更广泛的受众。",
+     "cefr": "B2"
     },
     {
      "w": "essaie",
      "lemma": "essayer",
      "pos": "v.",
-     "zh": "尝试，试用"
+     "zh": "尝试，试用",
+     "ipa": "esɛje",
+     "def": "Tester quelque chose pour voir si cela convient, fonctionne ou plaît.",
+     "ex_fr": "Je voudrais essayer cette nouvelle recette de gâteau au chocolat.",
+     "ex_zh": "我想尝试一下这个新巧克力蛋糕食谱。",
+     "cefr": "A1"
     }
    ],
    "i": 59
@@ -1059,7 +1484,12 @@
      "w": "communauté",
      "lemma": "communauté",
      "pos": "n.f.",
-     "zh": "社群，社区"
+     "zh": "社群，社区",
+     "ipa": "kɔmynote",
+     "def": "Groupe de personnes partageant des intérêts, des caractéristiques ou un lieu de vie communs.",
+     "ex_fr": "Il a une grande communauté de fans sur les réseaux sociaux qui le soutiennent.",
+     "ex_zh": "他在社交媒体上拥有庞大的支持者粉丝群。",
+     "cefr": "B1"
     }
    ],
    "i": 60
@@ -1074,13 +1504,23 @@
      "w": "plu",
      "lemma": "plaire",
      "pos": "v.",
-     "zh": "喜欢，中意"
+     "zh": "喜欢，中意",
+     "ipa": "plɛʁ",
+     "def": "Être agréable à quelqu'un, lui convenir, lui faire plaisir.",
+     "ex_fr": "Ce livre m'a beaucoup plu, je l'ai lu d'une traite en une journée.",
+     "ex_zh": "我非常喜欢这本书，我一天之内一口气读完了。",
+     "cefr": "A2"
     },
     {
      "w": "payée",
      "lemma": "payer",
      "pos": "v.",
-     "zh": "被支付的，收钱的（阴性）"
+     "zh": "被支付的，收钱的（阴性）",
+     "ipa": "peje",
+     "def": "Donner de l'argent en échange d'un bien, d'un service ou pour s'acquitter d'une dette.",
+     "ex_fr": "N'oublie pas de payer tes factures d'électricité à temps.",
+     "ex_zh": "别忘了按时支付你的电费账单。",
+     "cefr": "A1"
     }
    ],
    "i": 61
@@ -1103,13 +1543,23 @@
      "w": "d'ailleurs",
      "lemma": "d'ailleurs",
      "pos": "adv.",
-     "zh": "而且，此外"
+     "zh": "而且，此外",
+     "ipa": "dajœʁ",
+     "def": "Introduit une information supplémentaire ou une précision.",
+     "ex_fr": "J'ai faim, d'ailleurs, il est l'heure de manger.",
+     "ex_zh": "我饿了，顺便说一句，该吃饭了。",
+     "cefr": "B1"
     },
     {
      "w": "de mon propre gré",
      "lemma": "de son propre gré",
      "pos": "loc.",
-     "zh": "自愿地，主动地"
+     "zh": "自愿地，主动地",
+     "ipa": "də sɔ̃ pʁɔpʁ ɡʁe",
+     "def": "Volontairement, sans y être forcé ou contraint par quelqu'un d'autre.",
+     "ex_fr": "Il a décidé de partir de son propre gré, personne ne l'a poussé.",
+     "ex_zh": "他自愿决定离开，没有人强迫他。",
+     "cefr": "B2"
     }
    ],
    "i": 63
@@ -1124,19 +1574,34 @@
      "w": "retrouve",
      "lemma": "retrouver",
      "pos": "v.",
-     "zh": "再次见到，与...会合"
+     "zh": "再次见到，与...会合",
+     "ipa": "ʁətʁuve",
+     "def": "Rencontrer quelqu'un à nouveau, ou après un certain temps, à un endroit convenu.",
+     "ex_fr": "Je retrouve mes amis au café ce soir pour discuter.",
+     "ex_zh": "今晚我会在咖啡馆和我的朋友们见面聊天。",
+     "cefr": "A2"
     },
     {
      "w": "pièce de théâtre",
      "lemma": "pièce de théâtre",
      "pos": "n.f.",
-     "zh": "话剧，戏剧"
+     "zh": "话剧，戏剧",
+     "ipa": "pjɛs də teatʁ",
+     "def": "Œuvre littéraire écrite pour être jouée par des acteurs sur une scène.",
+     "ex_fr": "Nous avons vu une excellente pièce de théâtre hier soir, très émouvante.",
+     "ex_zh": "昨晚我们看了一部很棒的戏剧，非常感人。",
+     "cefr": "B1"
     },
     {
      "w": "Théâtre",
      "lemma": "théâtre",
      "pos": "n.m.",
-     "zh": "剧院"
+     "zh": "剧院",
+     "ipa": "teatʁ",
+     "def": "Art de la représentation scénique ou lieu où l'on joue des pièces de théâtre.",
+     "ex_fr": "J'adore aller au théâtre pour voir des spectacles vivants.",
+     "ex_zh": "我喜欢去剧院看现场表演。",
+     "cefr": "A2"
     }
    ],
    "i": 64
@@ -1151,13 +1616,23 @@
      "w": "Il paraît que",
      "lemma": "il paraît que",
      "pos": "loc.",
-     "zh": "据说，听起来"
+     "zh": "据说，听起来",
+     "ipa": "il paʁɛ kə",
+     "def": "On dit que, il semble que (pour rapporter une information non confirmée ou une rumeur).",
+     "ex_fr": "Il paraît qu'il va faire beau ce week-end, parfait pour une balade.",
+     "ex_zh": "听说这个周末天气会很好，非常适合散步。",
+     "cefr": "B1"
     },
     {
      "w": "recommandé",
      "lemma": "recommander",
      "pos": "v.",
-     "zh": "推荐"
+     "zh": "推荐",
+     "ipa": "ʁəkɔmɑ̃de",
+     "def": "Conseiller quelque chose ou quelqu'un comme étant bon, utile ou de qualité.",
+     "ex_fr": "Je te recommande ce restaurant, la cuisine est délicieuse et le service impeccable.",
+     "ex_zh": "我向你推荐这家餐厅，菜肴很美味，服务也无可挑剔。",
+     "cefr": "B1"
     }
    ],
    "i": 65
@@ -1172,13 +1647,23 @@
      "w": "framboise",
      "lemma": "framboise",
      "pos": "n.f.",
-     "zh": "覆盆子"
+     "zh": "覆盆子",
+     "ipa": "fʁɑ̃bwaz",
+     "def": "Petit fruit rouge et sucré, souvent utilisé en pâtisserie ou consommé frais.",
+     "ex_fr": "J'ai cueilli des framboises fraîches dans le jardin pour faire une tarte.",
+     "ex_zh": "我在花园里采摘了新鲜的覆盆子来做馅饼。",
+     "cefr": "A2"
     },
     {
      "w": "en tout cas",
      "lemma": "en tout cas",
      "pos": "loc.",
-     "zh": "无论如何，总之"
+     "zh": "无论如何，总之",
+     "ipa": "ɑ̃ tu ka",
+     "def": "Quoi qu'il arrive, de toute façon, au moins (pour confirmer une information ou une intention).",
+     "ex_fr": "Je ne sais pas s'il viendra, mais en tout cas, je serai là à l'heure.",
+     "ex_zh": "我不知道他会不会来，但无论如何，我都会准时到那里。",
+     "cefr": "B1"
     }
    ],
    "i": 66
@@ -1193,7 +1678,12 @@
      "w": "vas-y",
      "lemma": "vas-y",
      "pos": "loc.",
-     "zh": "去吧，加油"
+     "zh": "去吧，加油",
+     "ipa": "vazi",
+     "def": "Allez-y, fais-le, n'hésite pas (familier, pour encourager ou donner la permission).",
+     "ex_fr": "Si tu veux essayer le nouveau jeu, vas-y, n'aie pas peur !",
+     "ex_zh": "如果你想尝试新游戏，那就去吧，别害怕！",
+     "cefr": "A2"
     }
    ],
    "i": 67
@@ -1208,13 +1698,23 @@
      "w": "mignonne",
      "lemma": "mignon",
      "pos": "adj.",
-     "zh": "可爱的"
+     "zh": "可爱的",
+     "ipa": "miɲɔ̃",
+     "def": "Joli, charmant, souvent pour quelque chose de petit, d'enfantin ou d'adorable.",
+     "ex_fr": "Ce petit chaton est vraiment mignon avec ses grands yeux bleus.",
+     "ex_zh": "这只小猫咪真可爱，有着大大的蓝眼睛。",
+     "cefr": "A2"
     },
     {
      "w": "entre girls",
      "lemma": "entre girls",
      "pos": "loc.",
-     "zh": "女生之间"
+     "zh": "女生之间",
+     "ipa": "ɑ̃tʁ ɡœʁlz",
+     "def": "Entre filles (familier, souvent avec une connotation de complicité féminine ou de moment réservé aux femmes).",
+     "ex_fr": "On a passé une super soirée entre girls à discuter et rire sans les garçons.",
+     "ex_zh": "我们度过了一个很棒的姐妹之夜，没有男生，只有我们聊天说笑。",
+     "cefr": "B2"
     }
    ],
    "i": 68
@@ -1237,13 +1737,23 @@
      "w": "sale tronche",
      "lemma": "sale tronche",
      "pos": "loc.",
-     "zh": "糟糕的脸色，丑脸"
+     "zh": "糟糕的脸色，丑脸",
+     "ipa": "sal tʁɔ̃ʃ",
+     "def": "Visage fatigué, pas beau, avec des cernes ou l'air malade (familier, péjoratif).",
+     "ex_fr": "Après une nuit blanche à travailler, j'avais une sale tronche ce matin.",
+     "ex_zh": "熬夜工作之后，我今天早上脸色很差。",
+     "cefr": "C1"
     },
     {
      "w": "explosée",
      "lemma": "explosé",
      "pos": "adj.",
-     "zh": "累坏了的"
+     "zh": "累坏了的",
+     "ipa": "ɛksploze",
+     "def": "Très fatigué, épuisé, à bout de forces (familier).",
+     "ex_fr": "Après le marathon, j'étais complètement explosé et je n'avais qu'une envie : dormir.",
+     "ex_zh": "马拉松之后，我完全累垮了，只想睡觉。",
+     "cefr": "B2"
     }
    ],
    "i": 70
@@ -1258,7 +1768,12 @@
      "w": "franchement",
      "lemma": "franchement",
      "pos": "adv.",
-     "zh": "说实话，坦率地"
+     "zh": "说实话，坦率地",
+     "ipa": "fʁɑ̃ʃmɑ̃",
+     "def": "Sincèrement, honnêtement, pour exprimer son opinion de manière directe.",
+     "ex_fr": "Franchement, je n'ai pas aimé ce film, je l'ai trouvé ennuyeux.",
+     "ex_zh": "说实话，我不喜欢这部电影，我觉得它很无聊。",
+     "cefr": "B1"
     }
    ],
    "i": 71
@@ -1273,13 +1788,23 @@
      "w": "pièce",
      "lemma": "pièce",
      "pos": "n.f.",
-     "zh": "戏剧，剧本"
+     "zh": "戏剧，剧本",
+     "ipa": "pjɛs",
+     "def": "Abréviation de \"pièce de théâtre\".",
+     "ex_fr": "La pièce que nous avons vue hier était très émouvante et bien jouée.",
+     "ex_zh": "我们昨天看的那部剧非常感人，表演也很棒。",
+     "cefr": "B1"
     },
     {
      "w": "en fait",
      "lemma": "en fait",
      "pos": "loc.",
-     "zh": "实际上"
+     "zh": "实际上",
+     "ipa": "ɑ̃ fɛt",
+     "def": "En réalité, pour corriger ou préciser une information, ou pour introduire une explication.",
+     "ex_fr": "Je pensais qu'il était en retard, mais en fait, il était déjà là depuis une heure.",
+     "ex_zh": "我以为他迟到了，但实际上他已经在这里一个小时了。",
+     "cefr": "A2"
     }
    ],
    "i": 72
@@ -1294,19 +1819,34 @@
      "w": "directrice com",
      "lemma": "directrice com",
      "pos": "n.f.",
-     "zh": "公关总监"
+     "zh": "公关总监",
+     "ipa": "diʁɛktʁis kɔm",
+     "def": "Abréviation de \"directrice de la communication\", la personne responsable de l'image et des relations publiques d'une entreprise.",
+     "ex_fr": "La directrice com a organisé l'événement avec brio et a géré tous les médias.",
+     "ex_zh": "传播总监出色地组织了这次活动，并管理了所有媒体。",
+     "cefr": "C1"
     },
     {
      "w": "abonnée",
      "lemma": "abonné",
      "pos": "n.f.",
-     "zh": "订阅者，会员"
+     "zh": "订阅者，会员",
+     "ipa": "abɔne",
+     "def": "Personne qui a souscrit un abonnement à un service, un magazine, une chaîne, etc.",
+     "ex_fr": "Les abonnés à notre newsletter reçoivent des réductions spéciales chaque mois.",
+     "ex_zh": "我们时事通讯的订阅者每月都会收到特别折扣。",
+     "cefr": "B1"
     },
     {
      "w": "de longue date",
      "lemma": "de longue date",
      "pos": "loc.",
-     "zh": "长期以来，很久以前"
+     "zh": "长期以来，很久以前",
+     "ipa": "də lɔ̃ɡ dat",
+     "def": "Depuis longtemps, depuis une période étendue.",
+     "ex_fr": "C'est un ami de longue date, nous nous connaissons depuis l'enfance.",
+     "ex_zh": "他是我多年的老朋友，我们从小就认识。",
+     "cefr": "B2"
     }
    ],
    "i": 73
@@ -1321,7 +1861,12 @@
      "w": "les Molières",
      "lemma": "les Molières",
      "pos": "n.m.pl.",
-     "zh": "莫里哀奖（法国戏剧奖项）"
+     "zh": "莫里哀奖（法国戏剧奖项）",
+     "ipa": "le mɔljɛʁ",
+     "def": "Cérémonie de récompenses annuelle qui honore les meilleures créations et artistes du théâtre français.",
+     "ex_fr": "Les Molières récompensent chaque année les meilleures pièces et artistes de théâtre en France.",
+     "ex_zh": "莫里哀奖每年表彰法国最佳戏剧和戏剧艺术家。",
+     "cefr": "C1"
     }
    ],
    "i": 74
@@ -1344,7 +1889,12 @@
      "w": "génial",
      "lemma": "génial",
      "pos": "adj.",
-     "zh": "棒极了的"
+     "zh": "棒极了的",
+     "ipa": "ʒenjal",
+     "def": "Excellent, formidable, très bien, extraordinaire.",
+     "ex_fr": "Ce film est génial, tu devrais absolument le regarder !",
+     "ex_zh": "这部电影太棒了，你绝对应该看看！",
+     "cefr": "A2"
     }
    ],
    "i": 76
@@ -1359,7 +1909,12 @@
      "w": "malheureusement",
      "lemma": "malheureusement",
      "pos": "adv.",
-     "zh": "不幸地"
+     "zh": "不幸地",
+     "ipa": "malœʁøzmɑ̃",
+     "def": "Par malheur, de manière regrettable, c'est dommage.",
+     "ex_fr": "Malheureusement, le concert a été annulé à cause de la pluie battante.",
+     "ex_zh": "不幸的是，音乐会因大雨而取消了。",
+     "cefr": "A2"
     }
    ],
    "i": 77
@@ -1382,7 +1937,12 @@
      "w": "adorer",
      "lemma": "adorer",
      "pos": "v.",
-     "zh": "非常喜欢"
+     "zh": "非常喜欢",
+     "ipa": "adɔʁe",
+     "def": "Aimer beaucoup, passionnément, avec un grand enthousiasme.",
+     "ex_fr": "J'adore le chocolat, c'est mon péché mignon absolu.",
+     "ex_zh": "我非常喜欢巧克力，这是我绝对的嗜好。",
+     "cefr": "A2"
     }
    ],
    "i": 79
@@ -1397,7 +1957,12 @@
      "w": "incroyable",
      "lemma": "incroyable",
      "pos": "adj.",
-     "zh": "令人难以置信的，棒极了的"
+     "zh": "令人难以置信的，棒极了的",
+     "ipa": "ɛ̃kʁwajabl",
+     "def": "Extraordinaire, étonnant, difficile à croire, formidable.",
+     "ex_fr": "Le spectacle était incroyable, j'ai été émerveillé du début à la fin.",
+     "ex_zh": "表演太棒了，我从头到尾都惊叹不已。",
+     "cefr": "B1"
     }
    ],
    "i": 80
@@ -1412,19 +1977,34 @@
      "w": "thriller politique",
      "lemma": "thriller politique",
      "pos": "n.m.",
-     "zh": "政治惊悚片"
+     "zh": "政治惊悚片",
+     "ipa": "tʁilɛʁ pɔlitik",
+     "def": "Genre de film ou de roman à suspense dont l'intrigue est liée au monde politique, aux complots et aux enjeux de pouvoir.",
+     "ex_fr": "Ce thriller politique explore les coulisses sombres du pouvoir et les manipulations.",
+     "ex_zh": "这部政治惊悚片探讨了权力背后黑暗的幕后操作和操纵。",
+     "cefr": "C1"
     },
     {
      "w": "campagne présidentielle",
      "lemma": "campagne présidentielle",
      "pos": "n.f.",
-     "zh": "总统竞选"
+     "zh": "总统竞选",
+     "ipa": "kɑ̃paɲ pʁezidɑ̃sjɛl",
+     "def": "Période précédant une élection présidentielle, pendant laquelle les candidats font leur promotion et débattent de leurs idées.",
+     "ex_fr": "La campagne présidentielle est souvent très intense et médiatisée, avec de nombreux débats.",
+     "ex_zh": "总统竞选通常非常激烈且备受媒体关注，伴随着许多辩论。",
+     "cefr": "B2"
     },
     {
      "w": "magouilles",
      "lemma": "magouille",
      "pos": "n.f.pl.",
-     "zh": "阴谋诡计，猫腻"
+     "zh": "阴谋诡计，猫腻",
+     "ipa": "maɡuj",
+     "def": "Manœuvre malhonnête, combine douteuse, souvent pour obtenir un avantage (familier, péjoratif).",
+     "ex_fr": "Il y a eu des magouilles financières dans cette affaire, c'est inacceptable.",
+     "ex_zh": "这件事涉及金融欺诈，这是不可接受的。",
+     "cefr": "C1"
     }
    ],
    "i": 81
@@ -1439,13 +2019,23 @@
      "w": "mise en scène",
      "lemma": "mise en scène",
      "pos": "loc.",
-     "zh": "舞台布景，导演"
+     "zh": "舞台布景，导演",
+     "ipa": "miz ɑ̃ sɛn",
+     "def": "Manière d'organiser un spectacle, un film, ou de présenter une situation pour produire un certain effet.",
+     "ex_fr": "La mise en scène de cette pièce était très originale et a surpris le public.",
+     "ex_zh": "这部剧的舞台布景非常独特，让观众感到惊喜。",
+     "cefr": "B2"
     },
     {
      "w": "doués",
      "lemma": "doué",
      "pos": "adj.",
-     "zh": "有天赋的，有才华的"
+     "zh": "有天赋的，有才华的",
+     "ipa": "dwe",
+     "def": "Qui a des aptitudes, des talents naturels pour quelque chose, qui est talentueux.",
+     "ex_fr": "Il est très doué pour la musique, il joue de plusieurs instruments avec facilité.",
+     "ex_zh": "他很有音乐天赋，能轻松演奏多种乐器。",
+     "cefr": "B1"
     }
    ],
    "i": 82
@@ -1460,19 +2050,34 @@
      "w": "de toute façon",
      "lemma": "de toute façon",
      "pos": "loc.",
-     "zh": "无论如何，反正"
+     "zh": "无论如何，反正",
+     "ipa": "də tut fasɔ̃",
+     "def": "Quoi qu'il arrive, en tout cas, peu importe les circonstances.",
+     "ex_fr": "Je ne peux pas venir à la fête, de toute façon, j'ai déjà d'autres projets.",
+     "ex_zh": "我不能来参加派对，反正我也有其他计划了。",
+     "cefr": "B1"
     },
     {
      "w": "milieu du théâtre",
      "lemma": "milieu du théâtre",
      "pos": "loc.",
-     "zh": "戏剧界"
+     "zh": "戏剧界",
+     "ipa": "miljø dy teatʁ",
+     "def": "Ensemble des personnes qui travaillent ou sont impliquées dans le domaine du théâtre (acteurs, metteurs en scène, techniciens, etc.).",
+     "ex_fr": "Il connaît bien le milieu du théâtre parisien, il y a travaillé pendant des années.",
+     "ex_zh": "他对巴黎戏剧界很熟悉，在那里工作了多年。",
+     "cefr": "C1"
     },
     {
      "w": "s'y connaissent bien",
      "lemma": "s'y connaître bien",
      "pos": "loc.",
-     "zh": "精通，了解"
+     "zh": "精通，了解",
+     "ipa": "s'i kɔnɛtʁ bjɛ̃",
+     "def": "Avoir de bonnes connaissances, être expert dans un domaine spécifique.",
+     "ex_fr": "Mon père s'y connaît bien en voitures anciennes, il peut tout réparer.",
+     "ex_zh": "我父亲对老爷车很懂行，他什么都能修。",
+     "cefr": "B2"
     }
    ],
    "i": 83
@@ -1487,7 +2092,12 @@
      "w": "conseille",
      "lemma": "conseiller",
      "pos": "v.",
-     "zh": "建议"
+     "zh": "建议",
+     "ipa": "kɔ̃sɛje",
+     "def": "Donner un avis, une recommandation à quelqu'un pour l'aider à prendre une décision.",
+     "ex_fr": "Je te conseille de prendre le train, c'est plus rapide et moins stressant.",
+     "ex_zh": "我建议你坐火车，这样更快，压力也更小。",
+     "cefr": "A2"
     }
    ],
    "i": 84
@@ -1502,7 +2112,12 @@
      "w": "génial",
      "lemma": "génial",
      "pos": "adj.",
-     "zh": "棒极了的"
+     "zh": "棒极了的",
+     "ipa": "ʒenjal",
+     "def": "Excellent, formidable, très bien, extraordinaire.",
+     "ex_fr": "Ce film est génial, tu devrais absolument le regarder !",
+     "ex_zh": "这部电影太棒了，你绝对应该看看！",
+     "cefr": "A2"
     }
    ],
    "i": 85
@@ -1517,13 +2132,23 @@
      "w": "pas du tout",
      "lemma": "pas du tout",
      "pos": "loc.",
-     "zh": "一点也不"
+     "zh": "一点也不",
+     "ipa": "pa dy tu",
+     "def": "Absolument pas, en aucune manière (pour exprimer un refus ou une négation forte).",
+     "ex_fr": "Tu es fatigué après cette longue journée ? Non, pas du tout !",
+     "ex_zh": "你忙了一天累了吗？不，一点也不！",
+     "cefr": "A1"
     },
     {
      "w": "déçu",
      "lemma": "déçu",
      "pos": "adj.",
-     "zh": "失望的"
+     "zh": "失望的",
+     "ipa": "desy",
+     "def": "Qui ressent de la tristesse ou de la frustration parce que ses attentes n'ont pas été satisfaites.",
+     "ex_fr": "J'ai été déçu par la fin du film, je m'attendais à autre chose.",
+     "ex_zh": "我对电影的结局感到失望，我期待的是别的东西。",
+     "cefr": "B1"
     }
    ],
    "i": 86
@@ -1538,13 +2163,23 @@
      "w": "y retourne",
      "lemma": "y retourner",
      "pos": "loc.",
-     "zh": "再回去"
+     "zh": "再回去",
+     "ipa": "i ʁətuʁne",
+     "def": "Revenir à un endroit où l'on est déjà allé.",
+     "ex_fr": "J'ai adoré ce restaurant, je vais y retourner bientôt avec ma famille.",
+     "ex_zh": "我很喜欢这家餐厅，我很快会和我的家人再去。",
+     "cefr": "A2"
     },
     {
      "w": "cette fois-ci",
      "lemma": "cette fois-ci",
      "pos": "loc.",
-     "zh": "这次"
+     "zh": "这次",
+     "ipa": "sɛt fwas i",
+     "def": "Pour cette occasion précise, à ce moment-là, par opposition aux fois précédentes.",
+     "ex_fr": "Cette fois-ci, je ne ferai pas la même erreur, j'ai appris de mes fautes.",
+     "ex_zh": "这次我不会再犯同样的错误了，我从我的错误中吸取了教训。",
+     "cefr": "B1"
     }
    ],
    "i": 87
@@ -1559,13 +2194,23 @@
      "w": "pièce",
      "lemma": "pièce",
      "pos": "n.f.",
-     "zh": "戏剧，剧本"
+     "zh": "戏剧，剧本",
+     "ipa": "pjɛs",
+     "def": "Abréviation de \"pièce de théâtre\".",
+     "ex_fr": "La pièce que nous avons vue hier était très émouvante et bien jouée.",
+     "ex_zh": "我们昨天看的那部剧非常感人，表演也很棒。",
+     "cefr": "B1"
     },
     {
      "w": "framboise",
      "lemma": "framboise",
      "pos": "n.f.",
-     "zh": "覆盆子"
+     "zh": "覆盆子",
+     "ipa": "fʁɑ̃bwaz",
+     "def": "Petit fruit rouge et sucré, souvent utilisé en pâtisserie ou consommé frais.",
+     "ex_fr": "J'ai cueilli des framboises fraîches dans le jardin pour faire une tarte.",
+     "ex_zh": "我在花园里采摘了新鲜的覆盆子来做馅饼。",
+     "cefr": "A2"
     }
    ],
    "i": 88
@@ -1580,13 +2225,23 @@
      "w": "copine",
      "lemma": "copine",
      "pos": "n.f.",
-     "zh": "朋友，女友"
+     "zh": "朋友，女友",
+     "ipa": "kɔpin",
+     "def": "Amie proche (familier). Peut aussi désigner une petite amie.",
+     "ex_fr": "Je vais passer la soirée avec mes copines.",
+     "ex_zh": "我将和我的女朋友们一起度过这个晚上。",
+     "cefr": "A2"
     },
     {
      "w": "génial",
      "lemma": "génial",
      "pos": "adj.",
-     "zh": "棒极了的"
+     "zh": "棒极了的",
+     "ipa": "ʒenjal",
+     "def": "Excellent, formidable, très bien, extraordinaire.",
+     "ex_fr": "Ce film est génial, tu devrais absolument le regarder !",
+     "ex_zh": "这部电影太棒了，你绝对应该看看！",
+     "cefr": "A2"
     }
    ],
    "i": 89
@@ -1601,13 +2256,23 @@
      "w": "blush",
      "lemma": "blush",
      "pos": "n.m.",
-     "zh": "腮红"
+     "zh": "腮红",
+     "ipa": "blœʃ",
+     "def": "Produit de maquillage, souvent en poudre ou crème, appliqué sur les joues pour donner de la couleur et de l'éclat.",
+     "ex_fr": "J'ai mis un petit peu de blush pour avoir bonne mine et un teint frais.",
+     "ex_zh": "我涂了点腮红，让自己气色好一点，肤色清新。",
+     "cefr": "B2"
     },
     {
      "w": "on dirait que",
      "lemma": "on dirait que",
      "pos": "loc.",
-     "zh": "看起来好像"
+     "zh": "看起来好像",
+     "ipa": "ɔ diʁɛ kə",
+     "def": "Cela semble que, il semble que.",
+     "ex_fr": "On dirait qu'il va pleuvoir.",
+     "ex_zh": "看起来要下雨了。",
+     "cefr": "A2"
     }
    ],
    "i": 90
@@ -1622,7 +2287,12 @@
      "w": "fatiguée",
      "lemma": "fatigué",
      "pos": "adj.",
-     "zh": "疲惫的"
+     "zh": "疲惫的",
+     "ipa": "fatige",
+     "def": "Qui manque d'énergie, qui a besoin de repos.",
+     "ex_fr": "Après une longue journée de travail, je suis très fatigué.",
+     "ex_zh": "漫长的工作日后，我非常疲惫。",
+     "cefr": "A1"
     }
    ],
    "i": 91
@@ -1637,7 +2307,12 @@
      "w": "pas du tout",
      "lemma": "pas du tout",
      "pos": "loc.",
-     "zh": "一点也不"
+     "zh": "一点也不",
+     "ipa": "pa dy tu",
+     "def": "Absolument pas, en aucune manière (pour exprimer un refus ou une négation forte).",
+     "ex_fr": "Tu es fatigué après cette longue journée ? Non, pas du tout !",
+     "ex_zh": "你忙了一天累了吗？不，一点也不！",
+     "cefr": "A1"
     }
    ],
    "i": 92
@@ -1652,13 +2327,23 @@
      "w": "malade",
      "lemma": "malade",
      "pos": "adj.",
-     "zh": "生病的"
+     "zh": "生病的",
+     "ipa": "malad",
+     "def": "Qui souffre d'une maladie, qui n'est pas en bonne santé.",
+     "ex_fr": "Mon enfant est malade, il a de la fièvre.",
+     "ex_zh": "我的孩子生病了，他发烧了。",
+     "cefr": "A1"
     },
     {
      "w": "toute la nuit",
      "lemma": "toute la nuit",
      "pos": "loc.",
-     "zh": "整夜"
+     "zh": "整夜",
+     "ipa": "tut la nɥi",
+     "def": "Pendant toute la durée de la nuit, du soir au matin.",
+     "ex_fr": "J'ai étudié toute la nuit pour mon examen.",
+     "ex_zh": "为了考试我熬夜学习了一整晚。",
+     "cefr": "A2"
     }
    ],
    "i": 93
@@ -1673,13 +2358,23 @@
      "w": "il a fallu",
      "lemma": "il falloir",
      "pos": "loc.",
-     "zh": "必须，需要"
+     "zh": "必须，需要",
+     "ipa": "il falwaʁ",
+     "def": "Être nécessaire, obligatoire. (Impersonnel)",
+     "ex_fr": "Il faut que tu fasses tes devoirs.",
+     "ex_zh": "你必须做作业。",
+     "cefr": "A1"
     },
     {
      "w": "fasse ses besoins",
      "lemma": "faire ses besoins",
      "pos": "loc.",
-     "zh": "大小便"
+     "zh": "大小便",
+     "ipa": "fɛʁ se bəzwɛ",
+     "def": "Uriner ou déféquer (souvent pour les animaux ou de manière polie).",
+     "ex_fr": "Le chien doit sortir pour faire ses besoins.",
+     "ex_zh": "狗需要出去大小便。",
+     "cefr": "B1"
     }
    ],
    "i": 94
@@ -1694,7 +2389,12 @@
      "w": "en revanche",
      "lemma": "en revanche",
      "pos": "loc.",
-     "zh": "相反，然而"
+     "zh": "相反，然而",
+     "ipa": "ɑ ʁəvɑʃ",
+     "def": "Par contre, d'un autre côté, pour compenser.",
+     "ex_fr": "Il fait froid, en revanche le soleil brille.",
+     "ex_zh": "天气很冷，但阳光明媚。",
+     "cefr": "B1"
     }
    ],
    "i": 95
@@ -1717,7 +2417,12 @@
      "w": "prévient",
      "lemma": "prévenir",
      "pos": "v.",
-     "zh": "提醒，预先告知"
+     "zh": "提醒，预先告知",
+     "ipa": "pʁevniʁ",
+     "def": "Informer quelqu'un à l'avance.",
+     "ex_fr": "N'oublie pas de me prévenir si tu es en retard.",
+     "ex_zh": "如果你迟到了，别忘了通知我。",
+     "cefr": "A2"
     }
    ],
    "i": 97
@@ -1732,19 +2437,34 @@
      "w": "fatiguée",
      "lemma": "fatigué",
      "pos": "adj.",
-     "zh": "疲惫的"
+     "zh": "疲惫的",
+     "ipa": "fatige",
+     "def": "Qui manque d'énergie, qui a besoin de repos.",
+     "ex_fr": "Après une longue journée de travail, je suis très fatigué.",
+     "ex_zh": "漫长的工作日后，我非常疲惫。",
+     "cefr": "A1"
     },
     {
      "w": "sopalin",
      "lemma": "sopalin",
      "pos": "n.m.",
-     "zh": "厨房纸巾"
+     "zh": "厨房纸巾",
+     "ipa": "sopalɛ",
+     "def": "Marque déposée désignant un papier absorbant pour la cuisine.",
+     "ex_fr": "J'ai renversé de l'eau, passe-moi du sopalin.",
+     "ex_zh": "我把水洒了，给我拿些厨房纸。",
+     "cefr": "B1"
     },
     {
      "w": "vas-y",
      "lemma": "vas-y",
      "pos": "loc.",
-     "zh": "去吧，加油"
+     "zh": "去吧，加油",
+     "ipa": "vazi",
+     "def": "Allez-y, fais-le, n'hésite pas (familier, pour encourager ou donner la permission).",
+     "ex_fr": "Si tu veux essayer le nouveau jeu, vas-y, n'aie pas peur !",
+     "ex_zh": "如果你想尝试新游戏，那就去吧，别害怕！",
+     "cefr": "A2"
     }
    ],
    "i": 98
@@ -1759,7 +2479,12 @@
      "w": "besoin de",
      "lemma": "avoir besoin de",
      "pos": "loc.",
-     "zh": "需要"
+     "zh": "需要",
+     "ipa": "avwaʁ bəzwɛ də",
+     "def": "Nécessiter quelque chose, sentir le manque de quelque chose.",
+     "ex_fr": "J'ai besoin de vacances pour me reposer.",
+     "ex_zh": "我需要假期来休息。",
+     "cefr": "A1"
     }
    ],
    "i": 99
@@ -1774,7 +2499,12 @@
      "w": "en fait",
      "lemma": "en fait",
      "pos": "loc.",
-     "zh": "实际上"
+     "zh": "实际上",
+     "ipa": "ɑ̃ fɛt",
+     "def": "En réalité, pour corriger ou préciser une information, ou pour introduire une explication.",
+     "ex_fr": "Je pensais qu'il était en retard, mais en fait, il était déjà là depuis une heure.",
+     "ex_zh": "我以为他迟到了，但实际上他已经在这里一个小时了。",
+     "cefr": "A2"
     }
    ],
    "i": 100
@@ -1789,7 +2519,12 @@
      "w": "fasse ses besoins",
      "lemma": "faire ses besoins",
      "pos": "loc.",
-     "zh": "大小便"
+     "zh": "大小便",
+     "ipa": "fɛʁ se bəzwɛ",
+     "def": "Uriner ou déféquer (souvent pour les animaux ou de manière polie).",
+     "ex_fr": "Le chien doit sortir pour faire ses besoins.",
+     "ex_zh": "狗需要出去大小便。",
+     "cefr": "B1"
     }
    ],
    "i": 101
@@ -1804,7 +2539,12 @@
      "w": "sinon",
      "lemma": "sinon",
      "pos": "adv.",
-     "zh": "否则"
+     "zh": "否则",
+     "ipa": "sino",
+     "def": "Autrement, dans le cas contraire.",
+     "ex_fr": "Dépêche-toi, sinon nous allons rater le train.",
+     "ex_zh": "快点，否则我们会错过火车。",
+     "cefr": "A2"
     }
    ],
    "i": 102
@@ -1819,19 +2559,34 @@
      "w": "regrette",
      "lemma": "regretter",
      "pos": "v.",
-     "zh": "后悔"
+     "zh": "后悔",
+     "ipa": "ʁəɡʁɛte",
+     "def": "Éprouver du chagrin ou du remords pour quelque chose.",
+     "ex_fr": "Je regrette de ne pas avoir appris l'espagnol plus jeune.",
+     "ex_zh": "我后悔年轻时没有学西班牙语。",
+     "cefr": "B1"
     },
     {
      "w": "arrangé",
      "lemma": "arranger",
      "pos": "v.",
-     "zh": "安排，方便"
+     "zh": "安排，方便",
+     "ipa": "aʁɑʒe",
+     "def": "Mettre en ordre, organiser; être utile, convenir.",
+     "ex_fr": "Ce rendez-vous m'arrange bien, merci.",
+     "ex_zh": "这个约会对我来说很方便，谢谢。",
+     "cefr": "B1"
     },
     {
      "w": "en fait",
      "lemma": "en fait",
      "pos": "loc.",
-     "zh": "实际上"
+     "zh": "实际上",
+     "ipa": "ɑ̃ fɛt",
+     "def": "En réalité, pour corriger ou préciser une information, ou pour introduire une explication.",
+     "ex_fr": "Je pensais qu'il était en retard, mais en fait, il était déjà là depuis une heure.",
+     "ex_zh": "我以为他迟到了，但实际上他已经在这里一个小时了。",
+     "cefr": "A2"
     }
    ],
    "i": 103
@@ -1846,13 +2601,23 @@
      "w": "malade",
      "lemma": "malade",
      "pos": "adj.",
-     "zh": "生病的"
+     "zh": "生病的",
+     "ipa": "malad",
+     "def": "Qui souffre d'une maladie, qui n'est pas en bonne santé.",
+     "ex_fr": "Mon enfant est malade, il a de la fièvre.",
+     "ex_zh": "我的孩子生病了，他发烧了。",
+     "cefr": "A1"
     },
     {
      "w": "plutôt que",
      "lemma": "plutôt que",
      "pos": "loc.",
-     "zh": "而不是"
+     "zh": "而不是",
+     "ipa": "plyto kə",
+     "def": "Au lieu de, de préférence à.",
+     "ex_fr": "Je préfère lire un livre plutôt que regarder la télévision.",
+     "ex_zh": "我宁愿看书也不愿看电视。",
+     "cefr": "B1"
     }
    ],
    "i": 104
@@ -1867,13 +2632,23 @@
      "w": "toutes les heures",
      "lemma": "toutes les heures",
      "pos": "loc.",
-     "zh": "每小时"
+     "zh": "每小时",
+     "ipa": "tut lez œʁ",
+     "def": "Chaque heure, à chaque heure.",
+     "ex_fr": "Le bus passe toutes les heures.",
+     "ex_zh": "公交车每小时一班。",
+     "cefr": "A2"
     },
     {
      "w": "avoir de nuit",
      "lemma": "avoir de nuit",
      "pos": "loc.",
-     "zh": "睡觉，有夜晚休息"
+     "zh": "睡觉，有夜晚休息",
+     "ipa": "avwaʁ də nɥi",
+     "def": "Pouvoir dormir pendant la nuit, ne pas être dérangé. (Informel)",
+     "ex_fr": "Après cette garde, j'espère avoir une bonne nuit.",
+     "ex_zh": "值班后，我希望能睡个好觉。",
+     "cefr": "B2"
     }
    ],
    "i": 105
@@ -1888,7 +2663,12 @@
      "w": "le lendemain",
      "lemma": "le lendemain",
      "pos": "loc.",
-     "zh": "第二天"
+     "zh": "第二天",
+     "ipa": "lə lɑdmɛ",
+     "def": "Le jour suivant.",
+     "ex_fr": "Nous sommes arrivés le lundi, et le lendemain, nous avons visité la ville.",
+     "ex_zh": "我们周一到达，第二天就参观了城市。",
+     "cefr": "A2"
     }
    ],
    "i": 106
@@ -1903,19 +2683,34 @@
      "w": "pareille",
      "lemma": "pareil",
      "pos": "adj.",
-     "zh": "类似的，这样的"
+     "zh": "类似的，这样的",
+     "ipa": "paʁɛj",
+     "def": "Semblable, identique.",
+     "ex_fr": "Je veux la même chose, c'est pareil.",
+     "ex_zh": "我想要同样的东西，这都一样。",
+     "cefr": "A2"
     },
     {
      "w": "au final",
      "lemma": "au final",
      "pos": "loc.",
-     "zh": "最终，结果"
+     "zh": "最终，结果",
+     "ipa": "o final",
+     "def": "En fin de compte, finalement.",
+     "ex_fr": "Nous avons beaucoup hésité, mais au final, nous avons choisi cette option.",
+     "ex_zh": "我们犹豫了很久，但最终选择了这个方案。",
+     "cefr": "B1"
     },
     {
      "w": "compliquée",
      "lemma": "compliqué",
      "pos": "adj.",
-     "zh": "复杂的，困难的"
+     "zh": "复杂的，困难的",
+     "ipa": "kɔplike",
+     "def": "Difficile à comprendre ou à résoudre.",
+     "ex_fr": "La situation est compliquée, il faut réfléchir.",
+     "ex_zh": "情况很复杂，需要好好思考。",
+     "cefr": "B1"
     }
    ],
    "i": 107
@@ -1930,19 +2725,34 @@
      "w": "heureusement",
      "lemma": "heureusement",
      "pos": "adv.",
-     "zh": "幸运地，幸好"
+     "zh": "幸运地，幸好",
+     "ipa": "œʁøzmɑ",
+     "def": "Par chance, de manière favorable.",
+     "ex_fr": "Heureusement, il n'a pas plu pendant notre pique-nique.",
+     "ex_zh": "幸好我们野餐时没下雨。",
+     "cefr": "A2"
     },
     {
      "w": "rendez-vous",
      "lemma": "rendez-vous",
      "pos": "n.m.",
-     "zh": "约会，会面"
+     "zh": "约会，会面",
+     "ipa": "ʁɑdevu",
+     "def": "Rencontre fixée à l'avance avec quelqu'un.",
+     "ex_fr": "J'ai un rendez-vous chez le médecin à 10h.",
+     "ex_zh": "我上午10点和医生有个预约。",
+     "cefr": "A1"
     },
     {
      "w": "concentration",
      "lemma": "concentration",
      "pos": "n.f.",
-     "zh": "专注，集中"
+     "zh": "专注，集中",
+     "ipa": "kɔsɑtʁasjɔ",
+     "def": "Action de fixer son attention sur quelque chose.",
+     "ex_fr": "Ce travail demande beaucoup de concentration.",
+     "ex_zh": "这项工作需要高度集中注意力。",
+     "cefr": "B1"
     }
    ],
    "i": 108
@@ -1957,7 +2767,12 @@
      "w": "me refaire les ongles",
      "lemma": "se refaire les ongles",
      "pos": "loc.",
-     "zh": "重新做指甲，美甲"
+     "zh": "重新做指甲，美甲",
+     "ipa": "sə ʁəfɛʁ lez ɔɡl",
+     "def": "Se faire une nouvelle manucure, remettre du vernis.",
+     "ex_fr": "Je dois me refaire les ongles avant la fête.",
+     "ex_zh": "派对前我得重新做指甲。",
+     "cefr": "B1"
     }
    ],
    "i": 109
@@ -1972,13 +2787,23 @@
      "w": "punchy",
      "lemma": "punchy",
      "pos": "adj.",
-     "zh": "有活力的，有冲击力的"
+     "zh": "有活力的，有冲击力的",
+     "ipa": "pœʃi",
+     "def": "Qui a du dynamisme, de l'énergie, du peps. (Familier)",
+     "ex_fr": "J'aime les musiques punchy pour faire du sport.",
+     "ex_zh": "我喜欢有活力的音乐来运动。",
+     "cefr": "B2"
     },
     {
      "w": "t'endors",
      "lemma": "s'endormir",
      "pos": "v.",
-     "zh": "睡着，入睡"
+     "zh": "睡着，入睡",
+     "ipa": "sɑdɔʁmiʁ",
+     "def": "Commencer à dormir, tomber dans le sommeil.",
+     "ex_fr": "Je m'endors toujours en lisant un livre le soir.",
+     "ex_zh": "我晚上看书总是会睡着。",
+     "cefr": "A2"
     }
    ],
    "i": 110
@@ -1993,7 +2818,12 @@
      "w": "coiffeur",
      "lemma": "coiffeur",
      "pos": "n.m.",
-     "zh": "理发师"
+     "zh": "理发师",
+     "ipa": "kwafœʁ",
+     "def": "Personne dont le métier est de couper et coiffer les cheveux.",
+     "ex_fr": "Je dois prendre rendez-vous chez le coiffeur.",
+     "ex_zh": "我需要预约理发师。",
+     "cefr": "A1"
     }
    ],
    "i": 111
@@ -2008,7 +2838,12 @@
      "w": "faut le faire",
      "lemma": "falloir le faire",
      "pos": "loc.",
-     "zh": "必须做，有必要做"
+     "zh": "必须做，有必要做",
+     "ipa": "falwaʁ lə fɛʁ",
+     "def": "C'est une obligation, c'est nécessaire de le faire. (Familier)",
+     "ex_fr": "Ce n'est pas amusant, mais il faut le faire.",
+     "ex_zh": "这不好玩，但必须做。",
+     "cefr": "B1"
     }
    ],
    "i": 112
@@ -2031,19 +2866,34 @@
      "w": "Au contraire",
      "lemma": "au contraire",
      "pos": "loc.",
-     "zh": "相反地"
+     "zh": "相反地",
+     "ipa": "o kɔtʁɛʁ",
+     "def": "Tout à fait l'inverse, à l'opposé.",
+     "ex_fr": "Je ne suis pas fatigué, au contraire, je suis plein d'énergie.",
+     "ex_zh": "我不累，相反，我精力充沛。",
+     "cefr": "A2"
     },
     {
      "w": "active",
      "lemma": "actif",
      "pos": "adj.",
-     "zh": "活跃的，积极的"
+     "zh": "活跃的，积极的",
+     "ipa": "aktif",
+     "def": "Qui agit, qui est en mouvement, dynamique.",
+     "ex_fr": "Il est très actif dans son association.",
+     "ex_zh": "他在他的协会里非常活跃。",
+     "cefr": "B1"
     },
     {
      "w": "inactive",
      "lemma": "inactif",
      "pos": "adj.",
-     "zh": "不活跃的，不积极的"
+     "zh": "不活跃的，不积极的",
+     "ipa": "inaktif",
+     "def": "Qui n'agit pas, qui est sans activité.",
+     "ex_fr": "Après une longue période inactive, il a repris le sport.",
+     "ex_zh": "经过长时间不活动后，他重新开始运动。",
+     "cefr": "B2"
     }
    ],
    "i": 114
@@ -2058,7 +2908,12 @@
      "w": "sur place",
      "lemma": "sur place",
      "pos": "loc.",
-     "zh": "就地，当场"
+     "zh": "就地，当场",
+     "ipa": "syʁ plas",
+     "def": "Au même endroit, sans se déplacer.",
+     "ex_fr": "Le restaurant propose de manger sur place ou à emporter.",
+     "ex_zh": "餐厅提供堂食或外带。",
+     "cefr": "B1"
     }
    ],
    "i": 115
@@ -2073,7 +2928,12 @@
      "w": "me maquille les yeux",
      "lemma": "se maquiller les yeux",
      "pos": "loc.",
-     "zh": "化眼妆"
+     "zh": "化眼妆",
+     "ipa": "sə makije lez jø",
+     "def": "Appliquer du maquillage sur les paupières, les cils, etc.",
+     "ex_fr": "Elle aime se maquiller les yeux pour sortir le soir.",
+     "ex_zh": "她喜欢晚上出门时化眼妆。",
+     "cefr": "B1"
     }
    ],
    "i": 116
@@ -2088,7 +2948,12 @@
      "w": "poste",
      "lemma": "poster",
      "pos": "v.",
-     "zh": "发布，张贴"
+     "zh": "发布，张贴",
+     "ipa": "poste",
+     "def": "Publier (une image, une vidéo, un message) sur internet.",
+     "ex_fr": "Il a posté une photo de ses vacances sur Instagram.",
+     "ex_zh": "他在Instagram上发布了一张度假照片。",
+     "cefr": "B1"
     }
    ],
    "i": 117
@@ -2103,7 +2968,12 @@
      "w": "En fait",
      "lemma": "en fait",
      "pos": "loc.",
-     "zh": "实际上，事实上"
+     "zh": "实际上，事实上",
+     "ipa": "ɑ̃ fɛt",
+     "def": "En réalité, pour corriger ou préciser une information, ou pour introduire une explication.",
+     "ex_fr": "Je pensais qu'il était en retard, mais en fait, il était déjà là depuis une heure.",
+     "ex_zh": "我以为他迟到了，但实际上他已经在这里一个小时了。",
+     "cefr": "A2"
     }
    ],
    "i": 118
@@ -2118,7 +2988,12 @@
      "w": "mobilisée",
      "lemma": "mobilisé",
      "pos": "adj.",
-     "zh": "被动员的，被占用的"
+     "zh": "被动员的，被占用的",
+     "ipa": "mobilize",
+     "def": "Occupé, requis pour une tâche.",
+     "ex_fr": "Il est mobilisé sur un gros projet cette semaine.",
+     "ex_zh": "他这周忙于一个大项目。",
+     "cefr": "B2"
     }
    ],
    "i": 119
@@ -2133,7 +3008,12 @@
      "w": "prend du temps",
      "lemma": "prendre du temps",
      "pos": "loc.",
-     "zh": "耗费时间"
+     "zh": "耗费时间",
+     "ipa": "pʁɑdʁə dy tɑ",
+     "def": "Nécessiter une certaine durée.",
+     "ex_fr": "Apprendre une nouvelle langue prend du temps.",
+     "ex_zh": "学习一门新语言需要时间。",
+     "cefr": "A2"
     }
    ],
    "i": 120
@@ -2148,19 +3028,34 @@
      "w": "En tout",
      "lemma": "en tout",
      "pos": "loc.",
-     "zh": "总共，总计"
+     "zh": "总共，总计",
+     "ipa": "ɑ tu",
+     "def": "Au total, en comptant tout.",
+     "ex_fr": "En tout, nous étions dix personnes à la fête.",
+     "ex_zh": "派对上我们总共有十个人。",
+     "cefr": "A2"
     },
     {
      "w": "comptes",
      "lemma": "compter",
      "pos": "v.",
-     "zh": "计算，算上"
+     "zh": "计算，算上",
+     "ipa": "kɔte",
+     "def": "Calculer un nombre, estimer une quantité.",
+     "ex_fr": "Il faut compter environ deux heures pour arriver.",
+     "ex_zh": "大约需要两小时才能到达。",
+     "cefr": "A2"
     },
     {
      "w": "en as pour",
      "lemma": "en avoir pour",
      "pos": "loc.",
-     "zh": "花费（时间/金钱）"
+     "zh": "花费（时间/金钱）",
+     "ipa": "ɑ navwaʁ puʁ",
+     "def": "Cela va durer, coûter, prendre (une certaine quantité de temps/argent). (Familier)",
+     "ex_fr": "Pour ce travail, tu en as pour une bonne heure.",
+     "ex_zh": "这项工作你得花一个小时。",
+     "cefr": "B2"
     }
    ],
    "i": 121
@@ -2175,7 +3070,12 @@
      "w": "pareil",
      "lemma": "pareil",
      "pos": "adj.",
-     "zh": "相同的，一样的"
+     "zh": "相同的，一样的",
+     "ipa": "paʁɛj",
+     "def": "Semblable, identique.",
+     "ex_fr": "Je veux la même chose, c'est pareil.",
+     "ex_zh": "我想要同样的东西，这都一样。",
+     "cefr": "A2"
     }
    ],
    "i": 122
@@ -2190,7 +3090,12 @@
      "w": "en ai marre de",
      "lemma": "en avoir marre de",
      "pos": "loc.",
-     "zh": "受够了，厌倦了"
+     "zh": "受够了，厌倦了",
+     "ipa": "ɑ navwaʁ maʁ də",
+     "def": "Être fatigué, agacé par quelque chose. (Familier)",
+     "ex_fr": "J'en ai marre de la pluie, je veux du soleil !",
+     "ex_zh": "我受够了下雨，我想要阳光！",
+     "cefr": "B1"
     }
    ],
    "i": 123
@@ -2213,7 +3118,12 @@
      "w": "y crois",
      "lemma": "y croire",
      "pos": "loc.",
-     "zh": "相信（某事）"
+     "zh": "相信（某事）",
+     "ipa": "i kʁwaʁ",
+     "def": "Penser que quelque chose est vrai, possible, ou efficace.",
+     "ex_fr": "Il croit au Père Noël.",
+     "ex_zh": "他相信圣诞老人。",
+     "cefr": "A2"
     }
    ],
    "i": 125
@@ -2228,7 +3138,12 @@
      "w": "à côté de la plaque",
      "lemma": "à côté de la plaque",
      "pos": "loc.",
-     "zh": "不在状态，离题"
+     "zh": "不在状态，离题",
+     "ipa": "a kote də la plak",
+     "def": "Se tromper complètement, être hors sujet, ne pas comprendre la situation. (Familier)",
+     "ex_fr": "Sa réponse était totalement à côté de la plaque.",
+     "ex_zh": "他的回答完全离题了。",
+     "cefr": "C1"
     }
    ],
    "i": 126
@@ -2243,13 +3158,23 @@
      "w": "Bref",
      "lemma": "bref",
      "pos": "adv.",
-     "zh": "简而言之，总之"
+     "zh": "简而言之，总之",
+     "ipa": "bʁɛf",
+     "def": "En résumé, pour faire court.",
+     "ex_fr": "Bref, tout s'est bien passé.",
+     "ex_zh": "总之，一切都很顺利。",
+     "cefr": "B1"
     },
     {
      "w": "du coup",
      "lemma": "du coup",
      "pos": "loc.",
-     "zh": "于是，结果"
+     "zh": "于是，结果",
+     "ipa": "dy ku",
+     "def": "Par conséquent, en conséquence de cela. (Familier)",
+     "ex_fr": "Il pleuvait, du coup, nous sommes restés à la maison.",
+     "ex_zh": "下雨了，所以我们待在家里。",
+     "cefr": "B1"
     }
    ],
    "i": 127
@@ -2264,13 +3189,23 @@
      "w": "bossé",
      "lemma": "bosser",
      "pos": "v.",
-     "zh": "工作，学习（familier）"
+     "zh": "工作，学习（familier）",
+     "ipa": "bose",
+     "def": "Travailler. (Familier)",
+     "ex_fr": "J'ai bossé toute la nuit pour finir ce projet.",
+     "ex_zh": "我熬夜工作了一整晚来完成这个项目。",
+     "cefr": "B1"
     },
     {
      "w": "comme ça",
      "lemma": "comme ça",
      "pos": "loc.",
-     "zh": "这样，如此"
+     "zh": "这样，如此",
+     "ipa": "kɔm sa",
+     "def": "De cette manière, ainsi; dans ce but.",
+     "ex_fr": "Fais comme ça, c'est plus simple.",
+     "ex_zh": "就这样做，这样更简单。",
+     "cefr": "A2"
     }
    ],
    "i": 128
@@ -2285,7 +3220,12 @@
      "w": "naturels",
      "lemma": "naturel",
      "pos": "adj.",
-     "zh": "自然的"
+     "zh": "自然的",
+     "ipa": "natyʁɛl",
+     "def": "Qui est conforme à la nature, qui n'est pas artificiel.",
+     "ex_fr": "Elle préfère les produits de beauté naturels.",
+     "ex_zh": "她更喜欢天然的美容产品。",
+     "cefr": "A2"
     }
    ],
    "i": 129
@@ -2300,13 +3240,23 @@
      "w": "me coiffer",
      "lemma": "se coiffer",
      "pos": "loc.",
-     "zh": "做发型，梳头"
+     "zh": "做发型，梳头",
+     "ipa": "sə kwaje",
+     "def": "Arranger ses cheveux.",
+     "ex_fr": "Je me coiffe tous les matins avant de partir.",
+     "ex_zh": "我每天早上出门前都会梳头。",
+     "cefr": "A2"
     },
     {
      "w": "défoncés",
      "lemma": "défoncé",
      "pos": "adj.",
-     "zh": "疲惫不堪的，憔悴的（familier）"
+     "zh": "疲惫不堪的，憔悴的（familier）",
+     "ipa": "defɔse",
+     "def": "Très fatigué, épuisé. (Très familier)",
+     "ex_fr": "Après cette nuit blanche, je suis complètement défoncé.",
+     "ex_zh": "熬夜之后，我完全累垮了。",
+     "cefr": "C1"
     }
    ],
    "i": 130
@@ -2321,7 +3271,12 @@
      "w": "c'est parti",
      "lemma": "c'est parti",
      "pos": "loc.",
-     "zh": "开始了，走吧"
+     "zh": "开始了，走吧",
+     "ipa": "sɛ paʁti",
+     "def": "On commence, allons-y.",
+     "ex_fr": "Le compte à rebours est fini, c'est parti pour la course !",
+     "ex_zh": "倒计时结束了，比赛开始！",
+     "cefr": "A2"
     }
    ],
    "i": 131
@@ -2352,7 +3307,12 @@
      "w": "dure",
      "lemma": "dur",
      "pos": "adj.",
-     "zh": "艰难的，辛苦的"
+     "zh": "艰难的，辛苦的",
+     "ipa": "dyʁ",
+     "def": "Difficile, pénible.",
+     "ex_fr": "C'était une journée dure au travail.",
+     "ex_zh": "今天工作很辛苦。",
+     "cefr": "B1"
     }
    ],
    "i": 134
@@ -2367,13 +3327,23 @@
      "w": "colis",
      "lemma": "colis",
      "pos": "n.m.",
-     "zh": "包裹"
+     "zh": "包裹",
+     "ipa": "kɔli",
+     "def": "Paquet, envoi postal.",
+     "ex_fr": "J'attends un colis important.",
+     "ex_zh": "我正在等一个重要的包裹。",
+     "cefr": "A2"
     },
     {
      "w": "agence",
      "lemma": "agence",
      "pos": "n.f.",
-     "zh": "机构，公司"
+     "zh": "机构，公司",
+     "ipa": "aʒɑs",
+     "def": "Entreprise qui offre des services (voyages, publicité, immobilier...).",
+     "ex_fr": "Je travaille dans une agence de communication.",
+     "ex_zh": "我在一家传播公司工作。",
+     "cefr": "B1"
     }
    ],
    "i": 135
@@ -2396,13 +3366,23 @@
      "w": "absolument",
      "lemma": "absolument",
      "pos": "adv.",
-     "zh": "绝对地，一定要"
+     "zh": "绝对地，一定要",
+     "ipa": "absolymɑ",
+     "def": "De manière certaine, sans aucun doute; avec une grande détermination.",
+     "ex_fr": "Je veux absolument visiter le Japon.",
+     "ex_zh": "我绝对想去日本。",
+     "cefr": "B1"
     },
     {
      "w": "chéri",
      "lemma": "chéri",
      "pos": "n.m./n.f.",
-     "zh": "亲爱的，宝贝"
+     "zh": "亲爱的，宝贝",
+     "ipa": "ʃeʁi",
+     "def": "Terme affectueux pour désigner une personne aimée (mari, femme, petit ami, petite amie).",
+     "ex_fr": "Mon chéri, tu peux m'aider à porter ça ?",
+     "ex_zh": "亲爱的，你能帮我拿一下这个吗？",
+     "cefr": "A2"
     }
    ],
    "i": 137
@@ -2417,7 +3397,12 @@
      "w": "story",
      "lemma": "story",
      "pos": "n.f.",
-     "zh": "故事（这里指Instagram story）"
+     "zh": "故事（这里指Instagram story）",
+     "ipa": "stɔʁi",
+     "def": "Courte publication éphémère sur les réseaux sociaux. (Anglicisme)",
+     "ex_fr": "J'ai mis une story de mes vacances.",
+     "ex_zh": "我发了一个关于我假期的故事。",
+     "cefr": "B2"
     }
    ],
    "i": 138
@@ -2432,7 +3417,12 @@
      "w": "apparemment",
      "lemma": "apparemment",
      "pos": "adv.",
-     "zh": "显然，看来"
+     "zh": "显然，看来",
+     "ipa": "apaʁamɑ",
+     "def": "Selon les apparences, il semble que.",
+     "ex_fr": "Apparemment, il va faire beau demain.",
+     "ex_zh": "看来明天天气会很好。",
+     "cefr": "B1"
     }
    ],
    "i": 139
@@ -2447,7 +3437,12 @@
      "w": "ai hâte de",
      "lemma": "avoir hâte de",
      "pos": "loc.",
-     "zh": "迫不及待地想"
+     "zh": "迫不及待地想",
+     "ipa": "avwaʁ at də",
+     "def": "Attendre avec impatience.",
+     "ex_fr": "J'ai hâte de te voir !",
+     "ex_zh": "我迫不及待想见到你！",
+     "cefr": "B1"
     }
    ],
    "i": 140
@@ -2462,13 +3457,23 @@
      "w": "d'ailleurs",
      "lemma": "d'ailleurs",
      "pos": "adv.",
-     "zh": "而且，顺便说一下"
+     "zh": "而且，顺便说一下",
+     "ipa": "dajœʁ",
+     "def": "Introduit une information supplémentaire ou une précision.",
+     "ex_fr": "J'ai faim, d'ailleurs, il est l'heure de manger.",
+     "ex_zh": "我饿了，顺便说一句，该吃饭了。",
+     "cefr": "B1"
     },
     {
      "w": "club de lecture",
      "lemma": "club de lecture",
      "pos": "n.m.",
-     "zh": "读书俱乐部"
+     "zh": "读书俱乐部",
+     "ipa": "klyb də lɛktyʁ",
+     "def": "Groupe de personnes qui lisent et discutent des livres ensemble.",
+     "ex_fr": "Je participe à un club de lecture chaque mois.",
+     "ex_zh": "我每个月都参加一个读书俱乐部。",
+     "cefr": "B2"
     }
    ],
    "i": 141
@@ -2483,7 +3488,12 @@
      "w": "fixé la date",
      "lemma": "fixer la date",
      "pos": "loc.",
-     "zh": "确定日期"
+     "zh": "确定日期",
+     "ipa": "fikse la dat",
+     "def": "Déterminer une date précise pour un événement.",
+     "ex_fr": "Nous devons fixer la date de notre prochaine réunion.",
+     "ex_zh": "我们需要确定下次会议的日期。",
+     "cefr": "B1"
     }
    ],
    "i": 142
@@ -2498,7 +3508,12 @@
      "w": "sympa",
      "lemma": "sympa",
      "pos": "adj.",
-     "zh": "友好的，好的（familier）"
+     "zh": "友好的，好的（familier）",
+     "ipa": "sɛ̃pa",
+     "def": "Abréviation de \"sympathique\", qui est agréable, gentil.",
+     "ex_fr": "C'est une personne très sympa, j'aime passer du temps avec elle.",
+     "ex_zh": "她是一个非常友好的人，我喜欢和她一起度过时光。",
+     "cefr": "A2"
     }
    ],
    "i": 143
@@ -2513,7 +3528,12 @@
      "w": "librairie",
      "lemma": "librairie",
      "pos": "n.f.",
-     "zh": "书店"
+     "zh": "书店",
+     "ipa": "libʁɛʁi",
+     "def": "Magasin où l'on vend des livres.",
+     "ex_fr": "J'ai acheté ce roman à la librairie du quartier.",
+     "ex_zh": "我在社区书店买了这本小说。",
+     "cefr": "A2"
     }
    ],
    "i": 144
@@ -2536,13 +3556,23 @@
      "w": "cliente",
      "lemma": "client",
      "pos": "n.f.",
-     "zh": "顾客，客户"
+     "zh": "顾客，客户",
+     "ipa": "klijɑ̃",
+     "def": "Personne qui achète des produits ou des services dans un magasin ou une entreprise. (Féminin: cliente)",
+     "ex_fr": "Ce restaurant a beaucoup de clients fidèles.",
+     "ex_zh": "这家餐厅有很多忠实顾客。",
+     "cefr": "A2"
     },
     {
      "w": "salle de bain",
      "lemma": "salle de bain",
      "pos": "n.f.",
-     "zh": "浴室"
+     "zh": "浴室",
+     "ipa": "sal də bɛ̃",
+     "def": "Pièce d'une maison où l'on se lave (douche, baignoire, lavabo).",
+     "ex_fr": "J'ai besoin de nettoyer ma salle de bain ce week-end.",
+     "ex_zh": "我这个周末需要打扫我的浴室。",
+     "cefr": "A1"
     }
    ],
    "i": 146
@@ -2557,7 +3587,12 @@
      "w": "tout le temps",
      "lemma": "tout le temps",
      "pos": "loc.",
-     "zh": "一直，总是"
+     "zh": "一直，总是",
+     "ipa": "tu lə tɑ̃",
+     "def": "Sans arrêt, toujours.",
+     "ex_fr": "Il pleut tout le temps en automne ici.",
+     "ex_zh": "这里秋天总是下雨。",
+     "cefr": "A2"
     }
    ],
    "i": 147
@@ -2572,7 +3607,12 @@
      "w": "garder",
      "lemma": "garder",
      "pos": "v.",
-     "zh": "照看，照料"
+     "zh": "照看，照料",
+     "ipa": "gaʁde",
+     "def": "Conserver quelque chose ; surveiller quelqu'un (un enfant, un animal).",
+     "ex_fr": "Peux-tu garder mon sac pendant que je vais aux toilettes ?",
+     "ex_zh": "我上洗手间的时候你能帮我看着包吗？",
+     "cefr": "A1"
     }
    ],
    "i": 148
@@ -2587,7 +3627,12 @@
      "w": "trop bien",
      "lemma": "trop bien",
      "pos": "loc.",
-     "zh": "太棒了，很好（familier）"
+     "zh": "太棒了，很好（familier）",
+     "ipa": "tʁo bjɛ̃",
+     "def": "Très bien, excellent (langage familier).",
+     "ex_fr": "Ce film est trop bien, je l'ai adoré !",
+     "ex_zh": "这部电影太棒了，我爱死了！",
+     "cefr": "A2"
     }
    ],
    "i": 149
@@ -2602,13 +3647,23 @@
      "w": "lampes",
      "lemma": "lampe",
      "pos": "n.f.",
-     "zh": "灯"
+     "zh": "灯",
+     "ipa": "lɑ̃p",
+     "def": "Appareil qui produit de la lumière.",
+     "ex_fr": "J'ai acheté une nouvelle lampe pour ma table de chevet.",
+     "ex_zh": "我为我的床头柜买了一盏新灯。",
+     "cefr": "A1"
     },
     {
      "w": "LED",
      "lemma": "LED",
      "pos": "n.f.",
-     "zh": "LED（发光二极管）"
+     "zh": "LED（发光二极管）",
+     "ipa": "lɛd",
+     "def": "Diode électroluminescente, une technologie d'éclairage.",
+     "ex_fr": "Les ampoules LED consomment moins d'énergie.",
+     "ex_zh": "LED 灯泡消耗更少的能源。",
+     "cefr": "B1"
     }
    ],
    "i": 150
@@ -2623,7 +3678,12 @@
      "w": "batterie",
      "lemma": "batterie",
      "pos": "n.f.",
-     "zh": "电池"
+     "zh": "电池",
+     "ipa": "batʁi",
+     "def": "Appareil qui stocke l'énergie électrique pour alimenter un objet.",
+     "ex_fr": "Mon téléphone n'a plus de batterie.",
+     "ex_zh": "我的手机没电了。",
+     "cefr": "A2"
     }
    ],
    "i": 151
@@ -2638,7 +3698,12 @@
      "w": "charge",
      "lemma": "charger",
      "pos": "v.",
-     "zh": "充电"
+     "zh": "充电",
+     "ipa": "ʃaʁʒe",
+     "def": "Remplir un appareil d'énergie électrique.",
+     "ex_fr": "N'oublie pas de charger ton ordinateur portable ce soir.",
+     "ex_zh": "别忘了今晚给你的笔记本电脑充电。",
+     "cefr": "A2"
     }
    ],
    "i": 152
@@ -2653,13 +3718,23 @@
      "w": "en train de",
      "lemma": "être en train de",
      "pos": "loc.",
-     "zh": "正在做某事"
+     "zh": "正在做某事",
+     "ipa": "ɛtʁ ɑ̃ tʁɛ̃ də",
+     "def": "Indique une action qui se déroule au moment où l'on parle.",
+     "ex_fr": "Je suis en train de lire un livre passionnant.",
+     "ex_zh": "我正在读一本引人入胜的书。",
+     "cefr": "A1"
     },
     {
      "w": "charger",
      "lemma": "charger",
      "pos": "v.",
-     "zh": "充电"
+     "zh": "充电",
+     "ipa": "ʃaʁʒe",
+     "def": "Remplir un appareil d'énergie électrique.",
+     "ex_fr": "N'oublie pas de charger ton ordinateur portable ce soir.",
+     "ex_zh": "别忘了今晚给你的笔记本电脑充电。",
+     "cefr": "A2"
     }
    ],
    "i": 153
@@ -2674,13 +3749,23 @@
      "w": "lampe",
      "lemma": "lampe",
      "pos": "n.f.",
-     "zh": "灯"
+     "zh": "灯",
+     "ipa": "lɑ̃p",
+     "def": "Appareil qui produit de la lumière.",
+     "ex_fr": "J'ai acheté une nouvelle lampe pour ma table de chevet.",
+     "ex_zh": "我为我的床头柜买了一盏新灯。",
+     "cefr": "A1"
     },
     {
      "w": "salle de bain",
      "lemma": "salle de bain",
      "pos": "n.f.",
-     "zh": "浴室"
+     "zh": "浴室",
+     "ipa": "sal də bɛ̃",
+     "def": "Pièce d'une maison où l'on se lave (douche, baignoire, lavabo).",
+     "ex_fr": "J'ai besoin de nettoyer ma salle de bain ce week-end.",
+     "ex_zh": "我这个周末需要打扫我的浴室。",
+     "cefr": "A1"
     }
    ],
    "i": 154
@@ -2695,7 +3780,12 @@
      "w": "bougie",
      "lemma": "bougie",
      "pos": "n.f.",
-     "zh": "蜡烛"
+     "zh": "蜡烛",
+     "ipa": "buʒi",
+     "def": "Cylindre de cire avec une mèche que l'on allume pour éclairer ou décorer.",
+     "ex_fr": "Pour créer une ambiance romantique, j'ai allumé des bougies.",
+     "ex_zh": "为了营造浪漫气氛，我点燃了蜡烛。",
+     "cefr": "A2"
     }
    ],
    "i": 155
@@ -2710,13 +3800,23 @@
      "w": "sauf que",
      "lemma": "sauf que",
      "pos": "loc.",
-     "zh": "除了...之外，只是"
+     "zh": "除了...之外，只是",
+     "ipa": "sof kə",
+     "def": "Mais, excepté que (introduit une restriction ou une opposition).",
+     "ex_fr": "J'aimerais venir, sauf que je suis déjà occupée.",
+     "ex_zh": "我想来，但我已经有事了。",
+     "cefr": "B1"
     },
     {
      "w": "en fait",
      "lemma": "en fait",
      "pos": "loc.",
-     "zh": "事实上，其实"
+     "zh": "事实上，其实",
+     "ipa": "ɑ̃ fɛt",
+     "def": "En réalité, pour corriger ou préciser une information, ou pour introduire une explication.",
+     "ex_fr": "Je pensais qu'il était en retard, mais en fait, il était déjà là depuis une heure.",
+     "ex_zh": "我以为他迟到了，但实际上他已经在这里一个小时了。",
+     "cefr": "A2"
     }
    ],
    "i": 156
@@ -2731,7 +3831,12 @@
      "w": "sympa",
      "lemma": "sympa",
      "pos": "adj.",
-     "zh": "友好的，不错的"
+     "zh": "友好的，不错的",
+     "ipa": "sɛ̃pa",
+     "def": "Abréviation de \"sympathique\", qui est agréable, gentil.",
+     "ex_fr": "C'est une personne très sympa, j'aime passer du temps avec elle.",
+     "ex_zh": "她是一个非常友好的人，我喜欢和她一起度过时光。",
+     "cefr": "A2"
     }
    ],
    "i": 157
@@ -2746,13 +3851,23 @@
      "w": "choisir",
      "lemma": "choisir",
      "pos": "v.",
-     "zh": "选择"
+     "zh": "选择",
+     "ipa": "ʃwaziʁ",
+     "def": "Sélectionner une ou plusieurs choses parmi plusieurs possibilités.",
+     "ex_fr": "Tu peux choisir n'importe quel dessert sur la carte.",
+     "ex_zh": "你可以从菜单上选择任何甜点。",
+     "cefr": "A1"
     },
     {
      "w": "parmi",
      "lemma": "parmi",
      "pos": "prep.",
-     "zh": "在...之中"
+     "zh": "在...之中",
+     "ipa": "paʁmi",
+     "def": "Au milieu de plusieurs personnes ou choses.",
+     "ex_fr": "J'ai trouvé mon ami parmi la foule.",
+     "ex_zh": "我在人群中找到了我的朋友。",
+     "cefr": "A2"
     }
    ],
    "i": 158
@@ -2775,7 +3890,12 @@
      "w": "restaurant",
      "lemma": "restaurant",
      "pos": "n.m.",
-     "zh": "餐厅"
+     "zh": "餐厅",
+     "ipa": "ʁɛstoʁɑ̃",
+     "def": "Établissement où l'on sert des repas.",
+     "ex_fr": "Nous avons dîné dans un excellent restaurant italien.",
+     "ex_zh": "我们在一家很棒的意大利餐厅吃了晚餐。",
+     "cefr": "A1"
     }
    ],
    "i": 160
@@ -2790,7 +3910,12 @@
      "w": "individuelles",
      "lemma": "individuel",
      "pos": "adj.",
-     "zh": "单独的，个体的"
+     "zh": "单独的，个体的",
+     "ipa": "ɛ̃dividɥɛl",
+     "def": "Qui est pour une seule personne, ou qui concerne une seule personne.",
+     "ex_fr": "Chaque étudiant a un casier individuel.",
+     "ex_zh": "每个学生都有一个独立的储物柜。",
+     "cefr": "B1"
     }
    ],
    "i": 161
@@ -2805,7 +3930,12 @@
      "w": "attendre que",
      "lemma": "attendre que",
      "pos": "loc.",
-     "zh": "等待...发生"
+     "zh": "等待...发生",
+     "ipa": "atɑ̃dʁ kə",
+     "def": "Rester sans agir jusqu'à ce qu'un événement se produise.",
+     "ex_fr": "J'attends qu'il finisse son travail pour partir.",
+     "ex_zh": "我等他完成工作再走。",
+     "cefr": "A2"
     }
    ],
    "i": 162
@@ -2820,13 +3950,23 @@
      "w": "cuisine",
      "lemma": "cuisine",
      "pos": "n.f.",
-     "zh": "厨房"
+     "zh": "厨房",
+     "ipa": "kɥizin",
+     "def": "Pièce où l'on prépare les repas ; l'art de préparer les repas.",
+     "ex_fr": "L'odeur de la cuisine est délicieuse.",
+     "ex_zh": "厨房里的味道真香。",
+     "cefr": "A1"
     },
     {
      "w": "carottes",
      "lemma": "carotte",
      "pos": "n.f.",
-     "zh": "胡萝卜"
+     "zh": "胡萝卜",
+     "ipa": "kaʁɔt",
+     "def": "Légume orange, souvent consommé cru ou cuit.",
+     "ex_fr": "J'aime manger des carottes râpées.",
+     "ex_zh": "我喜欢吃胡萝卜丝。",
+     "cefr": "A1"
     }
    ],
    "i": 163
@@ -2841,19 +3981,34 @@
      "w": "finir",
      "lemma": "finir",
      "pos": "v.",
-     "zh": "结束，用完"
+     "zh": "结束，用完",
+     "ipa": "finiʁ",
+     "def": "Achever, terminer quelque chose.",
+     "ex_fr": "Je dois finir mes devoirs avant de sortir.",
+     "ex_zh": "我出门前必须完成作业。",
+     "cefr": "A1"
     },
     {
      "w": "frigo",
      "lemma": "frigo",
      "pos": "n.m.",
-     "zh": "冰箱 (familier)"
+     "zh": "冰箱 (familier)",
+     "ipa": "fʁiɡo",
+     "def": "Abréviation de réfrigérateur, appareil pour conserver les aliments au froid.",
+     "ex_fr": "Il n'y a plus de lait dans le frigo.",
+     "ex_zh": "冰箱里没有牛奶了。",
+     "cefr": "A2"
     },
     {
      "w": "presque plus rien",
      "lemma": "presque plus rien",
      "pos": "loc.",
-     "zh": "几乎什么都没有了"
+     "zh": "几乎什么都没有了",
+     "ipa": "pʁɛsk ply ʁjɛ̃",
+     "def": "Très peu de choses, presque rien du tout.",
+     "ex_fr": "Après le déménagement, il ne reste presque plus rien dans la maison.",
+     "ex_zh": "搬家后，房子里几乎什么都没有了。",
+     "cefr": "B1"
     }
    ],
    "i": 164
@@ -2868,19 +4023,34 @@
      "w": "refait",
      "lemma": "refaire",
      "pos": "v.",
-     "zh": "重做，重新下订单"
+     "zh": "重做，重新下订单",
+     "ipa": "ʁəfɛʁ",
+     "def": "Faire de nouveau, faire une deuxième fois.",
+     "ex_fr": "Je dois refaire mon lit tous les matins.",
+     "ex_zh": "我每天早上都得重新铺床。",
+     "cefr": "A2"
     },
     {
      "w": "commande",
      "lemma": "commande",
      "pos": "n.f.",
-     "zh": "订单"
+     "zh": "订单",
+     "ipa": "kɔmɑ̃d",
+     "def": "Demande d'achat de produits ou de services.",
+     "ex_fr": "Ma commande en ligne devrait arriver demain.",
+     "ex_zh": "我的在线订单应该明天到。",
+     "cefr": "A2"
     },
     {
      "w": "reçois",
      "lemma": "recevoir",
      "pos": "v.",
-     "zh": "收到"
+     "zh": "收到",
+     "ipa": "ʁəsəvwaʁ",
+     "def": "Obtenir quelque chose qui est envoyé ou donné.",
+     "ex_fr": "J'ai reçu une lettre de ma grand-mère.",
+     "ex_zh": "我收到了我奶奶的一封信。",
+     "cefr": "A1"
     }
    ],
    "i": 165
@@ -2911,13 +4081,23 @@
      "w": "croquettes",
      "lemma": "croquette",
      "pos": "n.f.pl.",
-     "zh": "狗粮，猫粮"
+     "zh": "狗粮，猫粮",
+     "ipa": "kʁɔkɛt",
+     "def": "Petits morceaux de nourriture sèche pour animaux (chiens, chats).",
+     "ex_fr": "Mon chien adore ses croquettes au poulet.",
+     "ex_zh": "我的狗喜欢它的鸡肉狗粮。",
+     "cefr": "B1"
     },
     {
      "w": "Vas-y",
      "lemma": "vas-y",
      "pos": "loc.",
-     "zh": "去吧，行了"
+     "zh": "去吧，行了",
+     "ipa": "vazi",
+     "def": "Allez-y, fais-le, n'hésite pas (familier, pour encourager ou donner la permission).",
+     "ex_fr": "Si tu veux essayer le nouveau jeu, vas-y, n'aie pas peur !",
+     "ex_zh": "如果你想尝试新游戏，那就去吧，别害怕！",
+     "cefr": "A2"
     }
    ],
    "i": 168
@@ -2932,7 +4112,12 @@
      "w": "bisou",
      "lemma": "bisou",
      "pos": "n.m.",
-     "zh": "亲吻 (familier)"
+     "zh": "亲吻 (familier)",
+     "ipa": "bizu",
+     "def": "Baiser, petit baiser (langage familier, souvent pour les enfants).",
+     "ex_fr": "Fais un bisou à Maman avant de partir.",
+     "ex_zh": "走之前亲妈妈一下。",
+     "cefr": "A2"
     }
    ],
    "i": 169
@@ -2947,13 +4132,23 @@
      "w": "Câlin",
      "lemma": "câlin",
      "pos": "n.m.",
-     "zh": "拥抱，爱抚"
+     "zh": "拥抱，爱抚",
+     "ipa": "kalɛ̃",
+     "def": "Geste d'affection où l'on serre quelqu'un dans ses bras.",
+     "ex_fr": "J'ai besoin d'un gros câlin après cette longue journée.",
+     "ex_zh": "忙碌了一天之后，我需要一个大大的拥抱。",
+     "cefr": "A2"
     },
     {
      "w": "puce",
      "lemma": "puce",
      "pos": "n.f.",
-     "zh": "小家伙 (affectueux)"
+     "zh": "小家伙 (affectueux)",
+     "ipa": "pys",
+     "def": "Petit insecte parasite ; (familier) petite fille ou petit animal mignon.",
+     "ex_fr": "Cette petite puce est très intelligente pour son âge.",
+     "ex_zh": "这个小家伙（小女孩/小动物）对她的年龄来说非常聪明。",
+     "cefr": "B1"
     }
    ],
    "i": 170
@@ -2976,7 +4171,12 @@
      "w": "cadeau",
      "lemma": "cadeau",
      "pos": "n.m.",
-     "zh": "礼物"
+     "zh": "礼物",
+     "ipa": "kado",
+     "def": "Objet que l'on offre à quelqu'un sans attendre de retour.",
+     "ex_fr": "J'ai acheté un cadeau pour l'anniversaire de mon ami.",
+     "ex_zh": "我为我朋友的生日买了一份礼物。",
+     "cefr": "A1"
     }
    ],
    "i": 172
@@ -2999,7 +4199,12 @@
      "w": "crois",
      "lemma": "croire",
      "pos": "v.",
-     "zh": "相信，认为"
+     "zh": "相信，认为",
+     "ipa": "kʁwaʁ",
+     "def": "Penser que quelque chose est vrai ou possible.",
+     "ex_fr": "Je crois qu'il va pleuvoir demain.",
+     "ex_zh": "我认为明天会下雨。",
+     "cefr": "A1"
     }
    ],
    "i": 174
@@ -3014,13 +4219,23 @@
      "w": "prévenu",
      "lemma": "prévenir",
      "pos": "v.",
-     "zh": "通知，告知"
+     "zh": "通知，告知",
+     "ipa": "pʁevniʁ",
+     "def": "Informer quelqu'un à l'avance.",
+     "ex_fr": "N'oublie pas de me prévenir si tu es en retard.",
+     "ex_zh": "如果你迟到了，别忘了通知我。",
+     "cefr": "A2"
     },
     {
      "w": "recevoir",
      "lemma": "recevoir",
      "pos": "v.",
-     "zh": "收到"
+     "zh": "收到",
+     "ipa": "ʁəsəvwaʁ",
+     "def": "Obtenir quelque chose qui est envoyé ou donné.",
+     "ex_fr": "J'ai reçu une lettre de ma grand-mère.",
+     "ex_zh": "我收到了我奶奶的一封信。",
+     "cefr": "A1"
     }
    ],
    "i": 175
@@ -3035,7 +4250,12 @@
      "w": "apparemment",
      "lemma": "apparemment",
      "pos": "adv.",
-     "zh": "显然，看来"
+     "zh": "显然，看来",
+     "ipa": "apaʁamɑ",
+     "def": "Selon les apparences, il semble que.",
+     "ex_fr": "Apparemment, il va faire beau demain.",
+     "ex_zh": "看来明天天气会很好。",
+     "cefr": "B1"
     }
    ],
    "i": 176
@@ -3050,19 +4270,34 @@
      "w": "choisi",
      "lemma": "choisir",
      "pos": "v.",
-     "zh": "选择"
+     "zh": "选择",
+     "ipa": "ʃwaziʁ",
+     "def": "Sélectionner une ou plusieurs choses parmi plusieurs possibilités.",
+     "ex_fr": "Tu peux choisir n'importe quel dessert sur la carte.",
+     "ex_zh": "你可以从菜单上选择任何甜点。",
+     "cefr": "A1"
     },
     {
      "w": "couleur",
      "lemma": "couleur",
      "pos": "n.f.",
-     "zh": "颜色"
+     "zh": "颜色",
+     "ipa": "kulœʁ",
+     "def": "Aspect visuel des objets (rouge, bleu, vert, etc.).",
+     "ex_fr": "Quelle est ta couleur préférée ?",
+     "ex_zh": "你最喜欢的颜色是什么？",
+     "cefr": "A1"
     },
     {
      "w": "pointure",
      "lemma": "pointure",
      "pos": "n.f.",
-     "zh": "鞋码"
+     "zh": "鞋码",
+     "ipa": "pwɛ̃tyʁ",
+     "def": "Mesure de la taille des chaussures.",
+     "ex_fr": "Je fais du 38 en pointure.",
+     "ex_zh": "我穿38码的鞋。",
+     "cefr": "A2"
     }
    ],
    "i": 177
@@ -3077,7 +4312,12 @@
      "w": "curieuse",
      "lemma": "curieux",
      "pos": "adj.",
-     "zh": "好奇的"
+     "zh": "好奇的",
+     "ipa": "kyʁjø",
+     "def": "Qui a envie de savoir, d'apprendre (féminin: curieuse).",
+     "ex_fr": "Les enfants sont naturellement curieux du monde.",
+     "ex_zh": "孩子们天生对世界充满好奇。",
+     "cefr": "B1"
     }
    ],
    "i": 178
@@ -3100,7 +4340,12 @@
      "w": "aimerais bien",
      "lemma": "aimer bien",
      "pos": "loc.",
-     "zh": "很喜欢，很想要"
+     "zh": "很喜欢，很想要",
+     "ipa": "ɛme bjɛ̃",
+     "def": "Apprécier quelque chose ou quelqu'un, trouver agréable.",
+     "ex_fr": "J'aime bien le café avec un peu de lait.",
+     "ex_zh": "我喜欢加一点牛奶的咖啡。",
+     "cefr": "A1"
     }
    ],
    "i": 180
@@ -3123,13 +4368,23 @@
      "w": "faire",
      "lemma": "faire",
      "pos": "v.",
-     "zh": "做，制作"
+     "zh": "做，制作",
+     "ipa": "fɛʁ",
+     "def": "Réaliser, créer, exécuter une action.",
+     "ex_fr": "Qu'est-ce que tu fais ce soir ?",
+     "ex_zh": "你今晚做什么？",
+     "cefr": "A1"
     },
     {
      "w": "jaunes",
      "lemma": "jaune",
      "pos": "adj.",
-     "zh": "黄色的"
+     "zh": "黄色的",
+     "ipa": "ʒon",
+     "def": "Couleur du soleil ou du citron.",
+     "ex_fr": "Les feuilles deviennent jaunes en automne.",
+     "ex_zh": "秋天树叶变黄。",
+     "cefr": "A1"
     }
    ],
    "i": 182
@@ -3152,7 +4407,12 @@
      "w": "ne feraient pas",
      "lemma": "ne...pas",
      "pos": "loc.",
-     "zh": "不"
+     "zh": "不",
+     "ipa": "nə pa",
+     "def": "Mot qui sert à exprimer la négation.",
+     "ex_fr": "Je ne comprends pas cette question.",
+     "ex_zh": "我不明白这个问题。",
+     "cefr": "A1"
     }
    ],
    "i": 184
@@ -3167,7 +4427,12 @@
      "w": "expressive",
      "lemma": "expressif",
      "pos": "adj.",
-     "zh": "有表现力的"
+     "zh": "有表现力的",
+     "ipa": "ɛkspʁɛsif",
+     "def": "Qui exprime bien les sentiments ou les idées (féminin: expressive).",
+     "ex_fr": "Son visage est très expressif, on voit tout ce qu'elle pense.",
+     "ex_zh": "她的脸部表情非常丰富，我们能看出她所有的想法。",
+     "cefr": "B2"
     }
    ],
    "i": 185
@@ -3182,7 +4447,12 @@
      "w": "belles",
      "lemma": "beau",
      "pos": "adj.",
-     "zh": "美丽的，漂亮的"
+     "zh": "美丽的，漂亮的",
+     "ipa": "bo",
+     "def": "Agréable à regarder, joli (féminin: belle).",
+     "ex_fr": "Il fait beau aujourd'hui, allons nous promener.",
+     "ex_zh": "今天天气很好，我们去散步吧。",
+     "cefr": "A1"
     }
    ],
    "i": 186
@@ -3197,7 +4467,12 @@
      "w": "lacets",
      "lemma": "lacet",
      "pos": "n.m.",
-     "zh": "鞋带"
+     "zh": "鞋带",
+     "ipa": "lasɛ",
+     "def": "Cordon pour attacher les chaussures.",
+     "ex_fr": "Tes lacets sont défaits, fais attention de ne pas tomber.",
+     "ex_zh": "你的鞋带松了，小心别摔倒。",
+     "cefr": "B1"
     }
    ],
    "i": 187
@@ -3212,13 +4487,23 @@
      "w": "collab",
      "lemma": "collab",
      "pos": "n.f.",
-     "zh": "合作 (familier)"
+     "zh": "合作 (familier)",
+     "ipa": "kɔlab",
+     "def": "Abréviation de collaboration, travail fait en commun.",
+     "ex_fr": "Cette marque a fait une collab avec un artiste célèbre.",
+     "ex_zh": "这个品牌与一位著名艺术家进行了合作。",
+     "cefr": "B2"
     },
     {
      "w": "ensemble",
      "lemma": "ensemble",
      "pos": "adv.",
-     "zh": "一起"
+     "zh": "一起",
+     "ipa": "ɑ̃sɑ̃bl",
+     "def": "Avec d'autres personnes ou choses ; en même temps.",
+     "ex_fr": "Nous allons au cinéma ensemble ce soir.",
+     "ex_zh": "我们今晚一起去看电影。",
+     "cefr": "A1"
     }
    ],
    "i": 188
@@ -3233,13 +4518,23 @@
      "w": "mode",
      "lemma": "mode",
      "pos": "n.f.",
-     "zh": "时尚，潮流"
+     "zh": "时尚，潮流",
+     "ipa": "mɔd",
+     "def": "Manière de s'habiller ou de se comporter qui est populaire à un moment donné.",
+     "ex_fr": "Les jeans déchirés sont à la mode cette année.",
+     "ex_zh": "破洞牛仔裤今年很流行。",
+     "cefr": "A2"
     },
     {
      "w": "beaucoup",
      "lemma": "beaucoup",
      "pos": "adv.",
-     "zh": "非常，很多"
+     "zh": "非常，很多",
+     "ipa": "boku",
+     "def": "En grande quantité, en grand nombre.",
+     "ex_fr": "J'ai beaucoup de travail à faire.",
+     "ex_zh": "我有很多工作要做。",
+     "cefr": "A1"
     }
    ],
    "i": 189
@@ -3254,7 +4549,12 @@
      "w": "déjà",
      "lemma": "déjà",
      "pos": "adv.",
-     "zh": "已经"
+     "zh": "已经",
+     "ipa": "deʒa",
+     "def": "Avant le moment présent, auparavant.",
+     "ex_fr": "J'ai déjà vu ce film.",
+     "ex_zh": "我以前看过这部电影。",
+     "cefr": "A1"
     }
    ],
    "i": 190
@@ -3269,7 +4569,12 @@
      "w": "proposé",
      "lemma": "proposer",
      "pos": "v.",
-     "zh": "提议，推荐"
+     "zh": "提议，推荐",
+     "ipa": "pʁɔpoze",
+     "def": "Soumettre une idée, une offre, une solution à quelqu'un.",
+     "ex_fr": "Il m'a proposé de l'aider à déménager.",
+     "ex_zh": "他提议让我帮他搬家。",
+     "cefr": "A2"
     }
    ],
    "i": 191
@@ -3284,13 +4589,23 @@
      "w": "roses",
      "lemma": "rose",
      "pos": "adj.",
-     "zh": "粉色的"
+     "zh": "粉色的",
+     "ipa": "ʁoz",
+     "def": "Couleur entre le rouge et le blanc.",
+     "ex_fr": "Elle porte une jolie robe rose.",
+     "ex_zh": "她穿着一件漂亮的粉色连衣裙。",
+     "cefr": "A1"
     },
     {
      "w": "bleus ciel",
      "lemma": "bleu ciel",
      "pos": "n.m.",
-     "zh": "天蓝色"
+     "zh": "天蓝色",
+     "ipa": "blø sjɛl",
+     "def": "Couleur bleue claire, comme le ciel par beau temps.",
+     "ex_fr": "J'ai peint ma chambre en bleu ciel.",
+     "ex_zh": "我把我的房间漆成了天蓝色。",
+     "cefr": "A2"
     }
    ],
    "i": 192
@@ -3305,13 +4620,23 @@
      "w": "aller avec",
      "lemma": "aller avec",
      "pos": "loc.",
-     "zh": "搭配"
+     "zh": "搭配",
+     "ipa": "ale avɛk",
+     "def": "Être assorti à, convenir à (pour des vêtements, des couleurs).",
+     "ex_fr": "Cette chemise ne va pas bien avec ce pantalon.",
+     "ex_zh": "这件衬衫和这条裤子不搭。",
+     "cefr": "B1"
     },
     {
      "w": "grand-chose",
      "lemma": "grand-chose",
      "pos": "n.m.",
-     "zh": "很多东西 (常用于否定句)"
+     "zh": "很多东西 (常用于否定句)",
+     "ipa": "ɡʁɑ̃ ʃoz",
+     "def": "Beaucoup de choses, quelque chose d'important (souvent utilisé avec une négation pour dire 'pas beaucoup').",
+     "ex_fr": "Je n'ai pas mangé grand-chose ce matin.",
+     "ex_zh": "我今天早上没吃多少东西。",
+     "cefr": "B1"
     }
    ],
    "i": 193
@@ -3326,19 +4651,34 @@
      "w": "jaunes beurre",
      "lemma": "jaune beurre",
      "pos": "n.m.",
-     "zh": "黄油色"
+     "zh": "黄油色",
+     "ipa": "ʒon bœʁ",
+     "def": "Couleur jaune pâle, comme le beurre.",
+     "ex_fr": "J'aime les murs de couleur jaune beurre dans la cuisine.",
+     "ex_zh": "我喜欢厨房里奶油黄色的墙壁。",
+     "cefr": "B2"
     },
     {
      "w": "jean",
      "lemma": "jean",
      "pos": "n.m.",
-     "zh": "牛仔裤"
+     "zh": "牛仔裤",
+     "ipa": "dʒin",
+     "def": "Pantalon en toile de denim, souvent bleu.",
+     "ex_fr": "Je porte un jean et un t-shirt aujourd'hui.",
+     "ex_zh": "我今天穿牛仔裤和T恤。",
+     "cefr": "A1"
     },
     {
      "w": "mimi",
      "lemma": "mimi",
      "pos": "adj.",
-     "zh": "可爱的 (familier)"
+     "zh": "可爱的 (familier)",
+     "ipa": "mimi",
+     "def": "Mignon, adorable (langage familier).",
+     "ex_fr": "Ce petit chaton est vraiment trop mimi !",
+     "ex_zh": "这只小猫咪真是太可爱了！",
+     "cefr": "B1"
     }
    ],
    "i": 194
@@ -3353,19 +4693,34 @@
      "w": "essayer",
      "lemma": "essayer",
      "pos": "v.",
-     "zh": "试穿"
+     "zh": "试穿",
+     "ipa": "esɛje",
+     "def": "Tester quelque chose pour voir si cela convient, fonctionne ou plaît.",
+     "ex_fr": "Je voudrais essayer cette nouvelle recette de gâteau au chocolat.",
+     "ex_zh": "我想尝试一下这个新巧克力蛋糕食谱。",
+     "cefr": "A1"
     },
     {
      "w": "tout de suite",
      "lemma": "tout de suite",
      "pos": "loc.",
-     "zh": "立刻，马上"
+     "zh": "立刻，马上",
+     "ipa": "tu də sɥit",
+     "def": "Immédiatement, sans attendre.",
+     "ex_fr": "Je dois partir tout de suite.",
+     "ex_zh": "我必须马上走。",
+     "cefr": "A1"
     },
     {
      "w": "confortable",
      "lemma": "confortable",
      "pos": "adj.",
-     "zh": "舒适的"
+     "zh": "舒适的",
+     "ipa": "kɔ̃fɔʁtabl",
+     "def": "Qui procure du bien-être physique, agréable.",
+     "ex_fr": "Ce canapé est très confortable.",
+     "ex_zh": "这张沙发非常舒服。",
+     "cefr": "A2"
     }
    ],
    "i": 195
@@ -3380,13 +4735,23 @@
      "w": "souvent",
      "lemma": "souvent",
      "pos": "adv.",
-     "zh": "经常"
+     "zh": "经常",
+     "ipa": "suvɑ̃",
+     "def": "À de nombreuses reprises, fréquemment.",
+     "ex_fr": "Je vais souvent au cinéma le week-end.",
+     "ex_zh": "我周末经常去看电影。",
+     "cefr": "A1"
     },
     {
      "w": "chaussures",
      "lemma": "chaussure",
      "pos": "n.f.",
-     "zh": "鞋子"
+     "zh": "鞋子",
+     "ipa": "ʃosyʁ",
+     "def": "Objet que l'on met aux pieds pour marcher.",
+     "ex_fr": "J'ai acheté de nouvelles chaussures de sport.",
+     "ex_zh": "我买了一双新运动鞋。",
+     "cefr": "A1"
     }
    ],
    "i": 196
@@ -3409,7 +4774,12 @@
      "w": "jolies",
      "lemma": "joli",
      "pos": "adj.",
-     "zh": "漂亮的"
+     "zh": "漂亮的",
+     "ipa": "ʒɔli",
+     "def": "Agréable à voir, mignon (féminin: jolie).",
+     "ex_fr": "Elle a une très jolie voix.",
+     "ex_zh": "她有一个非常动听的声音。",
+     "cefr": "A1"
     }
    ],
    "i": 198
@@ -3440,13 +4810,23 @@
      "w": "lacets",
      "lemma": "lacet",
      "pos": "n.m.",
-     "zh": "鞋带"
+     "zh": "鞋带",
+     "ipa": "lasɛ",
+     "def": "Cordon pour attacher les chaussures.",
+     "ex_fr": "Tes lacets sont défaits, fais attention de ne pas tomber.",
+     "ex_zh": "你的鞋带松了，小心别摔倒。",
+     "cefr": "B1"
     },
     {
      "w": "traînent",
      "lemma": "traîner",
      "pos": "v.",
-     "zh": "拖着"
+     "zh": "拖着",
+     "ipa": "tʁɛne",
+     "def": "Tirer quelque chose sur le sol ; pendre et toucher le sol.",
+     "ex_fr": "Ne laisse pas tes vêtements traîner par terre.",
+     "ex_zh": "别让你的衣服拖在地上。",
+     "cefr": "B1"
     }
    ],
    "i": 201
@@ -3477,7 +4857,12 @@
      "w": "vitré",
      "lemma": "vitré",
      "pos": "adj.",
-     "zh": "玻璃的，被玻璃罩住的"
+     "zh": "玻璃的，被玻璃罩住的",
+     "ipa": "vitʁe",
+     "def": "Qui est muni de vitres, de fenêtres.",
+     "ex_fr": "La véranda est entièrement vitrée.",
+     "ex_zh": "阳光房是全玻璃的。",
+     "cefr": "B2"
     }
    ],
    "i": 204
@@ -3492,7 +4877,12 @@
      "w": "caméra",
      "lemma": "caméra",
      "pos": "n.f.",
-     "zh": "摄像机"
+     "zh": "摄像机",
+     "ipa": "kamera",
+     "def": "Appareil pour filmer ou prendre des photos.",
+     "ex_fr": "J'ai acheté une nouvelle caméra pour mes voyages.",
+     "ex_zh": "我买了一台新相机用于旅行。",
+     "cefr": "A2"
     }
    ],
    "i": 205
@@ -3507,7 +4897,12 @@
      "w": "du tout",
      "lemma": "du tout",
      "pos": "loc.",
-     "zh": "一点也不"
+     "zh": "一点也不",
+     "ipa": "dy tu",
+     "def": "Utilisé après une négation pour renforcer l'idée de 'pas du tout', 'absolument pas'.",
+     "ex_fr": "Je n'ai pas du tout faim.",
+     "ex_zh": "我一点也不饿。",
+     "cefr": "A2"
     }
    ],
    "i": 206
@@ -3522,7 +4917,12 @@
      "w": "cadeau",
      "lemma": "cadeau",
      "pos": "n.m.",
-     "zh": "礼物"
+     "zh": "礼物",
+     "ipa": "kado",
+     "def": "Objet que l'on offre à quelqu'un sans attendre de retour.",
+     "ex_fr": "J'ai acheté un cadeau pour l'anniversaire de mon ami.",
+     "ex_zh": "我为我朋友的生日买了一份礼物。",
+     "cefr": "A1"
     }
    ],
    "i": 207
@@ -3537,7 +4937,12 @@
      "w": "curieuse",
      "lemma": "curieux",
      "pos": "adj.",
-     "zh": "好奇的"
+     "zh": "好奇的",
+     "ipa": "kyʁjø",
+     "def": "Qui a envie de savoir, d'apprendre (féminin: curieuse).",
+     "ex_fr": "Les enfants sont naturellement curieux du monde.",
+     "ex_zh": "孩子们天生对世界充满好奇。",
+     "cefr": "B1"
     }
    ],
    "i": 208
@@ -3552,13 +4957,23 @@
      "w": "écharpe",
      "lemma": "écharpe",
      "pos": "n.f.",
-     "zh": "围巾"
+     "zh": "围巾",
+     "ipa": "eʃaʁp",
+     "def": "Longue bande de tissu qu'on met autour du cou pour avoir chaud ou pour décorer.",
+     "ex_fr": "Elle porte une écharpe en laine très douce.",
+     "ex_zh": "她戴着一条非常柔软的羊毛围巾。",
+     "cefr": "A1"
     },
     {
      "w": "bonnet",
      "lemma": "bonnet",
      "pos": "n.m.",
-     "zh": "帽子"
+     "zh": "帽子",
+     "ipa": "bɔnɛ",
+     "def": "Chapeau en tissu, souvent en laine, qui couvre la tête et les oreilles pour tenir chaud.",
+     "ex_fr": "Il fait froid, mets ton bonnet.",
+     "ex_zh": "天气很冷，戴上你的帽子。",
+     "cefr": "A1"
     }
    ],
    "i": 209
@@ -3581,7 +4996,12 @@
      "w": "préviens",
      "lemma": "prévenir",
      "pos": "v.",
-     "zh": "警告"
+     "zh": "警告",
+     "ipa": "pʁevniʁ",
+     "def": "Informer quelqu'un à l'avance.",
+     "ex_fr": "N'oublie pas de me prévenir si tu es en retard.",
+     "ex_zh": "如果你迟到了，别忘了通知我。",
+     "cefr": "A2"
     }
    ],
    "i": 211
@@ -3596,13 +5016,23 @@
      "w": "passion",
      "lemma": "passion",
      "pos": "n.f.",
-     "zh": "热情，爱好"
+     "zh": "热情，爱好",
+     "ipa": "pasjɔ",
+     "def": "Un sentiment très fort d'amour ou d'intérêt pour quelque chose ou quelqu'un.",
+     "ex_fr": "Sa passion pour la musique est incroyable.",
+     "ex_zh": "她对音乐的热爱令人难以置信。",
+     "cefr": "B1"
     },
     {
      "w": "bonnets",
      "lemma": "bonnet",
      "pos": "n.m.",
-     "zh": "帽子"
+     "zh": "帽子",
+     "ipa": "bɔnɛ",
+     "def": "Chapeau en tissu, souvent en laine, qui couvre la tête et les oreilles pour tenir chaud.",
+     "ex_fr": "Il fait froid, mets ton bonnet.",
+     "ex_zh": "天气很冷，戴上你的帽子。",
+     "cefr": "A1"
     }
    ],
    "i": 212
@@ -3617,7 +5047,12 @@
      "w": "vole",
      "lemma": "voler",
      "pos": "v.",
-     "zh": "偷窃"
+     "zh": "偷窃",
+     "ipa": "vɔle",
+     "def": "Prendre quelque chose à quelqu'un sans sa permission.",
+     "ex_fr": "Quelqu'un a volé mon portefeuille.",
+     "ex_zh": "有人偷了我的钱包。",
+     "cefr": "A2"
     }
    ],
    "i": 213
@@ -3648,7 +5083,12 @@
      "w": "de toute façon",
      "lemma": "de toute façon",
      "pos": "loc.",
-     "zh": "无论如何，反正"
+     "zh": "无论如何，反正",
+     "ipa": "də tut fasɔ̃",
+     "def": "Quoi qu'il arrive, en tout cas, peu importe les circonstances.",
+     "ex_fr": "Je ne peux pas venir à la fête, de toute façon, j'ai déjà d'autres projets.",
+     "ex_zh": "我不能来参加派对，反正我也有其他计划了。",
+     "cefr": "B1"
     }
    ],
    "i": 216
@@ -3663,7 +5103,12 @@
      "w": "écharpe",
      "lemma": "écharpe",
      "pos": "n.f.",
-     "zh": "围巾"
+     "zh": "围巾",
+     "ipa": "eʃaʁp",
+     "def": "Longue bande de tissu qu'on met autour du cou pour avoir chaud ou pour décorer.",
+     "ex_fr": "Elle porte une écharpe en laine très douce.",
+     "ex_zh": "她戴着一条非常柔软的羊毛围巾。",
+     "cefr": "A1"
     }
    ],
    "i": 217
@@ -3678,7 +5123,12 @@
      "w": "poches",
      "lemma": "poche",
      "pos": "n.f.",
-     "zh": "口袋"
+     "zh": "口袋",
+     "ipa": "pɔʃ",
+     "def": "Petit sac cousu dans un vêtement pour y mettre des objets.",
+     "ex_fr": "J'ai mis mes clés dans ma poche.",
+     "ex_zh": "我把钥匙放进了口袋。",
+     "cefr": "A1"
     }
    ],
    "i": 218
@@ -3693,13 +5143,23 @@
      "w": "désolée",
      "lemma": "désolé",
      "pos": "adj.",
-     "zh": "抱歉的"
+     "zh": "抱歉的",
+     "ipa": "dezɔle",
+     "def": "Qui exprime des regrets, de la tristesse ou des excuses.",
+     "ex_fr": "Je suis désolé d'être en retard.",
+     "ex_zh": "对不起，我迟到了。",
+     "cefr": "A1"
     },
     {
      "w": "aspirateur",
      "lemma": "aspirateur",
      "pos": "n.m.",
-     "zh": "吸尘器"
+     "zh": "吸尘器",
+     "ipa": "aspiʁatœʁ",
+     "def": "Appareil électrique qui aspire la poussière et les saletés.",
+     "ex_fr": "J'ai passé l'aspirateur ce matin.",
+     "ex_zh": "我今天早上吸了尘。",
+     "cefr": "A2"
     }
    ],
    "i": 219
@@ -3714,7 +5174,12 @@
      "w": "bête",
      "lemma": "bête",
      "pos": "adj.",
-     "zh": "笨的"
+     "zh": "笨的",
+     "ipa": "bɛt",
+     "def": "Qui manque d'intelligence, stupide.",
+     "ex_fr": "J'ai fait une erreur bête.",
+     "ex_zh": "我犯了一个愚蠢的错误。",
+     "cefr": "B1"
     }
    ],
    "i": 220
@@ -3729,7 +5194,12 @@
      "w": "but",
      "lemma": "but",
      "pos": "n.m.",
-     "zh": "目的"
+     "zh": "目的",
+     "ipa": "byt",
+     "def": "L'objectif, la raison principale de faire quelque chose.",
+     "ex_fr": "Le but de ce projet est d'aider les enfants.",
+     "ex_zh": "这个项目的目的是帮助孩子们。",
+     "cefr": "A2"
     }
    ],
    "i": 221
@@ -3744,7 +5214,12 @@
      "w": "lutter",
      "lemma": "lutter",
      "pos": "v.",
-     "zh": "挣扎，奋斗"
+     "zh": "挣扎，奋斗",
+     "ipa": "lyte",
+     "def": "Faire des efforts pour surmonter une difficulté ou un obstacle.",
+     "ex_fr": "Il lutte contre la maladie.",
+     "ex_zh": "他正在与疾病作斗争。",
+     "cefr": "B1"
     }
    ],
    "i": 222
@@ -3767,7 +5242,12 @@
      "w": "pacha",
      "lemma": "pacha",
      "pos": "n.m.",
-     "zh": "帕夏（土耳其高级官员头衔，此处可能指宠物或亲近的人）"
+     "zh": "帕夏（土耳其高级官员头衔，此处可能指宠物或亲近的人）",
+     "ipa": "paʃa",
+     "def": "Familier. Personne qui vit dans le luxe et le confort, ou qui se comporte de manière autoritaire. Souvent utilisé pour un animal de compagnie choyé.",
+     "ex_fr": "Mon chat est un vrai pacha, il dort toute la journée.",
+     "ex_zh": "我的猫真像个老爷，它整天都在睡觉。",
+     "cefr": "C1"
     }
    ],
    "i": 224
@@ -3782,7 +5262,12 @@
      "w": "abîmer",
      "lemma": "abîmer",
      "pos": "v.",
-     "zh": "损坏"
+     "zh": "损坏",
+     "ipa": "abime",
+     "def": "Endommager, détériorer quelque chose.",
+     "ex_fr": "Fais attention, tu vas abîmer le livre.",
+     "ex_zh": "小心点，你会把书弄坏的。",
+     "cefr": "A2"
     }
    ],
    "i": 225
@@ -3805,7 +5290,12 @@
      "w": "chaussons",
      "lemma": "chausson",
      "pos": "n.m.",
-     "zh": "拖鞋"
+     "zh": "拖鞋",
+     "ipa": "ʃosɔ",
+     "def": "Chaussure souple et légère qu'on porte à la maison.",
+     "ex_fr": "J'aime porter mes chaussons quand je suis à la maison.",
+     "ex_zh": "我喜欢在家穿我的拖鞋。",
+     "cefr": "A2"
     }
    ],
    "i": 227
@@ -3820,13 +5310,23 @@
      "w": "comptable",
      "lemma": "comptable",
      "pos": "n.m./n.f.",
-     "zh": "会计师"
+     "zh": "会计师",
+     "ipa": "kɔtabl",
+     "def": "Personne dont le métier est de tenir les comptes d'une entreprise.",
+     "ex_fr": "J'ai rendez-vous avec mon comptable demain.",
+     "ex_zh": "我明天和我的会计师有约。",
+     "cefr": "B1"
     },
     {
      "w": "factures",
      "lemma": "facture",
      "pos": "n.f.",
-     "zh": "发票"
+     "zh": "发票",
+     "ipa": "faktyʁ",
+     "def": "Document qui indique le prix des produits ou services achetés et le montant à payer.",
+     "ex_fr": "J'ai reçu la facture d'électricité.",
+     "ex_zh": "我收到了电费账单。",
+     "cefr": "A2"
     }
    ],
    "i": 228
@@ -3849,7 +5349,12 @@
      "w": "truc",
      "lemma": "truc",
      "pos": "n.m.",
-     "zh": "东西，事情（口语）"
+     "zh": "东西，事情（口语）",
+     "ipa": "tʁyk",
+     "def": "Familier. Chose, objet, ou situation dont on ne connaît pas le nom exact ou qu'on ne veut pas nommer précisément.",
+     "ex_fr": "J'ai oublié un truc important.",
+     "ex_zh": "我忘了一件重要的事。",
+     "cefr": "A2"
     }
    ],
    "i": 230
@@ -3864,13 +5369,23 @@
      "w": "s'emmêler",
      "lemma": "s'emmêler",
      "pos": "v.",
-     "zh": "缠绕，纠缠"
+     "zh": "缠绕，纠缠",
+     "ipa": "sɑmele",
+     "def": "Se mélanger de manière confuse, s'entortiller.",
+     "ex_fr": "Les fils de mes écouteurs se sont emmêlés.",
+     "ex_zh": "我的耳机线缠在一起了。",
+     "cefr": "B1"
     },
     {
      "w": "pas possible",
      "lemma": "pas possible",
      "pos": "loc.",
-     "zh": "不可能的，非常（口语）"
+     "zh": "不可能的，非常（口语）",
+     "ipa": "pa pɔsibl",
+     "def": "Familier. Très grand, incroyable, insupportable.",
+     "ex_fr": "Il fait un bruit pas possible avec sa musique.",
+     "ex_zh": "他放音乐的声音大得离谱。",
+     "cefr": "B1"
     }
    ],
    "i": 231
@@ -3885,7 +5400,12 @@
      "w": "plaire",
      "lemma": "plaire",
      "pos": "v.",
-     "zh": "取悦"
+     "zh": "取悦",
+     "ipa": "plɛʁ",
+     "def": "Être agréable à quelqu'un, lui convenir, lui faire plaisir.",
+     "ex_fr": "Ce livre m'a beaucoup plu, je l'ai lu d'une traite en une journée.",
+     "ex_zh": "我非常喜欢这本书，我一天之内一口气读完了。",
+     "cefr": "A2"
     }
    ],
    "i": 232
@@ -3900,7 +5420,12 @@
      "w": "sembles",
      "lemma": "sembler",
      "pos": "v.",
-     "zh": "似乎"
+     "zh": "似乎",
+     "ipa": "sɑble",
+     "def": "Donner l'impression d'être, paraître.",
+     "ex_fr": "Il semble fatigué aujourd'hui.",
+     "ex_zh": "他今天看起来很累。",
+     "cefr": "A2"
     }
    ],
    "i": 233
@@ -3915,7 +5440,12 @@
      "w": "guerre",
      "lemma": "guerre",
      "pos": "n.f.",
-     "zh": "战争"
+     "zh": "战争",
+     "ipa": "ɡɛʁ",
+     "def": "Conflit armé entre des pays ou des groupes.",
+     "ex_fr": "La guerre a causé beaucoup de souffrance.",
+     "ex_zh": "战争造成了巨大的痛苦。",
+     "cefr": "B1"
     }
    ],
    "i": 234
@@ -3930,7 +5460,12 @@
      "w": "au fond",
      "lemma": "au fond",
      "pos": "loc.",
-     "zh": "归根结底，实际上"
+     "zh": "归根结底，实际上",
+     "ipa": "o fɔ",
+     "def": "En réalité, en vérité, dans le fond des choses.",
+     "ex_fr": "Au fond, il est très gentil.",
+     "ex_zh": "实际上，他非常善良。",
+     "cefr": "B2"
     }
    ],
    "i": 235
@@ -3945,13 +5480,23 @@
      "w": "ignore",
      "lemma": "ignorer",
      "pos": "v.",
-     "zh": "忽视"
+     "zh": "忽视",
+     "ipa": "iɲɔʁe",
+     "def": "Ne pas savoir, ne pas tenir compte de quelque chose ou de quelqu'un.",
+     "ex_fr": "Il a ignoré mes conseils.",
+     "ex_zh": "他无视了我的建议。",
+     "cefr": "B1"
     },
     {
      "w": "t'entêtes",
      "lemma": "s'entêter",
      "pos": "v.",
-     "zh": "固执己见"
+     "zh": "固执己见",
+     "ipa": "sɑtete",
+     "def": "Persister avec obstination dans une idée ou une action, refuser de changer d'avis.",
+     "ex_fr": "Il s'entête à refuser toute aide.",
+     "ex_zh": "他固执地拒绝任何帮助。",
+     "cefr": "B2"
     }
    ],
    "i": 236
@@ -3974,13 +5519,23 @@
      "w": "vendredi",
      "lemma": "vendredi",
      "pos": "n.m.",
-     "zh": "星期五"
+     "zh": "星期五",
+     "ipa": "vɑdʁədi",
+     "def": "Le cinquième jour de la semaine, après jeudi et avant samedi.",
+     "ex_fr": "On se voit vendredi prochain.",
+     "ex_zh": "我们下周五见面。",
+     "cefr": "A1"
     },
     {
      "w": "sortir",
      "lemma": "sortir",
      "pos": "v.",
-     "zh": "发布，出来"
+     "zh": "发布，出来",
+     "ipa": "sɔʁtiʁ",
+     "def": "Aller dehors, quitter un lieu, ou être publié (pour une vidéo, un livre).",
+     "ex_fr": "Je vais sortir ce soir avec des amis.",
+     "ex_zh": "我今晚要和朋友出去。",
+     "cefr": "A1"
     }
    ],
    "i": 238
@@ -3995,13 +5550,23 @@
      "w": "prise",
      "lemma": "prendre",
      "pos": "v.",
-     "zh": "处理，安排（这里指时间安排）"
+     "zh": "处理，安排（这里指时间安排）",
+     "ipa": "pʁɑdʁ",
+     "def": "Saisir, emporter, ou adopter une attitude, une habitude. (Ici, 's'y prendre' signifie agir d'une certaine manière).",
+     "ex_fr": "Il s'y prend toujours mal pour organiser ses affaires.",
+     "ex_zh": "他总是把事情搞砸。",
+     "cefr": "A1"
     },
     {
      "w": "semaine-là",
      "lemma": "semaine",
      "pos": "n.f.",
-     "zh": "那一周"
+     "zh": "那一周",
+     "ipa": "səmɛn",
+     "def": "Période de sept jours.",
+     "ex_fr": "Je travaille cinq jours par semaine.",
+     "ex_zh": "我每周工作五天。",
+     "cefr": "A1"
     }
    ],
    "i": 239
@@ -4016,13 +5581,23 @@
      "w": "habitudes",
      "lemma": "habitude",
      "pos": "n.f.",
-     "zh": "习惯"
+     "zh": "习惯",
+     "ipa": "abitɥd",
+     "def": "Manière d'agir régulière et automatique.",
+     "ex_fr": "J'ai l'habitude de boire du café le matin.",
+     "ex_zh": "我习惯早上喝咖啡。",
+     "cefr": "A2"
     },
     {
      "w": "d'avance",
      "lemma": "d'avance",
      "pos": "loc.",
-     "zh": "提前"
+     "zh": "提前",
+     "ipa": "davɑs",
+     "def": "Avant le moment prévu, en avance.",
+     "ex_fr": "J'ai préparé mon travail d'avance.",
+     "ex_zh": "我提前准备好了我的工作。",
+     "cefr": "B1"
     }
    ],
    "i": 240
@@ -4037,7 +5612,12 @@
      "w": "régulière",
      "lemma": "régulier",
      "pos": "adj.",
-     "zh": "规律的，定期的"
+     "zh": "规律的，定期的",
+     "ipa": "ʁeɡylje",
+     "def": "Qui se produit ou se fait à intervalles fixes et constants.",
+     "ex_fr": "Il fait du sport de manière régulière.",
+     "ex_zh": "他定期锻炼。",
+     "cefr": "B1"
     }
    ],
    "i": 241
@@ -4052,13 +5632,23 @@
      "w": "rendez-vous",
      "lemma": "rendez-vous",
      "pos": "n.m.",
-     "zh": "约会，约定"
+     "zh": "约会，约定",
+     "ipa": "ʁɑdevu",
+     "def": "Rencontre fixée à l'avance avec quelqu'un.",
+     "ex_fr": "J'ai un rendez-vous chez le médecin à 10h.",
+     "ex_zh": "我上午10点和医生有个预约。",
+     "cefr": "A1"
     },
     {
      "w": "chiée",
      "lemma": "chier",
      "pos": "v.",
-     "zh": "（粗俗）做得差劲的"
+     "zh": "（粗俗）做得差劲的",
+     "ipa": "ʃje",
+     "def": "Familier et vulgaire. Dans ce contexte 'pas très chiée' signifie 'pas très travaillée, pas très élaborée'.",
+     "ex_fr": "Cette présentation n'est pas très chiée, il faut la refaire.",
+     "ex_zh": "这个演示文稿做得不怎么样，需要重做。",
+     "cefr": "C2"
     }
    ],
    "i": 242
@@ -4073,13 +5663,23 @@
      "w": "plaisir",
      "lemma": "plaisir",
      "pos": "n.m.",
-     "zh": "乐趣，高兴"
+     "zh": "乐趣，高兴",
+     "ipa": "pleziʁ",
+     "def": "Sentiment agréable, joie.",
+     "ex_fr": "Ça me fait plaisir de te voir.",
+     "ex_zh": "见到你我很高兴。",
+     "cefr": "A1"
     },
     {
      "w": "se retrouve",
      "lemma": "se retrouver",
      "pos": "v.",
-     "zh": "再次见面"
+     "zh": "再次见面",
+     "ipa": "sə ʁətʁuve",
+     "def": "Se rencontrer à nouveau, se rejoindre.",
+     "ex_fr": "On se retrouve au café à 10h.",
+     "ex_zh": "我们十点在咖啡馆见面。",
+     "cefr": "A2"
     }
    ],
    "i": 243
@@ -4094,7 +5694,12 @@
      "w": "rendez-vous",
      "lemma": "rendez-vous",
      "pos": "n.m.",
-     "zh": "约会，约定"
+     "zh": "约会，约定",
+     "ipa": "ʁɑdevu",
+     "def": "Rencontre fixée à l'avance avec quelqu'un.",
+     "ex_fr": "J'ai un rendez-vous chez le médecin à 10h.",
+     "ex_zh": "我上午10点和医生有个预约。",
+     "cefr": "A1"
     }
    ],
    "i": 244
@@ -4109,13 +5714,23 @@
      "w": "N'hésitez pas",
      "lemma": "hésiter",
      "pos": "v.",
-     "zh": "不要犹豫"
+     "zh": "不要犹豫",
+     "ipa": "ezite",
+     "def": "Ne pas savoir quoi faire ou dire, être incertain.",
+     "ex_fr": "N'hésite pas à me poser des questions.",
+     "ex_zh": "尽管问我问题。",
+     "cefr": "B1"
     },
     {
      "w": "commentaire",
      "lemma": "commentaire",
      "pos": "n.m.",
-     "zh": "评论"
+     "zh": "评论",
+     "ipa": "kɔmɑtɛʁ",
+     "def": "Remarque ou explication écrite ou orale sur quelque chose.",
+     "ex_fr": "Laissez un commentaire sous la vidéo.",
+     "ex_zh": "在视频下方留言。",
+     "cefr": "A2"
     }
    ],
    "i": 245
@@ -4130,7 +5745,12 @@
      "w": "jusqu'au bout",
      "lemma": "jusqu'au bout",
      "pos": "loc.",
-     "zh": "直到最后"
+     "zh": "直到最后",
+     "ipa": "ʒysk o bu",
+     "def": "Jusqu'à la fin, entièrement.",
+     "ex_fr": "Il a lu le livre jusqu'au bout.",
+     "ex_zh": "他把书读完了。",
+     "cefr": "B1"
     }
    ],
    "i": 246
@@ -4145,7 +5765,12 @@
      "w": "vlog",
      "lemma": "vlog",
      "pos": "n.m.",
-     "zh": "视频博客"
+     "zh": "视频博客",
+     "ipa": "vlɔɡ",
+     "def": "Vidéo personnelle, souvent publiée sur internet, où quelqu'un raconte sa vie ou ses activités.",
+     "ex_fr": "Elle a publié un vlog de ses vacances à la montagne.",
+     "ex_zh": "她发布了一个关于她在山区度假的视频博客。",
+     "cefr": "B1"
     }
    ],
    "i": 247
@@ -4160,19 +5785,34 @@
      "w": "d'habitude",
      "lemma": "habitude",
      "pos": "adv.",
-     "zh": "通常"
+     "zh": "通常",
+     "ipa": "abitɥd",
+     "def": "Manière d'agir régulière et automatique.",
+     "ex_fr": "J'ai l'habitude de boire du café le matin.",
+     "ex_zh": "我习惯早上喝咖啡。",
+     "cefr": "A2"
     },
     {
      "w": "se retrouve",
      "lemma": "se retrouver",
      "pos": "v.",
-     "zh": "见面，聚会"
+     "zh": "见面，聚会",
+     "ipa": "sə ʁətʁuve",
+     "def": "Se rencontrer à nouveau, se rejoindre.",
+     "ex_fr": "On se retrouve au café à 10h.",
+     "ex_zh": "我们十点在咖啡馆见面。",
+     "cefr": "A2"
     },
     {
      "w": "idées cadeaux",
      "lemma": "idée cadeau",
      "pos": "loc.",
-     "zh": "礼物创意"
+     "zh": "礼物创意",
+     "ipa": "ide kado",
+     "def": "Suggestion pour un cadeau à offrir.",
+     "ex_fr": "J'ai besoin d'idées cadeaux pour l'anniversaire de ma sœur.",
+     "ex_zh": "我需要一些给我妹妹生日的礼物主意。",
+     "cefr": "B1"
     }
    ],
    "i": 248
@@ -4187,19 +5827,34 @@
      "w": "les miens",
      "lemma": "le mien",
      "pos": "pron. poss.",
-     "zh": "我的（礼物）"
+     "zh": "我的（礼物）",
+     "ipa": "lə mjɛ",
+     "def": "Pronom possessif qui signifie 'ce qui m'appartient'. (Ici, 'les miens' pour 'mes cadeaux').",
+     "ex_fr": "Ce livre est le mien.",
+     "ex_zh": "这本书是我的。",
+     "cefr": "A2"
     },
     {
      "w": "me suis dit",
      "lemma": "se dire",
      "pos": "v.",
-     "zh": "心想，认为"
+     "zh": "心想，认为",
+     "ipa": "sə diʁ",
+     "def": "Se faire une promesse, prendre une décision ensemble.",
+     "ex_fr": "On s'est dit qu'on irait au cinéma ce soir.",
+     "ex_zh": "我们说好今晚去看电影。",
+     "cefr": "B1"
     },
     {
      "w": "à ce sujet",
      "lemma": "à ce sujet",
      "pos": "loc.",
-     "zh": "关于这个主题"
+     "zh": "关于这个主题",
+     "ipa": "a sə syʒɛ",
+     "def": "Concernant ce thème, à propos de cette chose.",
+     "ex_fr": "Nous avons eu une discussion intéressante à ce sujet.",
+     "ex_zh": "我们就在此话题进行了一次有趣的讨论。",
+     "cefr": "B1"
     }
    ],
    "i": 249
@@ -4214,13 +5869,23 @@
      "w": "bah",
      "lemma": "bah",
      "pos": "interj.",
-     "zh": "嗯，好吧"
+     "zh": "嗯，好吧",
+     "ipa": "ba",
+     "def": "Interjection familière utilisée pour marquer une hésitation, une évidence, ou une légère déception.",
+     "ex_fr": "Bah, je ne sais pas quoi dire.",
+     "ex_zh": "嗯，我不知道该说什么。",
+     "cefr": "A2"
     },
     {
      "w": "remué les méninges",
      "lemma": "se remuer les méninges",
      "pos": "loc.",
-     "zh": "绞尽脑汁，冥思苦想"
+     "zh": "绞尽脑汁，冥思苦想",
+     "ipa": "sə ʁəmɥe le menɛʒ",
+     "def": "Familier. Réfléchir intensément, faire de gros efforts intellectuels pour trouver une solution ou une idée.",
+     "ex_fr": "Il a dû se remuer les méninges pour résoudre ce problème.",
+     "ex_zh": "他不得不绞尽脑汁来解决这个问题。",
+     "cefr": "C1"
     }
    ],
    "i": 250
@@ -4235,13 +5900,23 @@
      "w": "comme ça",
      "lemma": "comme ça",
      "pos": "loc.",
-     "zh": "像这样，如此"
+     "zh": "像这样，如此",
+     "ipa": "kɔm sa",
+     "def": "De cette manière, ainsi; dans ce but.",
+     "ex_fr": "Fais comme ça, c'est plus simple.",
+     "ex_zh": "就这样做，这样更简单。",
+     "cefr": "A2"
     },
     {
      "w": "donner des idées",
      "lemma": "donner des idées",
      "pos": "loc.",
-     "zh": "提供想法/创意"
+     "zh": "提供想法/创意",
+     "ipa": "dɔne dez ide",
+     "def": "Suggérer des choses, inspirer.",
+     "ex_fr": "Ce livre m'a donné des idées pour mon projet.",
+     "ex_zh": "这本书给了我项目的一些想法。",
+     "cefr": "B1"
     }
    ],
    "i": 251
@@ -4256,13 +5931,23 @@
      "w": "fais de gros bisous",
      "lemma": "faire de gros bisous",
      "pos": "loc.",
-     "zh": "献上大大的吻"
+     "zh": "献上大大的吻",
+     "ipa": "fɛʁ də ɡʁo bizu",
+     "def": "Expression familière pour dire au revoir de manière affectueuse, en envoyant des baisers.",
+     "ex_fr": "Je te fais de gros bisous, à bientôt !",
+     "ex_zh": "我给你一个大大的吻，回头见！",
+     "cefr": "A2"
     },
     {
      "w": "vendredi prochain",
      "lemma": "vendredi prochain",
      "pos": "loc.",
-     "zh": "下周五"
+     "zh": "下周五",
+     "ipa": "vɑdʁədi pʁɔʃɛ",
+     "def": "Le vendredi de la semaine suivante.",
+     "ex_fr": "On se verra vendredi prochain pour le dîner.",
+     "ex_zh": "我们下周五见面吃晚饭。",
+     "cefr": "A1"
     }
    ],
    "i": 252
@@ -4285,19 +5970,34 @@
      "w": "tomberaient dans le piège",
      "lemma": "tomber dans le piège",
      "pos": "loc.",
-     "zh": "落入陷阱"
+     "zh": "落入陷阱",
+     "ipa": "tɔbe dɑ lə pjɛʒ",
+     "def": "Se laisser prendre à une ruse, une tromperie, ou une situation difficile.",
+     "ex_fr": "Il est tombé dans le piège de la publicité.",
+     "ex_zh": "他落入了广告的陷阱。",
+     "cefr": "B2"
     },
     {
      "w": "amoureux",
      "lemma": "amoureux",
      "pos": "adj.",
-     "zh": "爱情的，恋爱的"
+     "zh": "爱情的，恋爱的",
+     "ipa": "amuʁø",
+     "def": "Qui aime quelqu'un, qui est en relation sentimentale.",
+     "ex_fr": "Ils sont très amoureux l'un de l'autre.",
+     "ex_zh": "他们彼此深爱着。",
+     "cefr": "A2"
     },
     {
      "w": "jeu amoureux",
      "lemma": "jeu amoureux",
      "pos": "loc.",
-     "zh": "爱情游戏"
+     "zh": "爱情游戏",
+     "ipa": "ʒø amuʁø",
+     "def": "Ensemble des comportements, des stratégies et des émotions liés à la séduction et aux relations sentimentales.",
+     "ex_fr": "Le jeu amoureux peut être complexe et parfois douloureux.",
+     "ex_zh": "爱情游戏可能复杂且有时痛苦。",
+     "cefr": "B2"
     }
    ],
    "i": 254

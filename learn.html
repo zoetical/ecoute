@@ -2,56 +2,100 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Écoute</title>
 <link rel="stylesheet" href="style.css">
+<script src="icons.js"></script>
 </head>
 <body class="learn">
-<header class="top">
-  <a href="index.html">← 资料库</a>
-  <h1 id="title"></h1>
-  <button id="btnVocab">重点词</button>
-  <button id="btnBook">生词本 <span id="bookN">0</span></button>
+<header class="nav">
+  <a href="index.html" class="back"><i data-i="back"></i>返回</a>
+  <a href="index.html" class="logo"><span class="mark">É</span>Écoute</a>
+  <nav>
+    <a href="index.html">资料库</a>
+    <a href="index.html#fav">收藏和历史</a>
+    <a href="#" data-act="help">使用教程</a>
+  </nav>
 </header>
-<div class="wrap">
-  <section class="left">
-    <div class="player paused" id="player">
-      <video id="v" playsinline preload="metadata"></video>
-      <div class="big"></div>
+<button class="fold" data-act="fold" title="收起顶栏"><i data-i="up"></i></button>
+
+<div class="app">
+  <aside class="side">
+    <button data-act="vocab"><i data-i="bookmark"></i><b class="badge" id="nVocab">0</b><span>重点词</span></button>
+    <button data-act="learned"><i data-i="check"></i><span>已学习</span></button>
+    <button data-act="book"><i data-i="book"></i><b class="badge" id="nBook">0</b><span>生词本</span></button>
+    <button data-act="toc"><i data-i="list"></i><span>目录</span></button>
+  </aside>
+
+  <main class="stage">
+    <div class="titlebar">
+      <span class="epno" id="epno"></span>
+      <h1 id="title"></h1>
+      <button class="pill green" data-act="learned"><i data-i="check"></i>已学习</button>
+      <button class="pill" data-act="fav"><i data-i="star"></i>收藏</button>
     </div>
-    <div class="bar">
-      <span id="tcur">00:00</span>
-      <input type="range" id="seek" min="0" max="0" step="0.1" value="0">
-      <span id="tdur">00:00</span>
-      <button id="fs" title="全屏">⛶</button>
+    <div class="vcard">
+      <div class="player paused" id="player">
+        <video id="v" playsinline webkit-playsinline preload="metadata"></video>
+        <div class="big"></div>
+        <div class="vtop">
+          <a href="index.html" class="rb"><i data-i="back"></i></a>
+          <button class="rb" data-act="toc"><i data-i="grid"></i></button>
+          <span id="vtitle"></span>
+          <button class="rb ok" data-act="learned"><i data-i="check"></i></button>
+          <button class="rb st" data-act="fav"><i data-i="star"></i></button>
+        </div>
+      </div>
+      <div class="cur" id="cur"></div>
     </div>
-    <div class="modes" id="modes">
+  </main>
+
+  <section class="subs">
+    <div class="subs-h">动态字幕</div>
+    <h1 class="printhead" id="ptitle"></h1>
+    <div class="tabs" id="modes">
       <button data-m="bi" class="on">双语</button>
-      <button data-m="blind">盲听</button>
+      <button data-m="shadow">跟读</button>
       <button data-m="cloze">挖空</button>
       <button data-m="dict">听写</button>
-      <button data-m="shadow">跟读</button>
     </div>
-    <div class="cur" id="cur"></div>
-    <div class="ctrl">
-      <button id="prev">← 上句</button>
-      <button id="replay">重听</button>
-      <button id="play" class="primary">播放</button>
-      <button id="next">下句 →</button>
-      <button id="loop">单句循环</button>
-      <select id="rate"><option>0.5</option><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select>
-    </div>
+    <div class="list" id="list"></div>
   </section>
-  <section class="right" id="list"></section>
 </div>
-<div class="drawer" id="drawer" hidden></div>
+
+<footer class="dock">
+  <input type="range" id="seek" min="0" max="0" step="0.1" value="0">
+  <div class="dmeta"><span><b id="tcur">00:00</b> / <span id="tdur">00:00</span></span><span id="rateLbl">1.0x</span></div>
+  <div class="tools">
+    <button class="d" data-act="pip"><i data-i="pip"></i>小窗</button>
+    <button class="d" data-act="fs"><i data-i="full"></i>全屏</button>
+    <button class="d" data-act="zh"><i data-i="cc"></i>字幕</button>
+    <button class="o6" data-act="ab"><i class="txt" id="abLbl">AB</i>复读</button>
+    <button class="o1" data-act="rate"><i class="txt" id="rateBtn">1.0x</i>倍速</button>
+    <button class="o2" data-act="blind"><i data-i="eyeoff"></i>盲听</button>
+    <button class="d" data-act="loop"><i data-i="repeat"></i>循环</button>
+    <span class="sep d"></span>
+    <button class="o3" data-act="prev"><i data-i="left"></i>上句</button>
+    <button class="o4 play" data-act="play"><i data-i="play" id="playIc"></i><span id="playLbl">播放</span></button>
+    <button class="o5" data-act="next"><i data-i="right"></i>下句</button>
+    <span class="sep d"></span>
+    <button class="d" data-act="cont"><i data-i="cont"></i>连播</button>
+    <button class="d" data-act="font"><i data-i="type"></i>字号</button>
+    <button class="d" data-act="theme"><i data-i="palette"></i>主题</button>
+    <button class="d" data-act="pdf"><i data-i="print"></i>PDF</button>
+    <button class="m o7" data-act="more"><i data-i="more"></i>更多</button>
+  </div>
+</footer>
+
+<div class="sheet-bg" id="sheetBg" hidden><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
 <div class="lockbox" id="lock" hidden><div>
-  <h2 style="font-family:var(--serif);margin:0">这一期需要兑换码</h2>
-  <p style="color:var(--muted)">输入兑换码解锁整个资料库</p>
+  <h2>这一期需要兑换码</h2>
+  <p class="muted">输入兑换码解锁整个资料库</p>
   <input id="code" placeholder="EC-XXXXXXXX" autocomplete="off">
-  <button class="primary" id="redeem">解锁</button>
-  <p id="lockMsg" style="color:var(--warn);min-height:1.2em"></p>
-  <a href="index.html" style="color:var(--muted);font-size:13px">返回资料库</a>
+  <button class="btn primary" id="redeem">解锁</button>
+  <p id="lockMsg" class="warn"></p>
+  <a href="index.html" class="muted small">返回资料库</a>
 </div></div>
 <script src="config.js"></script>
 <script src="learn.js"></script>

@@ -5,33 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Écoute · 法语精听资料库</title>
 <link rel="stylesheet" href="style.css">
+<script src="icons.js"></script>
 </head>
 <body>
 <main class="lib">
-  <h1>Écoute</h1>
-  <p class="sub">用真实法语视频练耳朵：逐句精听 · 盲听 · 挖空 · 听写 · 跟读</p>
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="mark">É</span>Écoute</a>
+    <nav><a href="#" data-t="all">资料库</a><a href="#fav" data-t="fav">收藏和历史</a></nav>
+  </header>
+  <div class="hero">
+    <h1>法语精听资料库</h1>
+    <p>用真实法语视频练耳朵：逐句精听 · 盲听 · 挖空 · 听写 · 跟读</p>
+  </div>
+  <div class="ltabs" id="tabs">
+    <button data-t="all">全部</button>
+    <button data-t="fav">收藏</button>
+    <button data-t="hist">最近学习</button>
+    <button data-t="learned">已学习</button>
+  </div>
   <div class="grid" id="grid"></div>
 </main>
 <script src="config.js"></script>
 <script>
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const unlocked = localStorage.getItem('ec_unlocked') === '1';
-fetch('data/episodes.json').then(r => r.json()).then(eps => {
-  document.getElementById('grid').innerHTML = eps.map((e, n) => `
+const fav = get('ec_fav', []), learned = get('ec_learned', []), hist = get('ec_hist', {});
+let eps = [];
+function render(t) {
+  document.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === t || (t !== 'all' && b.dataset.t === 'fav' && b.tagName === 'A')));
+  let list = eps.map((e, n) => ({ ...e, n: n + 1 }));
+  if (t === 'fav') list = list.filter(e => fav.includes(e.slug));
+  if (t === 'learned') list = list.filter(e => learned.includes(e.slug));
+  if (t === 'hist') list = list.filter(e => hist[e.slug]).sort((a, b) => hist[b.slug] - hist[a.slug]);
+  document.getElementById('grid').innerHTML = list.length ? list.map(e => `
     <a class="ep" href="learn.html?ep=${encodeURIComponent(e.slug)}">
-      <img src="${MEDIA_BASE + esc(e.cover)}" alt="" loading="lazy">
+      <div class="cv"><img src="${MEDIA_BASE + esc(e.cover)}" alt="" loading="lazy"><span class="chip">第 ${e.n} 期</span></div>
       <div class="body">
         <h3>${esc(e.title)}</h3>
         <p>${esc(e.title_zh)}${e.desc ? ' — ' + esc(e.desc) : ''}</p>
         <div class="tags">
-          <span class="tag">EP ${n + 1}</span>
           ${e.level ? `<span class="tag">${esc(e.level)}</span>` : ''}
           <span class="tag">${e.count} 句 · ${Math.ceil(e.duration / 60)} 分钟</span>
-          ${e.free ? '<span class="tag">免费试学</span>' : unlocked ? '' : '<span class="tag lock">需兑换码</span>'}
+          ${e.free ? '<span class="tag ok">免费试学</span>' : unlocked ? '' : '<span class="tag lock">需兑换码</span>'}
+          ${learned.includes(e.slug) ? '<span class="tag ok">✓ 已学习</span>' : ''}
+          ${fav.includes(e.slug) ? '<span class="tag">★ 收藏</span>' : ''}
         </div>
       </div>
-    </a>`).join('');
+    </a>`).join('') : '<p class="empty">这里还没有内容</p>';
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-t]');
+  if (!b) return;
+  e.preventDefault();
+  history.replaceState(null, '', b.dataset.t === 'all' ? location.pathname : '#' + b.dataset.t);
+  render(b.dataset.t);
 });
+fetch('data/episodes.json').then(r => r.json()).then(d => { eps = d; render(location.hash.slice(1) || 'all'); });
 </script>
 </body>
 </html>
