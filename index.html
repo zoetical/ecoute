@@ -23,6 +23,10 @@
     <button data-t="hist">最近学习</button>
     <button data-t="learned">已学习</button>
   </div>
+  <div class="lfilter">
+    <input id="q" placeholder="搜索标题" autocomplete="off">
+    <select id="sort"><option value="desc">最新优先</option><option value="asc">最早优先</option></select>
+  </div>
   <div class="grid" id="grid"></div>
 </main>
 <script src="config.js"></script>
@@ -30,14 +34,20 @@
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const unlocked = localStorage.getItem('ec_unlocked') === '1';
-const fav = get('ec_fav', []), learned = get('ec_learned', []), hist = get('ec_hist', {});
+const fav = get('ec_fav', []), learned = get('ec_learned', []), hist = get('ec_hist', {}), prog = get('ec_prog', {});
+let tab = 'all';
 let eps = [];
-function render(t) {
+function render(t = tab) {
+  tab = t;
   document.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === t || (t !== 'all' && b.dataset.t === 'fav' && b.tagName === 'A')));
   let list = eps.map((e, n) => ({ ...e, n: n + 1 }));
   if (t === 'fav') list = list.filter(e => fav.includes(e.slug));
   if (t === 'learned') list = list.filter(e => learned.includes(e.slug));
+  const kw = document.getElementById('q').value.trim().toLowerCase();
+  if (kw) list = list.filter(e => (e.title + ' ' + e.title_zh).toLowerCase().includes(kw));
+  if (document.getElementById('sort').value === 'desc') list.reverse();
   if (t === 'hist') list = list.filter(e => hist[e.slug]).sort((a, b) => hist[b.slug] - hist[a.slug]);
+  const pct = e => learned.includes(e.slug) ? 100 : prog[e.slug] || 0;
   document.getElementById('grid').innerHTML = list.length ? list.map(e => `
     <a class="ep" href="learn.html?ep=${encodeURIComponent(e.slug)}">
       <div class="cv"><img src="${MEDIA_BASE + esc(e.cover)}" alt="" loading="lazy"><span class="chip">第 ${e.n} 期</span></div>
@@ -48,10 +58,11 @@ function render(t) {
           ${e.level ? `<span class="tag">${esc(e.level)}</span>` : ''}
           <span class="tag">${e.count} 句 · ${Math.ceil(e.duration / 60)} 分钟</span>
           ${e.free ? '<span class="tag ok">免费试学</span>' : unlocked ? '' : '<span class="tag lock">需兑换码</span>'}
-          ${learned.includes(e.slug) ? '<span class="tag ok">✓ 已学习</span>' : ''}
+          ${pct(e) >= 100 ? '<span class="tag ok">✓ 已完成</span>' : pct(e) ? `<span class="tag">学习中 ${pct(e)}%</span>` : '<span class="tag lock">未开始</span>'}
           ${fav.includes(e.slug) ? '<span class="tag">★ 收藏</span>' : ''}
         </div>
       </div>
+      <div class="pbar"><i style="width:${pct(e)}%"></i></div>
     </a>`).join('') : '<p class="empty">这里还没有内容</p>';
 }
 document.addEventListener('click', e => {
@@ -61,6 +72,8 @@ document.addEventListener('click', e => {
   history.replaceState(null, '', b.dataset.t === 'all' ? location.pathname : '#' + b.dataset.t);
   render(b.dataset.t);
 });
+document.getElementById('q').oninput = () => render();
+document.getElementById('sort').onchange = () => render();
 fetch('data/episodes.json').then(r => r.json()).then(d => { eps = d; render(location.hash.slice(1) || 'all'); });
 </script>
 </body>

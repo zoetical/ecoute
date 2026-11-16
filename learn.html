@@ -38,6 +38,8 @@
       <div class="player paused" id="player">
         <video id="v" playsinline webkit-playsinline preload="metadata"></video>
         <div class="big"></div>
+        <div class="aonly">仅播放音频</div>
+        <div class="osd" id="osd"></div>
         <div class="vtop">
           <a href="index.html" class="rb"><i data-i="back"></i></a>
           <button class="rb" data-act="toc"><i data-i="grid"></i></button>
@@ -54,10 +56,10 @@
     <div class="subs-h">动态字幕</div>
     <h1 class="printhead" id="ptitle"></h1>
     <div class="tabs" id="modes">
-      <button data-m="bi" class="on">双语</button>
+      <button data-m="bi" class="on" title="再点一次切换 双语 / 仅法语"><i data-i="repeat" class="tg"></i><span id="biLbl">双语</span></button>
       <button data-m="shadow">跟读</button>
       <button data-m="cloze">挖空</button>
-      <button data-m="dict">听写</button>
+      <button data-m="dict" title="再点一次切换 听写词 / 听写句子"><i data-i="repeat" class="tg"></i><span id="dictLbl">听写词</span></button>
     </div>
     <div class="list" id="list"></div>
   </section>
@@ -67,23 +69,32 @@
   <input type="range" id="seek" min="0" max="0" step="0.1" value="0">
   <div class="dmeta"><span><b id="tcur">00:00</b> / <span id="tdur">00:00</span></span><span id="rateLbl">1.0x</span></div>
   <div class="tools">
-    <button class="d" data-act="pip"><i data-i="pip"></i>小窗</button>
-    <button class="d" data-act="fs"><i data-i="full"></i>全屏</button>
-    <button class="d" data-act="zh"><i data-i="cc"></i>字幕</button>
-    <button class="o6" data-act="ab"><i class="txt" id="abLbl">AB</i>复读</button>
-    <button class="o1" data-act="rate"><i class="txt" id="rateBtn">1.0x</i>倍速</button>
-    <button class="o2" data-act="blind"><i data-i="eyeoff"></i>盲听</button>
-    <button class="d" data-act="loop"><i data-i="repeat"></i>循环</button>
-    <span class="sep d"></span>
-    <button class="o3" data-act="prev"><i data-i="left"></i>上句</button>
-    <button class="o4 play" data-act="play"><i data-i="play" id="playIc"></i><span id="playLbl">播放</span></button>
-    <button class="o5" data-act="next"><i data-i="right"></i>下句</button>
-    <span class="sep d"></span>
-    <button class="d" data-act="cont"><i data-i="cont"></i>连播</button>
-    <button class="d" data-act="font"><i data-i="type"></i>字号</button>
-    <button class="d" data-act="theme"><i data-i="palette"></i>主题</button>
-    <button class="d" data-act="pdf"><i data-i="print"></i>PDF</button>
-    <button class="m o7" data-act="more"><i data-i="more"></i>更多</button>
+    <button class="tn d" data-act="pip"><i data-i="pip"></i>小窗</button>
+    <button class="tn d" data-act="fs"><i data-i="full"></i>全屏</button>
+    <button class="tn d" data-act="osd"><i data-i="cc"></i>字幕</button>
+    <button class="tn o6" data-act="seg"><i class="txt">AB</i>复读</button>
+    <button class="tn o1" data-act="rate"><i class="txt rateTxt">1.0x</i>倍速</button>
+    <button class="tn o2" data-act="blind"><i data-i="eyeoff"></i>盲听</button>
+    <button class="tn d" data-act="loop"><i data-i="repeat"></i><span class="loopTxt">循环</span></button>
+    <span class="tn sep d"></span>
+    <button class="tn o3" data-act="prev"><i data-i="left"></i>上句</button>
+    <button class="tn o4 play" data-act="play"><i data-i="play" class="pi"></i><span class="pl">播放</span></button>
+    <button class="tn o5" data-act="next"><i data-i="right"></i>下句</button>
+    <span class="tn sep d"></span>
+    <button class="tn d" data-act="cont"><i data-i="cont"></i>连播</button>
+    <button class="tn d" data-act="font"><i data-i="type"></i>字号</button>
+    <button class="tn d" data-act="theme"><i data-i="palette"></i>主题</button>
+    <button class="tn d" data-act="pdf"><i data-i="print"></i>PDF</button>
+    <button class="tn m o7" data-act="more"><i data-i="more"></i>更多</button>
+    <button class="ts d" data-act="rate"><i class="txt rateTxt">1.0x</i>倍速</button>
+    <button class="ts" data-act="orig"><i data-i="music"></i>原音</button>
+    <button class="ts" data-act="mine"><i data-i="head"></i>回放</button>
+    <button class="ts" data-act="prev"><i data-i="left"></i>上句</button>
+    <button class="ts play" data-act="seg1"><i data-i="play" class="pi"></i>片段</button>
+    <button class="ts" data-act="next"><i data-i="right"></i>下句</button>
+    <button class="ts" data-act="rec"><i data-i="mic"></i><span class="recTxt">录音</span></button>
+    <button class="ts d" data-act="loop"><i data-i="repeat"></i><span class="loopTxt">循环</span></button>
+    <button class="ts m" data-act="more"><i data-i="more"></i>更多</button>
   </div>
 </footer>
 

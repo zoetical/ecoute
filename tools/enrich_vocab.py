@@ -11,7 +11,17 @@ BATCH = 60
 PROMPT = """Pour chaque expression française ci-dessous (lemme, avec la phrase où elle apparaît), donne une fiche de dictionnaire pour apprenants chinois.
 Réponds uniquement en JSON, même ordre, même nombre d'éléments :
 [{"lemma": "...", "ipa": "<API sans slashes>", "def": "<définition courte en français simple>",
-  "ex_fr": "<nouvel exemple court et naturel>", "ex_zh": "<traduction chinoise de l'exemple>", "cefr": "<A1|A2|B1|B2|C1|C2>"}]
+  "ex_fr": "<nouvel exemple court et naturel>", "ex_zh": "<traduction chinoise de l'exemple>", "cefr": "<A1|A2|B1|B2|C1|C2>",
+  "cat": "<une seule catégorie parmi : vocab | colloc | pattern | slang | term | interj | grammar>"}]
+
+Catégories :
+- vocab : un mot isolé du vocabulaire courant (nom, verbe, adjectif, adverbe), ex. « courir », « un devis »
+- colloc : une collocation ou locution verbale/nominale de plusieurs mots, ex. « faire son make-up », « trouver une solution »
+- pattern : une structure de phrase réutilisable, ex. « il faut que + subjonctif », « ça veut dire que »
+- slang : un mot ou une tournure familière / argotique, ex. « hyper », « bosser », « stone »
+- term : un mot technique, un nom propre ou un emprunt étranger, ex. « le bord-côte », « behind the scene »
+- interj : une interjection ou un marqueur de discours, ex. « allez », « bah », « du coup »
+- grammar : un point de grammaire (mode, temps, accord), ex. « il semblerait que + subjonctif »
 
 """
 
@@ -30,7 +40,7 @@ def main():
     info = {}
     for off in range(0, len(keys), BATCH):
         part = keys[off:off + BATCH]
-        cfile = cache / f"vocab-{off}.json"
+        cfile = cache / f"vocab2-{off}.json"
         if not cfile.exists():
             listing = "\n".join(f"- {seen[k][0]} | {seen[k][1]}" for k in part)
             for attempt in range(12):
@@ -47,7 +57,7 @@ def main():
                 sys.exit(f"batch {off} failed; re-run to resume")
             cfile.write_text(json.dumps(out, ensure_ascii=False))
         for k, item in zip(part, json.loads(cfile.read_text())):
-            info[k] = {f: item.get(f, "") for f in ("ipa", "def", "ex_fr", "ex_zh", "cefr")}
+            info[k] = {f: item.get(f, "") for f in ("ipa", "def", "ex_fr", "ex_zh", "cefr", "cat")}
         print(f"  {min(off + BATCH, len(keys))}/{len(keys)}", flush=True)
     for s in data["sentences"]:
         for w in s["words"]:
