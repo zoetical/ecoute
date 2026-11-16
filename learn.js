@@ -30,7 +30,7 @@ const cat = w => CATS[w.cat] ? w.cat : 'vocab';
 const shown = new Set();      // sentences revealed (blind / dictation)
 const recs = {};              // sentence index -> blob url of user's recording
 let book = LS.get('ec_wb', []);
-const sfav = LS.get('ec_sfav', {});
+let sfav = LS.get('ec_sfav', {});
 const pausing = () => !prefs.cont || mode === 'dict' || mode === 'shadow';
 const rl = r => (Number.isInteger(r) ? r.toFixed(1) : String(r)) + 'x';
 const setOn = (a, on) => $$(`[data-act="${a}"]`).forEach(b => b.classList.toggle('on', !!on));
@@ -322,6 +322,7 @@ const act = {
   fav: () => { const on = toggleIn('ec_fav', slug); syncEp(); toast(on ? '已收藏本期' : '已取消收藏'); },
   fold: () => document.body.classList.toggle('folded'),
   vocab: () => openVocab(), book: () => openBook(), toc: () => openToc(), more: () => openMore(), help: () => openHelp(),
+  account: () => Auth.menu(),
 };
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]');
@@ -460,7 +461,7 @@ function openBook() {
 }
 const tocState = { f: 'all' };
 function openToc() {
-  const L = LS.get('ec_learned', []), F = LS.get('ec_fav', []), P = LS.get('ec_prog', {}), un = localStorage.getItem('ec_unlocked') === '1';
+  const L = LS.get('ec_learned', []), F = LS.get('ec_fav', []), P = LS.get('ec_prog', {}), un = Auth.hasAccess();
   const n = EPS.findIndex(e => e.slug === slug) + 1;
   let list = EPS.map((e, k) => ({ ...e, n: k + 1, p: L.includes(e.slug) ? 100 : P[e.slug] || 0 }));
   if (tocState.f === 'free') list = list.filter(e => e.free);
@@ -481,7 +482,7 @@ function openToc() {
 function openMore() {
   const t = (a, i, l) => `<button data-act="${a}"><i>${ic(i)}</i>${l}</button>`;
   openSheet(head('更多') + `<div class="moregrid">${t('loop', 'repeat', '循环')}${t('cont', 'cont', '连播')}${t('pin', 'pin', '标题常驻')}${t('osd', 'cc', '字幕')}
-    ${t('fs', 'full', '全屏')}${t('font', 'type', '字号')}${t('theme', 'palette', '主题')}${t('pdf', 'print', 'PDF')}${t('pip', 'pip', '小窗')}${t('help', 'book', '使用教程')}</div>`, 'more');
+    ${t('fs', 'full', '全屏')}${t('font', 'type', '字号')}${t('theme', 'palette', '主题')}${t('pdf', 'print', 'PDF')}${t('pip', 'pip', '小窗')}${t('help', 'book', '使用教程')}${t('account', 'user', Auth.me ? '账号' : '登录')}</div>`, 'more');
 }
 function openLoop() {
   const opts = [[1, '单次'], [2, '2 次'], [3, '3 次'], [5, '5 次'], [10, '10 次'], [0, '∞']];
@@ -615,34 +616,41 @@ if (matchMedia('(hover: hover)').matches) document.addEventListener('mouseover',
 });
 
 // ---------- access ----------
-async function sha256(s) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
-  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+function showLock(login) {
+  $('lockT').textContent = login ? '登录后学习这一期' : '这一期需要兑换码';
+  $('lockP').textContent = login ? '这一期属于付费资料库，登录并兑换后就能学习' : '输入兑换码，解锁整个资料库';
+  $('lockLogin').hidden = !login; $('lockRedeem').hidden = login;
+  $('lockLogin').href = Auth.loginUrl();
+  $('lock').hidden = false;
 }
 $('redeem').onclick = async () => {
-  const hashes = await fetch('data/codes.json').then(r => r.json()).catch(() => []);
-  if (hashes.includes(await sha256($('code').value.trim().toUpperCase()))) {
-    localStorage.setItem('ec_unlocked', '1'); location.reload();
-  } else $('lockMsg').textContent = '兑换码无效';
+  $('lockMsg').textContent = '';
+  try { await Auth.api('redeem', { code: $('code').value }); location.reload(); }
+  catch (e) { $('lockMsg').textContent = e.message; }
 };
+$('code').onkeydown = e => { if (e.key === 'Enter') $('redeem').click(); };
 
 // ---------- boot ----------
 fillIcons();
 document.body.dataset.mode = mode;
 applyPrefs();
 Promise.all([
-  fetch(`data/${encodeURIComponent(slug)}.json`).then(r => r.json()),
+  fetch(`data/${encodeURIComponent(slug)}.json`),
   fetch('data/episodes.json').then(r => r.json()).catch(() => []),
-]).then(([data, eps]) => {
-  ep = data; S = data.sentences; EPS = eps;
-  const n = eps.findIndex(e => e.slug === slug) + 1;
+  Auth.ready,
+]).then(async ([res, eps]) => {
+  EPS = eps; book = LS.get('ec_wb', []); sfav = LS.get('ec_sfav', {});
+  const n = eps.findIndex(e => e.slug === slug) + 1, info = eps[n - 1] || {};
   $('epno').textContent = $('vtitle').textContent = n ? `第 ${n} 期` : '';
-  $('title').textContent = `${data.title}${data.title_zh ? ' · ' + data.title_zh : ''}`;
-  $('ptitle').textContent = data.title;
-  document.title = `${data.title} · Écoute`;
+  const data = res.ok ? await res.json() : info;
+  ep = data; S = data.sentences || [];
+  $('title').textContent = data.title ? `${data.title}${data.title_zh ? ' · ' + data.title_zh : ''}` : '找不到这一期';
+  $('ptitle').textContent = data.title || '';
+  document.title = `${data.title || 'Écoute'} · Écoute`;
   syncEp();
+  if (res.status === 401 || res.status === 403) return showLock(res.status === 401);
+  if (!res.ok) return;
   const hist = LS.get('ec_hist', {}); hist[slug] = Date.now(); LS.set('ec_hist', hist);
-  if (!data.free && localStorage.getItem('ec_unlocked') !== '1') return $('lock').hidden = false;
   v.src = MEDIA_BASE + data.video; v.poster = MEDIA_BASE + data.cover;
   renderList();
   const auto = new URLSearchParams(location.search).has('autoplay');

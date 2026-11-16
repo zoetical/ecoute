@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 · Écoute</title>
+<link rel="stylesheet" href="style.css">
+<script src="icons.js"></script>
+</head>
+<body class="auth">
+<main class="auth-card">
+  <a href="index.html" class="logo"><span class="mark">É</span>Écoute</a>
+  <p class="muted">沉浸式法语精听体验</p>
+
+  <form id="login">
+    <label class="field">账号<input name="login" placeholder="用户名 / 邮箱 / 手机号" autocomplete="username" required></label>
+    <label class="field">密码<input name="password" type="password" placeholder="请输入密码" autocomplete="current-password" required></label>
+    <p class="warn"></p>
+    <button class="btn primary wide">登录</button>
+    <div class="auth-links"><a href="#forgot">忘记密码？</a><span>|</span><span>还没有账号？</span></div>
+    <a class="btn wide" href="#register">立即注册</a>
+  </form>
+
+  <form id="register" hidden>
+    <label class="field">用户名<input name="username" placeholder="2–20 位，中文 / 字母 / 数字" autocomplete="username" required></label>
+    <label class="field">密码<input name="password" type="password" placeholder="至少 6 位" autocomplete="new-password" required></label>
+    <label class="field">确认密码<input name="password2" type="password" placeholder="再输入一次" autocomplete="new-password" required></label>
+    <label class="field"><span>邮箱 <span class="muted">（选填，可用来登录）</span></span><input name="email" type="email" placeholder="you@example.com" autocomplete="email"></label>
+    <p class="warn"></p>
+    <button class="btn primary wide">注册并登录</button>
+    <div class="auth-links"><span>已有账号？</span><a href="#login">去登录</a></div>
+  </form>
+
+  <div id="forgot" hidden>
+    <h2>忘记密码</h2>
+    <p class="muted">目前不支持自助找回。请联系购买兑换码时的客服，告诉对方你的用户名或绑定的手机号，我们会帮你重置密码。</p>
+    <a class="btn primary wide" href="#login">返回登录</a>
+  </div>
+</main>
+<script src="auth.js"></script>
+<script>
+const next = (() => { const n = new URLSearchParams(location.search).get('next') || ''; return /^\/(?!\/)/.test(n) ? n : 'index.html'; })();
+const views = ['login', 'register', 'forgot'];
+const show = () => { const v = views.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'login'; views.forEach(id => document.getElementById(id).hidden = id !== v); document.querySelector(`#${v} input`)?.focus(); };
+addEventListener('hashchange', show); show();
+Auth.ready.then(me => { if (me) location.replace(next); });
+
+for (const id of ['login', 'register']) {
+  const f = document.getElementById(id), msg = f.querySelector('.warn'), btn = f.querySelector('button.primary');
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(f));
+    msg.textContent = '';
+    if (id === 'register' && d.password !== d.password2) return msg.textContent = '两次输入的密码不一样';
+    btn.disabled = true;
+    try { await Auth.api(id, d); location.replace(next); }
+    catch (err) { msg.textContent = err.message; btn.disabled = false; }
+  };
+}
+</script>
+</body>
+</html>

@@ -1,24 +1,35 @@
 # Écoute — 法语精听资料库
 
-参考 vel.yueshu365.com 的学习端。纯静态站（无 build），视频自托管。
+参考 vel.yueshu365.com 的学习端。静态前端（无 build）+ Cloudflare Worker（账号 / 兑换码 / 同步 / 付费内容鉴权），视频自托管在 R2。
 
-- `index.html` 资料库列表；`learn.html?ep=<slug>` 学习页（`learn.js`）：双语 / 盲听 / 挖空 / 听写 / 跟读，单句循环，生词本（localStorage）
-- `data/episodes.json` 目录；`data/<slug>.json` 每期句子 + 翻译 + 重点词；`data/codes.json` 兑换码 SHA-256
-- `media/<slug>/` 视频和封面（gitignore，上线时放对象存储）
+- `index.html` 资料库列表；`learn.html?ep=<slug>` 学习页（`learn.js`）：双语 / 盲听 / 挖空 / 听写 / 跟读，单句循环，生词本
+- `login.html` 登录 / 注册；`auth.js` 账号菜单（我的权益 / 兑换学习资源 / 绑定手机号 / 修改密码 / 退出）+ 学习数据同步（localStorage ⇄ D1）
+- `worker.js` 接口 `/api/*`；付费期的 `data/<slug>.json` 和 `media/<slug>/*` 要登录且已兑换（`free: true` 的期不用登录）
+- D1 `ecoute-db`（表结构 `schema.sql`），R2 `ecoute-media`，绑定在 `wrangler.jsonc`
+- `data/episodes.json` 目录；`data/<slug>.json` 每期句子 + 翻译 + 重点词
+- `media/<slug>/` 视频和封面（gitignore，上线放 R2，经 Worker 读）
 
 ## 做一期
     python3 tools/make_episode.py VIDEO.mp4 SUBS.srt --slug xxx --title "Titre" [--free]
-需要 GOOGLE_API_KEY（Gemini 断句 + 翻译 + 提词）。
+需要 GOOGLE_API_KEY（Gemini 断句 + 翻译 + 提词）。然后 `tools/enrich_vocab.py <slug>`（音标/释义/例句/CEFR/7 种词类颜色）。
 
-## 兑换码
-    python3 tools/gen_codes.py 20   # 明文写入 codes.local.csv（不进 git）
+## 上线一期
+    npx wrangler r2 object put ecoute-media/media/<slug>/video.mp4 --file media/<slug>/video.mp4 --content-type video/mp4 --remote   # cover.jpg 同理
+    npx wrangler deploy
+
+## 账号后台（加 --local 操作本地库）
+    python3 tools/admin.py codes 20 [--days 365]   # 生成兑换码，默认永久；明文追加到 codes.local.csv（不进 git）
+    python3 tools/admin.py users
+    python3 tools/admin.py reset 用户名或手机号 新密码
+    python3 tools/admin.py grant 用户名 365|forever
 
 ## 本地预览
-    node tools/serve.js   # http://localhost:4173
+    npx wrangler dev --port 4173   # 本地 D1/R2 在 .wrangler/state
+首次：`npx wrangler d1 execute ecoute-db --local --file schema.sql`，再用 `r2 object put ... --local` 放视频。
 
-## 待办
-- 线上：https://ecoute.zmzoetical.workers.dev （`npx wrangler deploy`）；媒体在 R2 桶 `ecoute-media`，公开地址写在 `config.js`
-- 新一期上线：`make_episode.py` → `tools/enrich_vocab.py <slug>`（给重点词补音标/释义/例句/CEFR/类型(7 种颜色)，单词卡用）→ `npx wrangler r2 object put ecoute-media/media/<slug>/video.mp4 --file media/<slug>/video.mp4 --content-type video/mp4 --remote`（cover.jpg 同理）→ `npx wrangler deploy`
+## 备注
+- 线上：https://ecoute.zmzoetical.workers.dev
 - YouTube 自动字幕：`yt-dlp --write-auto-subs --sub-langs fr-orig --sub-format json3` → `tools/json3_to_srt.py`
 - Gemini 免费档每模型每天 20 次且慢；`LLM=kimi` 可切 Kimi（需余额）
-- 兑换码现在是纯前端校验，视频地址未鉴权；量起来后换成 Worker 签名 URL
+- 忘记密码 = 用户找客服，`admin.py reset`；绑定手机号不发短信验证
+- R2 的 r2.dev 公开地址还开着；上了付费期后要关掉（`npx wrangler r2 bucket dev-url disable ecoute-media`），否则视频可绕过登录直接访问

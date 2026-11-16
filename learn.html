@@ -101,14 +101,18 @@
 <div class="sheet-bg" id="sheetBg" hidden><div class="sheet" id="sheet"></div></div>
 <div class="toast" id="toast"></div>
 <div class="lockbox" id="lock" hidden><div>
-  <h2>这一期需要兑换码</h2>
-  <p class="muted">输入兑换码解锁整个资料库</p>
-  <input id="code" placeholder="EC-XXXXXXXX" autocomplete="off">
-  <button class="btn primary" id="redeem">解锁</button>
-  <p id="lockMsg" class="warn"></p>
+  <h2 id="lockT">这一期需要兑换码</h2>
+  <p class="muted" id="lockP">输入兑换码，解锁整个资料库</p>
+  <a class="btn primary wide" id="lockLogin" hidden>登录 / 注册</a>
+  <div id="lockRedeem">
+    <input id="code" placeholder="EC-XXXXXXXX" autocomplete="off">
+    <button class="btn primary wide" id="redeem">兑换</button>
+    <p id="lockMsg" class="warn"></p>
+  </div>
   <a href="index.html" class="muted small">返回资料库</a>
 </div></div>
 <script src="config.js"></script>
+<script src="auth.js"></script>
 <script src="learn.js"></script>
 </body>
 </html>

@@ -9,3 +9,5 @@ tools
 codes.local.csv
 CLAUDE.md
 .cache
+worker.js
+schema.sql

@@ -1,5 +1,8 @@
 {
   "name": "ecoute",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "." }
+  "main": "worker.js",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*", "/data/*", "/media/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "ecoute-db", "database_id": "5ad643a4-ccd4-4272-9346-daa40ea2f192" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "ecoute-media" }]
 }

@@ -30,11 +30,11 @@
   <div class="grid" id="grid"></div>
 </main>
 <script src="config.js"></script>
+<script src="auth.js"></script>
 <script>
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-const unlocked = localStorage.getItem('ec_unlocked') === '1';
-const fav = get('ec_fav', []), learned = get('ec_learned', []), hist = get('ec_hist', {}), prog = get('ec_prog', {});
+let unlocked = false, fav = [], learned = [], hist = {}, prog = {};
 let tab = 'all';
 let eps = [];
 function render(t = tab) {
@@ -74,7 +74,11 @@ document.addEventListener('click', e => {
 });
 document.getElementById('q').oninput = () => render();
 document.getElementById('sort').onchange = () => render();
-fetch('data/episodes.json').then(r => r.json()).then(d => { eps = d; render(location.hash.slice(1) || 'all'); });
+Promise.all([fetch('data/episodes.json').then(r => r.json()), Auth.ready]).then(([d]) => {
+  eps = d; unlocked = Auth.hasAccess();
+  fav = get('ec_fav', []); learned = get('ec_learned', []); hist = get('ec_hist', {}); prog = get('ec_prog', {});
+  render(location.hash.slice(1) || 'all');
+});
 </script>
 </body>
 </html>
