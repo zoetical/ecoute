@@ -45,6 +45,7 @@ function renderList() {
 
 function renderCur() {
   const s = S[cur], c = $('cur');
+  c.dataset.m = mode;
   const meta = `<div class="meta">当前句 #${cur + 1} / ${S.length} · ${fmt(s.start)} – ${fmt(s.end)}</div>`;
   const zh = `<div class="zh">${esc(s.zh)}</div>`;
   if (mode === 'bi') c.innerHTML = `${meta}<div class="fr">${markup(s, 'hl')}</div>${zh}`;
@@ -147,7 +148,28 @@ v.addEventListener('play', () => {
 });
 v.addEventListener('pause', () => $('play').textContent = '播放');
 
-$('play').onclick = () => v.paused ? v.play() : v.pause();
+// custom player: tap video to toggle, own seek bar
+const toggle = () => v.paused ? v.play() : v.pause();
+const seek = $('seek');
+let seeking = false;
+['play', 'pause'].forEach(ev => v.addEventListener(ev, () => $('player').classList.toggle('paused', v.paused)));
+v.addEventListener('loadedmetadata', () => { seek.max = v.duration; $('tdur').textContent = fmt(v.duration); });
+v.addEventListener('timeupdate', () => {
+  $('tcur').textContent = fmt(v.currentTime);
+  if (!seeking) seek.value = v.currentTime;
+});
+seek.addEventListener('pointerdown', () => seeking = true);
+seek.addEventListener('change', () => seeking = false);
+seek.oninput = () => {
+  const t = +seek.value;
+  v.currentTime = t;
+  const i = S.findIndex(x => t < x.end);
+  if (i >= 0 && i !== cur) setCur(i);
+};
+$('player').onclick = toggle;
+$('fs').onclick = () => v.requestFullscreen ? v.requestFullscreen() : v.webkitEnterFullscreen?.();
+
+$('play').onclick = toggle;
 $('prev').onclick = () => select(cur - 1, true);
 $('next').onclick = () => select(cur + 1, true);
 $('replay').onclick = () => select(cur, true);

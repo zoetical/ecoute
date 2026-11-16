@@ -31,13 +31,24 @@ input, textarea { font: inherit; color: inherit; }
 /* learn */
 .top { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); }
 .top h1 { font-family: var(--serif); font-size: 18px; margin: 0; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 20px; height: calc(100vh - 58px); }
-.left { display: flex; flex-direction: column; gap: 14px; min-height: 0; overflow-y: auto; }
-video { width: 100%; border-radius: 12px; background: #000; aspect-ratio: 16/9; }
+body.learn { height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+.top { flex: none; }
+.wrap { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 20px; padding: 20px; }
+.left { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+.player { position: relative; flex: none; border-radius: 12px; overflow: hidden; background: #000; cursor: pointer; }
+.player video { display: block; width: 100%; aspect-ratio: 16/9; pointer-events: none; }
+.player .big { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+  background: #0007; opacity: 0; transition: opacity .15s; }
+.player .big::after { content: ""; position: absolute; left: 25px; top: 19px; border-left: 20px solid #fff; border-top: 13px solid transparent; border-bottom: 13px solid transparent; }
+.player.paused .big { opacity: 1; }
+.bar { flex: none; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar input { flex: 1; accent-color: var(--accent); margin: 0; }
+.bar button { padding: 2px 8px; border: 0; background: transparent; font-size: 16px; }
 .modes, .ctrl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .ctrl { justify-content: center; }
 .ctrl select { border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; background: var(--card); }
-.cur { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; min-height: 150px; }
+.modes, .ctrl { flex: none; }
+.cur { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; flex: 1; min-height: 0; overflow-y: auto; }
 .cur .fr { font-family: var(--serif); font-size: 24px; line-height: 1.5; }
 .cur .zh { color: var(--muted); margin-top: 8px; line-height: 1.6; }
 .cur .meta { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
@@ -69,8 +80,17 @@ video { width: 100%; border-radius: 12px; background: #000; aspect-ratio: 16/9; 
 .lockbox input { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 10px; margin: 14px 0 10px; text-align: center; letter-spacing: 2px; text-transform: uppercase; }
 [hidden] { display: none !important; }
 @media (max-width: 860px) {
-  .wrap { grid-template-columns: 1fr; height: auto; padding: 12px; }
-  .left { overflow: visible; } .right { max-height: none; }
-  video { position: sticky; top: 0; z-index: 5; border-radius: 0 0 12px 12px; }
-  .cur .fr { font-size: 20px; }
+  /* video + tabs stay fixed, only the sentence list scrolls */
+  .top { padding: 8px 12px; gap: 8px; } .top button { padding: 4px 10px; font-size: 13px; }
+  .wrap { display: flex; flex-direction: column; gap: 8px; padding: 0 0 8px; }
+  .left { display: contents; }
+  .player { border-radius: 0; order: 1; }
+  .bar { order: 2; padding: 0 12px; }
+  .modes { order: 3; padding: 0 12px; flex-wrap: nowrap; overflow-x: auto; }
+  .cur { order: 4; flex: none; max-height: 32vh; margin: 0 12px; padding: 12px 14px; }
+  .cur[data-m="bi"] { display: none; }
+  .right { order: 5; flex: 1; margin: 0 12px; }
+  .ctrl { order: 6; padding: 0 12px; flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; }
+  .ctrl button, .modes button { flex: none; }
+  .cur .fr { font-size: 19px; }
 }
