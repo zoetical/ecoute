@@ -270,3 +270,5 @@ body.no-zh .s .zh, body.no-zh .cur .zh { display: none; }
   .s .fr, .s .zh { filter: none !important; }
   .w { background: none; border: 0; padding: 0; text-decoration: underline; color: inherit; }
 }
+.hov { position: fixed; z-index: 35; width: min(460px, calc(100vw - 16px)); max-height: 70vh; overflow-y: auto; border-radius: 18px; box-shadow: 0 12px 40px #2b211833; animation: fade .12s; }
+.hov .wcard { box-shadow: none; }

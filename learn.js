@@ -279,7 +279,29 @@ document.addEventListener('click', e => {
     return act[b.dataset.act]?.();
   }
   const w = e.target.closest('.w');
-  if (w) openWord(S[+w.dataset.s].words[+w.dataset.k], +w.dataset.s);
+  if (w) { hideHover(); openWord(S[+w.dataset.s].words[+w.dataset.k], +w.dataset.s); }
+});
+
+// hover a word (mouse only): floating card; click opens the bottom sheet
+let hov = null, hovKey = '', hovT;
+function hideHover() { hov?.remove(); hov = null; hovKey = ''; }
+function showHover(el) {
+  const si = +el.dataset.s, w = S[si].words[+el.dataset.k];
+  hideHover();
+  hov = document.createElement('div');
+  hov.className = 'hov';
+  hov.innerHTML = wcard(w, '', false, si);
+  document.body.append(hov);
+  hovKey = el.dataset.s + ':' + el.dataset.k;
+  const r = el.getBoundingClientRect(), h = hov.offsetHeight, wd = hov.offsetWidth;
+  hov.style.left = Math.max(8, Math.min(r.left, innerWidth - wd - 8)) + 'px';
+  hov.style.top = (r.bottom + 6 + h < innerHeight ? r.bottom + 6 : Math.max(8, r.top - h - 6)) + 'px';
+}
+if (matchMedia('(hover: hover)').matches) document.addEventListener('mouseover', e => {
+  const el = e.target.closest('.w');
+  clearTimeout(hovT);
+  if (el) { if (el.dataset.s + ':' + el.dataset.k !== hovKey) hovT = setTimeout(() => showHover(el), 200); }
+  else if (!e.target.closest('.hov')) hovT = setTimeout(hideHover, 250);
 });
 $('modes').onclick = e => {
   const m = e.target.dataset.m;
@@ -346,8 +368,8 @@ function uniqWords() {
 }
 const findWord = lemma => uniqWords().find(x => x.w.lemma === lemma)?.w || book.find(b => b.lemma === lemma);
 
-function wcard(w, src, inBookView) {
-  return `<div class="wcard" data-lemma="${esc(w.lemma)}">
+function wcard(w, src, inBookView, si) {
+  return `<div class="wcard" data-lemma="${esc(w.lemma)}" data-si="${si ?? w.si ?? ''}">
     <div class="wc-top"><b>${esc(w.lemma || w.w)}</b><i>${esc(POS[w.pos] || w.pos)}</i></div>
     <div class="ipa">${w.ipa ? `[${esc(w.ipa)}]` : ''}<button class="ib" data-say title="朗读">${ic('vol')}</button></div>
     <hr>
@@ -368,8 +390,7 @@ function wcard(w, src, inBookView) {
 function openWord(w, si, back) {
   const n = S.filter(s => s.words.some(x => x.lemma === w.lemma)).length;
   openSheet(head(esc(w.lemma), chip(esc(POS[w.pos] || w.pos)) + (n ? chip(`本期出现 ${n} 次`) : '') + (w.cefr ? chip(esc(w.cefr)) : '')) +
-    wcard(w, S[si]?.fr), 'word', back);
-  $('sheet').dataset.si = si;
+    wcard(w, S[si]?.fr, false, si), 'word', back);
 }
 function openVocab() {
   const ws = uniqWords();
@@ -412,6 +433,9 @@ $('sheet').addEventListener('click', e => {
   if (e.target.closest('[data-bk]')) return sheetBack?.();
   const vi = e.target.closest('.vitem');
   if (vi) return openWord(findWord(vi.dataset.lemma), +vi.dataset.si, openVocab);
+});
+// word card buttons (bottom sheet and hover card)
+document.addEventListener('click', e => {
   const card = e.target.closest('.wcard');
   if (!card) return;
   const w = findWord(card.dataset.lemma), b = e.target.closest('button');
@@ -425,14 +449,14 @@ $('sheet').addEventListener('click', e => {
   } else if (b.hasAttribute('data-copyw')) {
     copy([w.lemma, w.ipa && `[${w.ipa}]`, w.zh, w.def].filter(Boolean).join('  '));
   } else if (b.hasAttribute('data-go')) {
-    if (w.ep === slug) { closeSheet(); select(w.si, true); } else location.href = `learn.html?ep=${encodeURIComponent(w.ep)}`;
+    if (w.ep === slug) { closeSheet(); hideHover(); select(w.si, true); } else location.href = `learn.html?ep=${encodeURIComponent(w.ep)}`;
   } else if (b.hasAttribute('data-save')) {
     const add = !inBook(w);
-    if (add) { const si = +$('sheet').dataset.si; book.push({ ...w, fr: S[si]?.fr || '', ep: slug, si }); }
+    if (add) { const si = +card.dataset.si; book.push({ ...w, fr: S[si]?.fr || '', ep: slug, si }); }
     else book = book.filter(x => x.lemma !== w.lemma);
     saveBook(); renderList(); renderCur();
     toast(add ? '已加入生词本' : '已移出生词本');
-    if ($('sheet').dataset.view === 'book') openBook();
+    if (card.closest('#sheet') && $('sheet').dataset.view === 'book') openBook();
     else { b.classList.toggle('on', add); b.title = add ? '移出生词本' : '加入生词本'; }
   }
 });
