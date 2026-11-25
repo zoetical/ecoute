@@ -461,6 +461,14 @@ body.auth { min-height: 100vh; min-height: 100dvh; display: grid; place-items: c
   .av { padding-right: 4px; } .av span { display: none; }
   .banner { margin: 10px 0 0; }
 }
+.steps { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 10px; }
+.steps li { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 14px; background: var(--panel); font-size: 15px; }
+.steps li > i { flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--card); color: var(--accent-ink); }
+.steps li > i svg { width: 20px; height: 20px; }
+.steps small { display: block; margin-top: 2px; color: var(--muted); font-size: 12.5px; }
+.ibanner svg { flex: none; width: 18px; height: 18px; }
+.imtop button.imtip { width: auto; height: 34px; padding: 0 14px; border-radius: 17px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.imtop button.imtip[hidden] { display: none; }
 @media print { .acct, .banner, .amodal-bg { display: none !important; } }
 
 /* ---------- immersive (看剧) ---------- */

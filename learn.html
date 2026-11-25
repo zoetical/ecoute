@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Écoute</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f1e8dc">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Écoute">
 <link rel="stylesheet" href="style.css">
 <script src="icons.js"></script>
 </head>
@@ -42,12 +49,12 @@
         <div class="osd" id="osd"></div>
         <div class="imsub" id="imsub"></div>
         <div class="imui">
-          <div class="imtop"><button data-act="immersive" title="退出看剧 (Esc)"><i data-i="x"></i></button><span id="imtitle"></span></div>
+          <div class="imtop"><button data-act="immersive" title="退出看剧 (Esc)"><i data-i="x"></i></button><span id="imtitle"></span><button class="imtip" data-act="install" hidden>想要真正全屏？添加到桌面</button></div>
           <div class="imbot">
             <input type="range" id="imseek" min="0" step="0.1" value="0">
             <div class="imrow">
               <button data-act="prev" title="上一句 (←)"><i data-i="left"></i></button>
-              <button data-act="play" class="play" title="播放/暂停 (空格)"><i class="pi"></i></button>
+              <button data-act="play" class="play" title="播放/暂停 (空格)"><i data-i="play" class="pi"></i></button>
               <button data-act="next" title="下一句 (→)"><i data-i="right"></i></button>
               <span class="imtime"><span id="imcur">00:00</span> / <span id="imdur">00:00</span></span>
               <div class="imsubs"><button data-ims="bi">双语</button><button data-ims="fr">法语</button><button data-ims="zh">中文</button><button data-ims="none">无字幕</button></div>
@@ -129,6 +136,7 @@
 </div></div>
 <script src="config.js"></script>
 <script src="auth.js"></script>
+<script src="install.js"></script>
 <script src="learn.js"></script>
 </body>
 </html>

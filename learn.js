@@ -323,6 +323,7 @@ function setImmersive(on) {
   if (on) {
     seg = null; reps = 0; $('player').classList.toggle('audio', false);
     $('imtitle').textContent = $('title').textContent;
+    document.querySelector('.imtip').hidden = !(Install.ios && Install.canInstall());
     const el = document.documentElement;
     (el.requestFullscreen ? el.requestFullscreen() : el.webkitRequestFullscreen?.())?.then?.(() => screen.orientation?.lock?.('landscape').catch(() => {}), () => {});
     imPoke();
@@ -368,7 +369,7 @@ const act = {
   learned: () => { const on = toggleIn('ec_learned', slug); syncEp(); toast(on ? '已标记为学过' : '已取消学过'); },
   fav: () => { const on = toggleIn('ec_fav', slug); syncEp(); toast(on ? '已收藏本期' : '已取消收藏'); },
   fold: () => document.body.classList.toggle('folded'),
-  vocab: () => openVocab(), book: () => openBook(), toc: () => openToc(), more: () => openMore(), help: () => openHelp(),
+  vocab: () => openVocab(), book: () => openBook(), toc: () => openToc(), more: () => openMore(), help: () => openHelp(), install: () => Install.open(),
   account: () => Auth.menu(),
 };
 document.addEventListener('click', e => {
@@ -529,7 +530,7 @@ function openToc() {
 function openMore() {
   const t = (a, i, l) => `<button data-act="${a}"><i>${ic(i)}</i>${l}</button>`;
   openSheet(head('更多') + `<div class="moregrid">${t('loop', 'repeat', '循环')}${t('cont', 'cont', '连播')}${t('pin', 'pin', '标题常驻')}${t('osd', 'cc', '字幕')}
-    ${t('immersive', 'full', '看剧')}${t('font', 'type', '字号')}${t('theme', 'palette', '主题')}${t('pdf', 'print', 'PDF')}${t('pip', 'pip', '小窗')}${t('help', 'book', '使用教程')}${t('account', 'user', Auth.me ? '账号' : '登录')}</div>`, 'more');
+    ${t('immersive', 'full', '看剧')}${t('font', 'type', '字号')}${t('theme', 'palette', '主题')}${t('pdf', 'print', 'PDF')}${t('pip', 'pip', '小窗')}${t('help', 'book', '使用教程')}${Install.canInstall() ? t('install', 'download', '添加到桌面') : ''}${t('account', 'user', Auth.me ? '账号' : '登录')}</div>`, 'more');
 }
 function openLoop() {
   const opts = [[1, '单次'], [2, '2 次'], [3, '3 次'], [5, '5 次'], [10, '10 次'], [0, '∞']];

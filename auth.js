@@ -190,5 +190,5 @@ const Auth = (() => {
   }
   ready.then(() => document.readyState === 'loading' ? addEventListener('DOMContentLoaded', mount) : mount());
 
-  return { ready, api, menu, loginUrl, get me() { return me; }, hasAccess: () => !!me && me.access_until > Date.now() };
+  return { ready, api, menu, modal, loginUrl, get me() { return me; }, hasAccess: () => !!me && me.access_until > Date.now() };
 })();

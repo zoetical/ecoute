@@ -3,7 +3,7 @@
 const Install = (() => {
   const ua = navigator.userAgent;
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const ios = !/Android/i.test(ua) && (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
   const inApp = /MicroMessenger|QQ\/|Weibo|xhsdiscover|XiaoHongShu|DingTalk|Lark|AlipayClient/i.test(ua);
   const mobile = ios || /Android/i.test(ua);
   const canInstall = () => mobile && !standalone;
