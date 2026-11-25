@@ -10,11 +10,11 @@ const LS = {
 const toggleIn = (k, x) => { const a = LS.get(k, []), n = a.indexOf(x); n >= 0 ? a.splice(n, 1) : a.push(x); LS.set(k, a); return n < 0; };
 
 const slug = new URLSearchParams(location.search).get('ep');
-const v = $('v'), seek = $('seek');
+const v = $('v'), seeks = [$('seek'), $('imseek')];
 let ep, S = [], EPS = [], cur = 0;
 let mode = 'bi', biSub = 'bi', dictSub = 'word';    // biSub: bi | fr ; dictSub: word | sent
-let blind = false, seg = null, onceEnd = null, seeking = false, reps = 0;
-const prefs = Object.assign({ fs: 17, theme: 0, cont: true, rate: 1, loopN: 1, loopAudio: false, osd: false, pin: false, autoNext: false },
+let blind = false, seg = null, onceEnd = null, seeking = false, reps = 0, immersive = false;
+const prefs = Object.assign({ fs: 17, theme: 0, cont: true, rate: 1, loopN: 1, loopAudio: false, osd: false, pin: false, autoNext: false, imSub: 'bi' },
   LS.get('ec_prefs', {}));
 if (typeof prefs.fs !== 'number' || prefs.fs < 12) prefs.fs = 17;
 const RATES = [0.5, 0.75, 1, 1.25, 1.5];
@@ -31,7 +31,7 @@ const shown = new Set();      // sentences revealed (blind / dictation)
 const recs = {};              // sentence index -> blob url of user's recording
 let book = LS.get('ec_wb', []);
 let sfav = LS.get('ec_sfav', {});
-const pausing = () => !prefs.cont || mode === 'dict' || mode === 'shadow';
+const pausing = () => !immersive && (!prefs.cont || mode === 'dict' || mode === 'shadow');
 const rl = r => (Number.isInteger(r) ? r.toFixed(1) : String(r)) + 'x';
 const setOn = (a, on) => $$(`[data-act="${a}"]`).forEach(b => b.classList.toggle('on', !!on));
 const hideText = () => blind || mode === 'dict';
@@ -57,6 +57,7 @@ function applyPrefs() {
   $('dictLbl').textContent = dictSub === 'word' ? '听写词' : '听写句子';
   setOn('cont', !pausing()); setOn('loop', prefs.loopN !== 1); setOn('blind', blind); setOn('seg', seg);
   setOn('rate', prefs.rate !== 1); setOn('osd', prefs.osd); setOn('pin', prefs.pin);
+  $$('[data-ims]').forEach(b => b.classList.toggle('on', b.dataset.ims === prefs.imSub));
   LS.set('ec_prefs', prefs);
 }
 function syncEp() {
@@ -142,9 +143,11 @@ function renderCur() {
   renderOsd();
 }
 function renderOsd() {
-  const s = S[cur], o = $('osd');
-  o.hidden = !prefs.osd || !s || (hideText() && !shown.has(cur));
+  const s = S[cur], o = $('osd'), im = $('imsub');
+  o.hidden = immersive || !prefs.osd || !s || (hideText() && !shown.has(cur));
   if (!o.hidden) o.innerHTML = `<b>${esc(s.fr)}</b>${biSub === 'fr' ? '' : `<span>${esc(s.zh)}</span>`}`;
+  im.hidden = !immersive || !s || prefs.imSub === 'none';
+  if (!im.hidden) im.innerHTML = (prefs.imSub === 'zh' ? '' : `<b>${esc(s.fr)}</b>`) + (prefs.imSub === 'fr' ? '' : `<span>${esc(s.zh)}</span>`);
 }
 function reveal(i) {
   shown.has(i) ? shown.delete(i) : shown.add(i);
@@ -242,13 +245,14 @@ const toggle = () => v.paused ? v.play() : v.pause();
 setInterval(() => {
   if (!ep || v.paused) return;
   const t = v.currentTime, s = S[cur];
+  if (immersive) $('imsub').classList.toggle('gap', t < s.start - 0.3 || t > s.end + 0.5);
   if (seg) {
     if (t >= S[seg.b].end || t < S[seg.a].start - 0.5) v.currentTime = S[seg.a].start;
     return follow(t);
   }
   if (t >= s.end && t < s.end + 0.6) {
     if (onceEnd === cur) { onceEnd = null; return v.pause(); }
-    if (prefs.loopN === 0 || reps < prefs.loopN - 1) {
+    if (!immersive && (prefs.loopN === 0 || reps < prefs.loopN - 1)) {
       reps++; v.currentTime = s.start;
       $('player').classList.toggle('audio', prefs.loopAudio);
       return;
@@ -266,28 +270,71 @@ v.addEventListener('play', () => {
   document.body.classList.toggle('playing', !v.paused);
   $$('.pi').forEach(e => e.innerHTML = ic(v.paused ? 'play' : 'pause'));
   $$('.pl').forEach(e => e.textContent = v.paused ? '播放' : '暂停');
+  if (immersive) imPoke();
 }));
 v.addEventListener('ended', () => {
   if (!prefs.autoNext) return;
   const n = EPS.findIndex(e => e.slug === slug);
   if (EPS[n + 1]) location.href = `learn.html?ep=${encodeURIComponent(EPS[n + 1].slug)}&autoplay=1`;
 });
-v.addEventListener('loadedmetadata', () => { seek.max = v.duration; $('tdur').textContent = fmt(v.duration); });
-v.addEventListener('timeupdate', () => {
-  $('tcur').textContent = fmt(v.currentTime);
-  if (!seeking) seek.value = v.currentTime;
-  seek.style.setProperty('--p', (v.currentTime / (v.duration || 1) * 100) + '%');
+v.addEventListener('loadedmetadata', () => {
+  seeks.forEach(k => k.max = v.duration);
+  $('tdur').textContent = $('imdur').textContent = fmt(v.duration);
 });
-seek.addEventListener('pointerdown', () => seeking = true);
-seek.addEventListener('change', () => seeking = false);
-seek.oninput = () => {
-  const t = +seek.value;
-  v.currentTime = t;
-  seek.style.setProperty('--p', (t / (v.duration || 1) * 100) + '%');
-  const i = S.findIndex(x => t < x.end);
-  if (i >= 0 && i !== cur) setCur(i);
+v.addEventListener('timeupdate', () => {
+  $('tcur').textContent = $('imcur').textContent = fmt(v.currentTime);
+  seeks.forEach(k => {
+    if (!seeking) k.value = v.currentTime;
+    k.style.setProperty('--p', (v.currentTime / (v.duration || 1) * 100) + '%');
+  });
+});
+seeks.forEach(k => {
+  k.addEventListener('pointerdown', () => seeking = true);
+  k.addEventListener('change', () => seeking = false);
+  k.oninput = () => {
+    const t = +k.value;
+    v.currentTime = t;
+    seeks.forEach(x => x.style.setProperty('--p', (t / (v.duration || 1) * 100) + '%'));
+    const i = S.findIndex(x => t < x.end);
+    if (i >= 0 && i !== cur) setCur(i);
+  };
+});
+let lastPointer = 'mouse';
+$('player').addEventListener('pointerdown', e => lastPointer = e.pointerType);
+$('player').addEventListener('pointermove', e => { if (immersive && e.pointerType === 'mouse') imPoke(); });
+$('player').onclick = e => {
+  if (e.target.closest('a,button,input,.imtop,.imbot')) return;
+  // touch: first tap only brings the controls back
+  if (immersive && lastPointer !== 'mouse' && !document.body.classList.contains('imshow')) return imPoke();
+  toggle();
 };
-$('player').onclick = e => { if (!e.target.closest('a,button')) toggle(); };
+
+// ---------- immersive (看剧) ----------
+let imT;
+function imPoke() {
+  document.body.classList.add('imshow');
+  clearTimeout(imT);
+  imT = setTimeout(() => { if (!v.paused) document.body.classList.toggle('imshow', false); }, 2500);
+}
+const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+function setImmersive(on) {
+  immersive = on;
+  document.body.classList.toggle('immersive', on);
+  if (on) {
+    seg = null; reps = 0; $('player').classList.toggle('audio', false);
+    $('imtitle').textContent = $('title').textContent;
+    const el = document.documentElement;
+    (el.requestFullscreen ? el.requestFullscreen() : el.webkitRequestFullscreen?.())?.then?.(() => screen.orientation?.lock?.('landscape').catch(() => {}), () => {});
+    imPoke();
+  } else if (fsEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+  applyPrefs(); renderOsd();
+}
+['fullscreenchange', 'webkitfullscreenchange'].forEach(t => document.addEventListener(t, () => { if (!fsEl() && immersive) setImmersive(false); }));
+document.querySelector('.imsubs').onclick = e => {
+  const b = e.target.closest('[data-ims]');
+  if (!b) return;
+  prefs.imSub = b.dataset.ims; applyPrefs(); renderOsd(); imPoke();
+};
 
 // ---------- actions ----------
 const act = {
@@ -317,7 +364,7 @@ const act = {
       else throw 0;
     } catch { toast('当前浏览器不支持小窗'); }
   },
-  fs: () => v.requestFullscreen ? v.requestFullscreen() : v.webkitEnterFullscreen?.(),
+  immersive: () => setImmersive(!immersive),
   learned: () => { const on = toggleIn('ec_learned', slug); syncEp(); toast(on ? '已标记为学过' : '已取消学过'); },
   fav: () => { const on = toggleIn('ec_fav', slug); syncEp(); toast(on ? '已收藏本期' : '已取消收藏'); },
   fold: () => document.body.classList.toggle('folded'),
@@ -371,9 +418,9 @@ $('list').onclick = e => {
     mine: () => playMine(i),
   })[b.dataset.a]();
 };
-const KEYS = { ' ': 'play', ArrowLeft: 'prev', ArrowRight: 'next', r: 'replay', b: 'blind' };
+const KEYS = { ' ': 'play', ArrowLeft: 'prev', ArrowRight: 'next', r: 'replay', b: 'blind', f: 'immersive' };
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') return closeSheet();
+  if (e.key === 'Escape') return immersive ? setImmersive(false) : closeSheet();
   if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey) return;
   if (KEYS[e.key]) { e.preventDefault(); act[KEYS[e.key]](); }
 });
@@ -482,7 +529,7 @@ function openToc() {
 function openMore() {
   const t = (a, i, l) => `<button data-act="${a}"><i>${ic(i)}</i>${l}</button>`;
   openSheet(head('更多') + `<div class="moregrid">${t('loop', 'repeat', '循环')}${t('cont', 'cont', '连播')}${t('pin', 'pin', '标题常驻')}${t('osd', 'cc', '字幕')}
-    ${t('fs', 'full', '全屏')}${t('font', 'type', '字号')}${t('theme', 'palette', '主题')}${t('pdf', 'print', 'PDF')}${t('pip', 'pip', '小窗')}${t('help', 'book', '使用教程')}${t('account', 'user', Auth.me ? '账号' : '登录')}</div>`, 'more');
+    ${t('immersive', 'full', '看剧')}${t('font', 'type', '字号')}${t('theme', 'palette', '主题')}${t('pdf', 'print', 'PDF')}${t('pip', 'pip', '小窗')}${t('help', 'book', '使用教程')}${t('account', 'user', Auth.me ? '账号' : '登录')}</div>`, 'more');
 }
 function openLoop() {
   const opts = [[1, '单次'], [2, '2 次'], [3, '3 次'], [5, '5 次'], [10, '10 次'], [0, '∞']];

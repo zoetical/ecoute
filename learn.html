@@ -40,12 +40,28 @@
         <div class="big"></div>
         <div class="aonly">仅播放音频</div>
         <div class="osd" id="osd"></div>
+        <div class="imsub" id="imsub"></div>
+        <div class="imui">
+          <div class="imtop"><button data-act="immersive" title="退出看剧 (Esc)"><i data-i="x"></i></button><span id="imtitle"></span></div>
+          <div class="imbot">
+            <input type="range" id="imseek" min="0" step="0.1" value="0">
+            <div class="imrow">
+              <button data-act="prev" title="上一句 (←)"><i data-i="left"></i></button>
+              <button data-act="play" class="play" title="播放/暂停 (空格)"><i class="pi"></i></button>
+              <button data-act="next" title="下一句 (→)"><i data-i="right"></i></button>
+              <span class="imtime"><span id="imcur">00:00</span> / <span id="imdur">00:00</span></span>
+              <div class="imsubs"><button data-ims="bi">双语</button><button data-ims="fr">法语</button><button data-ims="zh">中文</button><button data-ims="none">无字幕</button></div>
+              <button data-act="rate" class="rt"><span class="rateTxt">1.0x</span></button>
+            </div>
+          </div>
+        </div>
         <div class="vtop">
           <a href="index.html" class="rb"><i data-i="back"></i></a>
           <button class="rb" data-act="toc"><i data-i="grid"></i></button>
           <span id="vtitle"></span>
           <button class="rb ok" data-act="learned"><i data-i="check"></i></button>
           <button class="rb st" data-act="fav"><i data-i="star"></i></button>
+          <button class="rb" data-act="immersive" title="看剧"><i data-i="full"></i></button>
         </div>
       </div>
       <div class="cur" id="cur"></div>
@@ -70,7 +86,7 @@
   <div class="dmeta"><span><b id="tcur">00:00</b> / <span id="tdur">00:00</span></span><span id="rateLbl">1.0x</span></div>
   <div class="tools">
     <button class="tn d" data-act="pip"><i data-i="pip"></i>小窗</button>
-    <button class="tn d" data-act="fs"><i data-i="full"></i>全屏</button>
+    <button class="tn d" data-act="immersive"><i data-i="full"></i>看剧</button>
     <button class="tn d" data-act="osd"><i data-i="cc"></i>字幕</button>
     <button class="tn o6" data-act="seg"><i class="txt">AB</i>复读</button>
     <button class="tn o1" data-act="rate"><i class="txt rateTxt">1.0x</i>倍速</button>
