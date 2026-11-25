@@ -1,0 +1,16 @@
+{
+  "name": "Écoute 法语精听",
+  "short_name": "Écoute",
+  "description": "用真实法语视频练耳朵：逐句精听、盲听、挖空、听写、跟读、看剧",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1e8dc",
+  "theme_color": "#f1e8dc",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
