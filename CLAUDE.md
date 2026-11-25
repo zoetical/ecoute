@@ -28,7 +28,7 @@
 首次：`npx wrangler d1 execute ecoute-db --local --file schema.sql`，再用 `r2 object put ... --local` 放视频。
 
 ## 备注
-- 线上：https://ecoute.zmzoetical.workers.dev
+- 线上：https://adolist.com （www 同）；workers.dev 已关（国内打不开）
 - YouTube 自动字幕：`yt-dlp --write-auto-subs --sub-langs fr-orig --sub-format json3` → `tools/json3_to_srt.py`
 - Gemini 免费档每模型每天 20 次且慢；`LLM=kimi` 可切 Kimi（需余额）
 - 忘记密码 = 用户找客服，`admin.py reset`；绑定手机号不发短信验证
