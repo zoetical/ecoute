@@ -33,7 +33,8 @@ Sous-titres :
 """
 
 META_PROMPT = """Voici le début de la transcription d'une vidéo en français. Réponds en JSON :
-{"title_zh": "<titre chinois court>", "desc": "<une phrase en chinois décrivant le contenu et ce qu'on y apprend>", "level": "<A2|B1|B2|C1>"}
+{"title_zh": "<titre chinois court>", "desc": "<une phrase en chinois décrivant le contenu et ce qu'on y apprend>", "level": "<A2|B1|B2|C1>",
+ "topic": "<sujet en 2 à 4 caractères chinois, ex. 穿搭 / 旅行 / 探店 / 美食 / 日常生活 / 观点表达>"}
 
 """
 
@@ -141,6 +142,8 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--title", required=True)
     ap.add_argument("--free", action="store_true")
+    ap.add_argument("--creator", default="", help="channel / vlogger name")
+    ap.add_argument("--topic", default="", help="override the LLM topic, e.g. 穿搭")
     ap.add_argument("--no-llm", action="store_true")
     ap.add_argument("--copy", action="store_true", help="copy video as-is instead of transcoding to 720p")
     a = ap.parse_args()
@@ -152,7 +155,7 @@ def main():
         s["i"] = i
         s["start"], s["end"] = round(s["start"], 2), round(s["end"], 2)
 
-    meta = {"title_zh": "", "desc": "", "level": ""}
+    meta = {"title_zh": "", "desc": "", "level": "", "topic": ""}
     if not a.no_llm:
         meta.update(llm(META_PROMPT + " ".join(s["fr"] for s in sentences[:40])))
 
@@ -165,7 +168,9 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "3", "-i", a.video, "-frames:v", "1",
                     "-vf", "scale=640:-2", str(media / "cover.jpg")], check=True)
 
-    ep = {"slug": a.slug, "title": a.title, **meta, "free": a.free,
+    if a.topic:
+        meta["topic"] = a.topic
+    ep = {"slug": a.slug, "title": a.title, **meta, "creator": a.creator, "free": a.free,
           "duration": round(sentences[-1]["end"]), "count": len(sentences),
           "video": f"media/{a.slug}/video.mp4", "cover": f"media/{a.slug}/cover.jpg"}
     (ROOT / "data" / f"{a.slug}.json").write_text(

@@ -10,7 +10,7 @@
 - `media/<slug>/` 视频和封面（gitignore，上线放 R2，经 Worker 读）
 
 ## 做一期
-    python3 tools/make_episode.py VIDEO.mp4 SUBS.srt --slug xxx --title "Titre" [--free]
+    python3 tools/make_episode.py VIDEO.mp4 SUBS.srt --slug xxx --title "Titre" --creator "博主名" [--topic 穿搭] [--free]
 需要 GOOGLE_API_KEY（Gemini 断句 + 翻译 + 提词）。然后 `tools/enrich_vocab.py <slug>`（音标/释义/例句/CEFR/7 种词类颜色）。
 
 ## 上线一期

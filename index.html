@@ -17,17 +17,25 @@
     <h1>法语精听资料库</h1>
     <p>用真实法语视频练耳朵：逐句精听 · 盲听 · 挖空 · 听写 · 跟读</p>
   </div>
+  <div class="vbar">
+    <div class="views" id="views">
+      <button data-v="cover"><i data-i="grid"></i>封面视图</button>
+      <button data-v="level"><i data-i="bars"></i>难度视图</button>
+      <button data-v="topic"><i data-i="tag"></i>话题视图</button>
+      <button data-v="list"><i data-i="list"></i>纯目录</button>
+    </div>
+    <div class="lfilter">
+      <input id="q" placeholder="搜索标题 / 博主 / 话题" autocomplete="off">
+      <select id="sort"><option value="desc">最新优先</option><option value="asc">最早优先</option></select>
+    </div>
+  </div>
   <div class="ltabs" id="tabs">
     <button data-t="all">全部</button>
     <button data-t="fav">收藏</button>
     <button data-t="hist">最近学习</button>
     <button data-t="learned">已学习</button>
   </div>
-  <div class="lfilter">
-    <input id="q" placeholder="搜索标题" autocomplete="off">
-    <select id="sort"><option value="desc">最新优先</option><option value="asc">最早优先</option></select>
-  </div>
-  <div class="grid" id="grid"></div>
+  <div id="grid"></div>
 </main>
 <script src="config.js"></script>
 <script src="auth.js"></script>
@@ -35,37 +43,77 @@
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 let unlocked = false, fav = [], learned = [], hist = {}, prog = {};
-let tab = 'all';
+let tab = 'all', view = (() => { try { return localStorage.getItem('ec_libview') || 'cover'; } catch { return 'cover'; } })();
 let eps = [];
+const LEVELS = ['初级', '中级', '高级'];
+const levelOf = e => /^A/i.test(e.level) ? '初级' : /^C/i.test(e.level) ? '高级' : e.level ? '中级' : '';
+const LEVEL_C = { 初级: 'c-term', 中级: 'c-pattern', 高级: 'c-grammar' };
+const TOPIC_C = ['c-vocab', 'c-colloc', 'c-pattern', 'c-slang', 'c-term', 'c-interj', 'c-grammar'];
+const topicC = t => TOPIC_C[[...t].reduce((h, c) => (h * 31 + c.codePointAt(0)) >>> 0, 7) % TOPIC_C.length];
+const vol = e => 'VOL' + String(e.n).padStart(3, '0');
+const pct = e => learned.includes(e.slug) ? 100 : prog[e.slug] || 0;
+const lvChip = e => levelOf(e) ? `<span class="chip ${LEVEL_C[levelOf(e)]}">${levelOf(e)}${e.level ? ' · ' + esc(e.level) : ''}</span>` : '';
+const tpChip = e => e.topic ? `<span class="chip ${topicC(e.topic)}">${esc(e.topic)}</span>` : '';
+const ck = e => `<button class="ck${learned.includes(e.slug) ? ' on' : ''}" data-ck="${esc(e.slug)}" title="打卡（标记为已学）">${ic('check')}</button>`;
+const lock = e => e.free ? '<span class="badge-cv ok">免费试学</span>' : unlocked ? '' : `<span class="badge-cv">${ic('lock')}需兑换</span>`;
+
+const card = e => `
+  <a class="ep" href="learn.html?ep=${encodeURIComponent(e.slug)}">
+    <div class="cv"><img src="${MEDIA_BASE + esc(e.cover)}" alt="" loading="lazy">${lock(e)}${fav.includes(e.slug) ? `<span class="fv">${ic('star')}</span>` : ''}</div>
+    <div class="body">
+      <h3>${ic('file')}<span><b>${vol(e)}</b> ${esc(e.title)}</span></h3>
+      <dl class="props">
+        <dt>话题</dt><dd>${tpChip(e) || '—'}</dd>
+        <dt>博主</dt><dd>${esc(e.creator) || '—'}</dd>
+        <dt>内容摘要</dt><dd class="sum">${esc(e.title_zh || e.desc)}</dd>
+        <dt>难度</dt><dd>${lvChip(e) || '—'}</dd>
+        <dt>打卡</dt><dd>${ck(e)}</dd>
+      </dl>
+    </div>
+    <div class="pbar"><i style="width:${pct(e)}%"></i></div>
+  </a>`;
+const row = e => `
+  <a class="row" href="learn.html?ep=${encodeURIComponent(e.slug)}">
+    <span class="vol">${vol(e)}</span>
+    <span class="rt"><b>${esc(e.title)}</b><small>${esc(e.title_zh)}</small></span>
+    <span class="rc">${tpChip(e)}</span><span class="rc muted">${esc(e.creator)}</span><span class="rc">${lvChip(e)}</span>
+    <span class="rp">${pct(e) ? pct(e) + '%' : ''}</span>${ck(e)}
+  </a>`;
+const grid = list => `<div class="grid">${list.map(card).join('')}</div>`;
+function groups(list, key, order = []) {
+  const m = new Map(order.map(k => [k, []]));
+  list.forEach(e => { const k = key(e) || '未分类'; m.has(k) || m.set(k, []); m.get(k).push(e); });
+  return [...m].filter(([, l]) => l.length).map(([k, l]) => `<section class="grp"><h2>${esc(k)}<small>${l.length}</small></h2>${grid(l)}</section>`).join('');
+}
+
 function render(t = tab) {
   tab = t;
   document.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === t || (t !== 'all' && b.dataset.t === 'fav' && b.tagName === 'A')));
+  document.querySelectorAll('[data-v]').forEach(b => b.classList.toggle('on', b.dataset.v === view));
   let list = eps.map((e, n) => ({ ...e, n: n + 1 }));
   if (t === 'fav') list = list.filter(e => fav.includes(e.slug));
   if (t === 'learned') list = list.filter(e => learned.includes(e.slug));
   const kw = document.getElementById('q').value.trim().toLowerCase();
-  if (kw) list = list.filter(e => (e.title + ' ' + e.title_zh).toLowerCase().includes(kw));
+  if (kw) list = list.filter(e => [e.title, e.title_zh, e.creator, e.topic].join(' ').toLowerCase().includes(kw));
   if (document.getElementById('sort').value === 'desc') list.reverse();
   if (t === 'hist') list = list.filter(e => hist[e.slug]).sort((a, b) => hist[b.slug] - hist[a.slug]);
-  const pct = e => learned.includes(e.slug) ? 100 : prog[e.slug] || 0;
-  document.getElementById('grid').innerHTML = list.length ? list.map(e => `
-    <a class="ep" href="learn.html?ep=${encodeURIComponent(e.slug)}">
-      <div class="cv"><img src="${MEDIA_BASE + esc(e.cover)}" alt="" loading="lazy"><span class="chip">第 ${e.n} 期</span></div>
-      <div class="body">
-        <h3>${esc(e.title)}</h3>
-        <p>${esc(e.title_zh)}${e.desc ? ' — ' + esc(e.desc) : ''}</p>
-        <div class="tags">
-          ${e.level ? `<span class="tag">${esc(e.level)}</span>` : ''}
-          <span class="tag">${e.count} 句 · ${Math.ceil(e.duration / 60)} 分钟</span>
-          ${e.free ? '<span class="tag ok">免费试学</span>' : unlocked ? '' : '<span class="tag lock">需兑换码</span>'}
-          ${pct(e) >= 100 ? '<span class="tag ok">✓ 已完成</span>' : pct(e) ? `<span class="tag">学习中 ${pct(e)}%</span>` : '<span class="tag lock">未开始</span>'}
-          ${fav.includes(e.slug) ? '<span class="tag">★ 收藏</span>' : ''}
-        </div>
-      </div>
-      <div class="pbar"><i style="width:${pct(e)}%"></i></div>
-    </a>`).join('') : '<p class="empty">这里还没有内容</p>';
+  document.getElementById('grid').innerHTML = !list.length ? '<p class="empty">这里还没有内容</p>'
+    : view === 'level' ? groups(list, levelOf, LEVELS)
+    : view === 'topic' ? groups(list, e => e.topic)
+    : view === 'list' ? `<div class="rows">${list.map(row).join('')}</div>`
+    : grid(list);
 }
 document.addEventListener('click', e => {
+  const c = e.target.closest('[data-ck]');
+  if (c) {
+    e.preventDefault();
+    const s = c.dataset.ck, i = learned.indexOf(s);
+    i >= 0 ? learned.splice(i, 1) : learned.push(s);
+    localStorage.setItem('ec_learned', JSON.stringify(learned));
+    return render();
+  }
+  const v = e.target.closest('[data-v]');
+  if (v) { view = v.dataset.v; try { localStorage.setItem('ec_libview', view); } catch {} return render(); }
   const b = e.target.closest('[data-t]');
   if (!b) return;
   e.preventDefault();
@@ -74,6 +122,7 @@ document.addEventListener('click', e => {
 });
 document.getElementById('q').oninput = () => render();
 document.getElementById('sort').onchange = () => render();
+fillIcons();
 Promise.all([fetch('data/episodes.json').then(r => r.json()), Auth.ready]).then(([d]) => {
   eps = d; unlocked = Auth.hasAccess();
   fav = get('ec_fav', []); learned = get('ec_learned', []); hist = get('ec_hist', {}); prog = get('ec_prog', {});
