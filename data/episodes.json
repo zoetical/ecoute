@@ -12,5 +12,19 @@
   "count": 255,
   "video": "media/dans-ma-vie/video.mp4",
   "cover": "media/dans-ma-vie/cover.jpg"
+ },
+ {
+  "slug": "idees-cadeaux-noel",
+  "title": "Idées cadeaux de Noël : vêtements, beauté, cuisine, activités",
+  "title_zh": "实用圣诞送礼灵感清单",
+  "desc": "博主分享了针对女性的实用圣诞礼物清单，包括舒适睡衣、百搭打底衫以及经期内裤等贴心好物推荐。",
+  "level": "B2",
+  "topic": "好物分享",
+  "creator": "L'élégance à la française",
+  "free": false,
+  "duration": 1437,
+  "count": 280,
+  "video": "media/idees-cadeaux-noel/video.mp4",
+  "cover": "media/idees-cadeaux-noel/cover.jpg"
  }
 ]

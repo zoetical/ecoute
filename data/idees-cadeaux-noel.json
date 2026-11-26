@@ -1,0 +1,5808 @@
+{
+ "slug": "idees-cadeaux-noel",
+ "title": "Idées cadeaux de Noël : vêtements, beauté, cuisine, activités",
+ "title_zh": "实用圣诞送礼灵感清单",
+ "desc": "博主分享了针对女性的实用圣诞礼物清单，包括舒适睡衣、百搭打底衫以及经期内裤等贴心好物推荐。",
+ "level": "B2",
+ "topic": "好物分享",
+ "creator": "L'élégance à la française",
+ "free": false,
+ "duration": 1437,
+ "count": 280,
+ "video": "media/idees-cadeaux-noel/video.mp4",
+ "cover": "media/idees-cadeaux-noel/cover.jpg",
+ "sentences": [
+  {
+   "start": 0.1,
+   "end": 1.4,
+   "fr": "Coucou, j'espère que vous allez bien.",
+   "zh": "嗨，希望你们一切都好。",
+   "words": [],
+   "i": 0
+  },
+  {
+   "start": 1.4,
+   "end": 7.7,
+   "fr": "Aujourd'hui, c'est vraiment la vidéo coup de pouce parce que chaque année, je ne sais pas vous, mais moi je galère pour trouver des cadeaux de Noël.",
+   "zh": "今天这期视频真的是来帮大忙的，因为每年——我不知道你们怎样，但对我来说找圣诞礼物真的很头疼。",
+   "words": [
+    {
+     "w": "coup de pouce",
+     "lemma": "coup de pouce",
+     "pos": "loc.",
+     "zh": "帮一把，助力",
+     "ipa": "ku d pus",
+     "def": "aide brève ou ponctuelle",
+     "ex_fr": "Il m'a donné un coup de pouce pour déménager.",
+     "ex_zh": "他帮了我一把来搬家。",
+     "cefr": "B1",
+     "cat": "colloc"
+    },
+    {
+     "w": "galère",
+     "lemma": "galérer",
+     "pos": "v.",
+     "zh": "受罪，费劲，苦苦挣扎",
+     "ipa": "ɡaleʁe",
+     "def": "rencontrer de grandes difficultés pour faire quelque chose",
+     "ex_fr": "J'ai galéré pour trouver une place de parking.",
+     "ex_zh": "我好不容易才找到一个停车位。",
+     "cefr": "B1",
+     "cat": "slang"
+    }
+   ],
+   "i": 1
+  },
+  {
+   "start": 7.7,
+   "end": 8.3,
+   "fr": "Oui, bonjour.",
+   "zh": "对，大家好。",
+   "words": [],
+   "i": 2
+  },
+  {
+   "start": 8.3,
+   "end": 11.7,
+   "fr": "Moi, je suis sympa, je fais des listes toute l'année. Je me dis : « Ah tiens, ça j'aimerais bien l'avoir. »",
+   "zh": "我很贴心，我一整年都在列清单。我会对自己说：“啊，这个我挺想拥有的。”",
+   "words": [],
+   "i": 3
+  },
+  {
+   "start": 11.7,
+   "end": 19.3,
+   "fr": "Eh bien, je ne vais pas me l'acheter, je le mets sur ma liste d'anniversaire ou ma liste de Noël en fonction de la période de l'année. Et ma famille est plus que ravie.",
+   "zh": "那我就先不给自己买，根据每年的时期，把它列进我的生日心愿单或者圣诞清单里。我的家人们也乐得轻松。",
+   "words": [
+    {
+     "w": "en fonction de",
+     "lemma": "en fonction de",
+     "pos": "loc.",
+     "zh": "根据，依据",
+     "ipa": "ɑ̃ fɔ̃ksjɔ̃ də",
+     "def": "selon, en tenant compte de",
+     "ex_fr": "Le prix varie en fonction de la saison.",
+     "ex_zh": "价格根据季节而变动。",
+     "cefr": "B1",
+     "cat": "pattern"
+    },
+    {
+     "w": "ravie",
+     "lemma": "ravi",
+     "pos": "adj.",
+     "zh": "高兴的，满意的",
+     "ipa": "ʁavi",
+     "def": "très content ou satisfait",
+     "ex_fr": "Je suis ravi de faire votre connaissance.",
+     "ex_zh": "很高兴认识您。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 4
+  },
+  {
+   "start": 19.3,
+   "end": 24.8,
+   "fr": "En revanche, quand moi je dois faire des cadeaux aux autres, leur liste de Noël...",
+   "zh": "然而，当我要给别人送礼物时，他们的圣诞心愿单……",
+   "words": [
+    {
+     "w": "En revanche",
+     "lemma": "en revanche",
+     "pos": "loc.",
+     "zh": "相反，然而",
+     "ipa": "ɑ̃ ʁəvɑ̃ʃ",
+     "def": "au contraire, d'un autre côté",
+     "ex_fr": "Il est petit, en revanche il court très vite.",
+     "ex_zh": "他个子矮，但他跑得非常快。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 5
+  },
+  {
+   "start": 24.8,
+   "end": 29.8,
+   "fr": "Nous sommes mi-novembre et j'ai déjà commencé mes cadeaux de Noël parce que je ne sais pas vous, mais moi c'est une charge mentale les cadeaux de Noël.",
+   "zh": "现在是十一月中旬，我已经开始准备圣诞礼物了，因为我不知道你们怎样，但对我而言圣诞礼物真是一种心理负担。",
+   "words": [
+    {
+     "w": "charge mentale",
+     "lemma": "charge mentale",
+     "pos": "n.f.",
+     "zh": "心理负担，心智负担",
+     "ipa": "ʃaʁʒ mɑ̃tal",
+     "def": "poids psychologique lié à la gestion quotidienne et domestique",
+     "ex_fr": "Elle ressent une forte charge mentale au travail.",
+     "ex_zh": "她在工作中感受到了巨大的心理负担。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 6
+  },
+  {
+   "start": 29.8,
+   "end": 34.1,
+   "fr": "Est-ce que ça va durer encore longtemps de devoir faire des cadeaux de Noël comme ça à chaque fois ?",
+   "zh": "每次都要这样送圣诞礼物，这种情况还要持续多久啊？",
+   "words": [],
+   "i": 7
+  },
+  {
+   "start": 34.1,
+   "end": 41.2,
+   "fr": "Parce qu'en plus, quand on dit « Qu'est-ce que tu veux pour Noël ? », « Oh, je sais pas, j'ai besoin de rien », mais qu'il faut quand même faire un cadeau parce que tu es un peu obligé.",
+   "zh": "因为而且，当问“圣诞节你想要什么？”时，对方回答“哦，不知道，我什么都不缺”，但你还是得送，因为不得不送。",
+   "words": [],
+   "i": 8
+  },
+  {
+   "start": 41.2,
+   "end": 48.5,
+   "fr": "Ça n'a pas vraiment de sens mais bon, c'est un avis. La société est ainsi, donc c'est parti pour une petite liste de cadeaux de Noël.",
+   "zh": "这其实没什么意义，但算了，这只是个人看法。社会现状就是如此，那么我们开始来看这份圣诞礼物小清单吧。",
+   "words": [
+    {
+     "w": "sens",
+     "lemma": "sens",
+     "pos": "n.m.",
+     "zh": "意义",
+     "ipa": "sɑ̃s",
+     "def": "signification ou cohérence logique",
+     "ex_fr": "Cette phrase n'a aucun sens.",
+     "ex_zh": "这句话没有任何意义。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 9
+  },
+  {
+   "start": 48.5,
+   "end": 56.7,
+   "fr": "J'ai noté plusieurs catégories : les femmes, les hommes, mixtes, les livres, les cadeaux expérientiels, culturels, les activités et puis aussi tout ce qui est cuisine.",
+   "zh": "我列了好几个类别：女士、男士、中性通用的、书籍、体验式礼物、文化类、活动体验，还有所有与厨房相关的东西。",
+   "words": [
+    {
+     "w": "expérientiels",
+     "lemma": "expérientiel",
+     "pos": "adj.",
+     "zh": "体验式的",
+     "ipa": "ɛkspeʁjɑ̃sjɛl",
+     "def": "qui est fondé sur l'expérience vécue",
+     "ex_fr": "Offrir un voyage est un cadeau expérientiel.",
+     "ex_zh": "送一次旅行是一种体验式的礼物。",
+     "cefr": "C1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 10
+  },
+  {
+   "start": 56.7,
+   "end": 62.2,
+   "fr": "Oui, parce qu'à partir d'un certain âge, les cadeaux pour la cuisine, ce sont de très bons cadeaux. Perso, j'adore quand on m'offre des trucs pour ma cuisine.",
+   "zh": "是的，因为到了一定年龄，送厨房用品就是极好的礼物。就我个人而言，超喜欢别人送我厨房里的东西。",
+   "words": [
+    {
+     "w": "Perso",
+     "lemma": "perso",
+     "pos": "adv.",
+     "zh": "个人而言，就我来说",
+     "ipa": "pɛʁso",
+     "def": "personnellement (forme familière et abrégée)",
+     "ex_fr": "Perso, je préfère rester chez moi ce soir.",
+     "ex_zh": "我个人今晚更想呆在家里。",
+     "cefr": "B1",
+     "cat": "slang"
+    }
+   ],
+   "i": 11
+  },
+  {
+   "start": 62.2,
+   "end": 68.8,
+   "fr": "Donc c'est parti et on va commencer avec les femmes. Sur ma liste, j'ai mis pas mal de choses que j'ai et que j'aurais aimé recevoir comme cadeau.",
+   "zh": "所以我们开始吧，首先从女士礼物说起。在清单上，我列了不少我自己已经拥有、且也很乐意作为礼物收到的东西。",
+   "words": [],
+   "i": 12
+  },
+  {
+   "start": 68.8,
+   "end": 72.1,
+   "fr": "Et je trouve que ce sont des super cadeaux parce que, au final, c'est des choses que j'utilise tout le temps. Pour commencer, les pyjamas.",
+   "zh": "而且我觉得这些都是极好的礼物，因为归根结底，它们都是我平时一直在用的东西。首先，是睡衣。",
+   "words": [
+    {
+     "w": "au final",
+     "lemma": "au final",
+     "pos": "loc.",
+     "zh": "最终，归根结底",
+     "ipa": "o final",
+     "def": "en fin de compte, finalement",
+     "ex_fr": "Au final, nous avons pris le train.",
+     "ex_zh": "最终，我们坐了火车。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 13
+  },
+  {
+   "start": 72.1,
+   "end": 80.7,
+   "fr": "Moi, je trouve ça hyper mignon d'avoir un pyjama à Noël. Alors ça peut être soit un très beau pyjama en coton un peu fait par un designer, soit des pyjamas beaucoup plus pour le quotidien.",
+   "zh": "我觉得在圣诞节收到一套睡衣超级可爱。这既可以是一套设计师款的很漂亮的纯棉睡衣，也可以是更适合日常穿着的普通睡衣。",
+   "words": [],
+   "i": 14
+  },
+  {
+   "start": 80.7,
+   "end": 87.0,
+   "fr": "Par exemple, pour moi les pyjamas, c'est un peu la dèche. Ça fait une éternité que je ne m'en suis pas acheté. Ils sont quasiment tous abîmés.",
+   "zh": "比如对我来说，睡衣这块有点窘迫。我已经好久没买过睡衣了，几乎全都穿坏了。",
+   "words": [
+    {
+     "w": "la dèche",
+     "lemma": "dèche",
+     "pos": "n.f.",
+     "zh": "身无分文，匮乏，窘境",
+     "ipa": "dɛʃ",
+     "def": "manque d'argent ou pénurie de quelque chose",
+     "ex_fr": "C'est la dèche à la fin du mois.",
+     "ex_zh": "到了月底真是囊中羞涩。",
+     "cefr": "B2",
+     "cat": "slang"
+    },
+    {
+     "w": "éternité",
+     "lemma": "éternité",
+     "pos": "n.f.",
+     "zh": "漫长的时间，永恒",
+     "ipa": "etɛʁnite",
+     "def": "durée extrêmement longue",
+     "ex_fr": "Ça fait une éternité qu'on ne s'est pas vus !",
+     "ex_zh": "我们好久没见了！",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "abîmés",
+     "lemma": "abîmé",
+     "pos": "adj.",
+     "zh": "破损的，损坏的",
+     "ipa": "abime",
+     "def": "qui a subi des dégradations, détérioré",
+     "ex_fr": "Mon livre est un peu abîmé par la pluie.",
+     "ex_zh": "我的书被雨淋得有点坏了。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 15
+  },
+  {
+   "start": 87.0,
+   "end": 91.0,
+   "fr": "Donc là, sur ma liste de Noël, j'ai aimé demander des pyjamas de chez Etam.",
+   "zh": "所以这次在我的圣诞清单上，我想求送几套艾格（Etam）的睡衣。",
+   "words": [],
+   "i": 16
+  },
+  {
+   "start": 91.0,
+   "end": 101.5,
+   "fr": "Quand on veut combiner le côté mimi, féminin du pyjama et le confort, bah pour avoir regardé vraiment beaucoup de choses, c'est vrai que je trouve que les pyjamas Etam sont vraiment très sympas et ça reste un petit budget.",
+   "zh": "当你想兼顾睡衣的可爱女性化与舒适度时，在我对比了很多产品后，确实觉得艾格的睡衣非常不错，而且价格也亲民。",
+   "words": [
+    {
+     "w": "combiner",
+     "lemma": "combiner",
+     "pos": "v.",
+     "zh": "结合，兼顾",
+     "ipa": "kɔ̃bine",
+     "def": "associer ou réunir plusieurs choses ensemble",
+     "ex_fr": "Il arrive à combiner études et travail.",
+     "ex_zh": "他能兼顾学业与工作。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "budget",
+     "lemma": "budget",
+     "pos": "n.m.",
+     "zh": "预算，开销",
+     "ipa": "bydʒɛ",
+     "def": "somme d'argent prévue ou disponible pour une dépense",
+     "ex_fr": "Nous avons un petit budget pour ce projet.",
+     "ex_zh": "我们这个项目的预算很少。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 17
+  },
+  {
+   "start": 101.5,
+   "end": 110.2,
+   "fr": "Donc j'ai mis ça sur ma liste de Noël. Ensuite, attendez, je vais vous le chercher. Je le sors du bac à linge sale, mais ce sont les sous-pulls Yade comme ça. Voilà.",
+   "zh": "所以我把它列在圣诞清单上了。接下来，等等，我去拿给你们看。虽然我是从脏衣篓里翻出来的，但就是这种Yade的高领内搭打底衫。看。",
+   "words": [
+    {
+     "w": "bac à linge",
+     "lemma": "bac à linge",
+     "pos": "n.m.",
+     "zh": "脏衣篓，洗衣篮",
+     "ipa": "bak a lɛ̃ʒ",
+     "def": "panier ou récipient où l'on dépose les vêtements sales",
+     "ex_fr": "Mets tes chaussettes dans le bac à linge.",
+     "ex_zh": "把你的袜子放进脏衣篮里。",
+     "cefr": "A2",
+     "cat": "colloc"
+    },
+    {
+     "w": "sous-pulls",
+     "lemma": "sous-pull",
+     "pos": "n.m.",
+     "zh": "打底衫，高领紧身套头衫",
+     "ipa": "supyl",
+     "def": "fin pull près du corps que l'on porte sous un autre vêtement",
+     "ex_fr": "En hiver, je porte toujours un sous-pull.",
+     "ex_zh": "冬天我总是穿一件打底衫。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 18
+  },
+  {
+   "start": 110.2,
+   "end": 114.8,
+   "fr": "Donc c'est un t-shirt, oui, un t-shirt avec une brassière intégrée juste là.",
+   "zh": "所以它是一件T恤，对，一件就在这里自带胸垫内衣的T恤。",
+   "words": [
+    {
+     "w": "brassière",
+     "lemma": "brassière",
+     "pos": "n.f.",
+     "zh": "无钢圈文胸，运动内衣，胸垫背心",
+     "ipa": "bʁasjɛʁ",
+     "def": "court sous-vêtement souple qui soutient la poitrine",
+     "ex_fr": "Elle met une brassière confortable pour le yoga.",
+     "ex_zh": "她做瑜伽时穿一件舒适的运动内衣。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "intégrée",
+     "lemma": "intégré",
+     "pos": "adj.",
+     "zh": "内置的，一体的",
+     "ipa": "ɛ̃teɡʁe",
+     "def": "incorporé directement dans un ensemble",
+     "ex_fr": "Cette veste a une capuche intégrée.",
+     "ex_zh": "这件夹克配有一体式连帽。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 19
+  },
+  {
+   "start": 114.8,
+   "end": 121.79,
+   "fr": "Enfin, je dis brassière, ça ne maintient pas vraiment la poitrine, mais si vous ne mettez pas de soutien-gorge, ça ne se voit pas. Il est un peu côtelé...",
+   "zh": "说是运动胸衣，其实支撑胸部的效果并不明显，但如果你不穿文胸，也不会露痕迹。它带有一点罗纹面料……",
+   "words": [
+    {
+     "w": "maintient",
+     "lemma": "maintenir",
+     "pos": "v.",
+     "zh": "支撑，保持",
+     "ipa": "mɛ̃tniʁ",
+     "def": "tenir fermement en place",
+     "ex_fr": "Cette bande élastique maintient bien la cheville.",
+     "ex_zh": "这条弹力带能很好地固定脚踝。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "soutien-gorge",
+     "lemma": "soutien-gorge",
+     "pos": "n.m.",
+     "zh": "文胸，胸罩",
+     "ipa": "sutjɛ̃ɡɔʁʒ",
+     "def": "sous-vêtement féminin servant à soutenir les seins",
+     "ex_fr": "Elle a acheté un soutien-gorge en dentelle.",
+     "ex_zh": "她买了一件蕾丝文胸。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "côtelé",
+     "lemma": "côtelé",
+     "pos": "adj.",
+     "zh": "带罗纹的，带纵向凹凸纹理的",
+     "ipa": "kotle",
+     "def": "qui présente des côtes ou des reliefs en bandes parallèles",
+     "ex_fr": "J'adore son pantalon en velours côtelé.",
+     "ex_zh": "我很喜欢他的灯芯绒裤子。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 20
+  },
+  {
+   "start": 121.79,
+   "end": 125.49,
+   "fr": "Il est super bien coupé, il est bien moulant. Je vous recommande juste de prendre une taille au-dessus.",
+   "zh": "剪裁超级棒，非常修身显身型。我只是建议大家选大一码。",
+   "words": [
+    {
+     "w": "coupé",
+     "lemma": "coupé",
+     "pos": "adj.",
+     "zh": "剪裁的",
+     "ipa": "kupe",
+     "def": "conçu ou taillé de telle manière pour un vêtement",
+     "ex_fr": "Cette robe est très bien coupée.",
+     "ex_zh": "这条裙子剪裁得很好。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "moulant",
+     "lemma": "moulant",
+     "pos": "adj.",
+     "zh": "紧身的，贴身的",
+     "ipa": "mulɑ̃",
+     "def": "qui s'ajuste très étroitement aux formes du corps",
+     "ex_fr": "Ce jean est beaucoup trop moulant.",
+     "ex_zh": "这条牛仔裤太紧身了。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 21
+  },
+  {
+   "start": 125.49,
+   "end": 131.19,
+   "fr": "Normalement, je fais un 34, chez eux je prends un 36 parce que comme c'est moulant, ça colle vraiment beaucoup au corps et quand un vêtement me compresse...",
+   "zh": "平时我穿34码，买他们家的我选36码，因为版型紧身，非常贴身体，而当衣服紧压勒着我时……",
+   "words": [
+    {
+     "w": "compresse",
+     "lemma": "compresser",
+     "pos": "v.",
+     "zh": "挤压，压迫",
+     "ipa": "kɔ̃pʁɛse",
+     "def": "serrer fortement ou écraser",
+     "ex_fr": "Ces chaussures me compressent les pieds.",
+     "ex_zh": "这双鞋挤得我脚疼。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 22
+  },
+  {
+   "start": 131.19,
+   "end": 133.89,
+   "fr": "Trop, ça me rend un peu hystérique.",
+   "zh": "太多了，这让我有点抓狂。",
+   "words": [
+    {
+     "w": "hystérique",
+     "lemma": "hystérique",
+     "pos": "adj.",
+     "zh": "歇斯底里的，抓狂的",
+     "ipa": "isteʁik",
+     "def": "extrêmement agité, énervé ou hors de contrôle",
+     "ex_fr": "Le bruit continu le rend complètement hystérique.",
+     "ex_zh": "持续的噪音让他抓狂。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 23
+  },
+  {
+   "start": 133.89,
+   "end": 136.09,
+   "fr": "Donc voilà, j'ai pris un 36.",
+   "zh": "所以呢，我选了36码。",
+   "words": [],
+   "i": 24
+  },
+  {
+   "start": 136.09,
+   "end": 138.69,
+   "fr": "Et ça, pourquoi c'est un bon cadeau ? Bah déjà parce que Yade c'est une belle marque,",
+   "zh": "而这件为什么是个好礼物呢？首先因为Yade是个很好的品牌，",
+   "words": [],
+   "i": 25
+  },
+  {
+   "start": 138.69,
+   "end": 145.09,
+   "fr": "et parce que la personne qui va le recevoir va sûrement le porter pendant des semaines, pendant 10 ans. Donc ça vaut le coup.",
+   "zh": "而且收到的人肯定能穿好几周、甚至穿10年。所以非常划算。",
+   "words": [
+    {
+     "w": "vaut le coup",
+     "lemma": "valoir le coup",
+     "pos": "loc.",
+     "zh": "值得，划算",
+     "ipa": "valwaʁ lə ku",
+     "def": "mériter qu'on s'y intéresse ou qu'on dépense pour cela",
+     "ex_fr": "Ce film vaut vraiment le coup d'œil.",
+     "ex_zh": "这部电影真的很值得一看。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 26
+  },
+  {
+   "start": 145.09,
+   "end": 149.19,
+   "fr": "Après ce qui fait plaisir, vous savez, ce sont les petits tops de chez Intimissimi.",
+   "zh": "另外让人开心的礼物，你们懂的，就是Intimissimi的小背心。",
+   "words": [
+    {
+     "w": "tops",
+     "lemma": "top",
+     "pos": "n.m.",
+     "zh": "上衣，背心",
+     "ipa": "tɔp",
+     "def": "haut ou tee-shirt féminin léger",
+     "ex_fr": "Elle a mis un joli top blanc pour la soirée.",
+     "ex_zh": "她晚上穿了一件漂亮的白色上衣。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 27
+  },
+  {
+   "start": 149.19,
+   "end": 155.49,
+   "fr": "Toutefois, les tops sont assez chers. J'en ai trois. Ouais, j'en ai trois de chez eux. Je crois qu'ils sont presque à 40.",
+   "zh": "不过，这些上衣挺贵的。我有三件。对，我有三件他们家的。我想大概要将近40欧。",
+   "words": [
+    {
+     "w": "Toutefois",
+     "lemma": "toutefois",
+     "pos": "adv.",
+     "zh": "然而，不过",
+     "ipa": "tutfwa",
+     "def": "cependant, néanmoins",
+     "ex_fr": "Le projet est bon, toutefois il reste des détails à régler.",
+     "ex_zh": "方案很好，不过还有些细节需要处理。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 28
+  },
+  {
+   "start": 155.49,
+   "end": 159.59,
+   "fr": "Si la personne est plus sensible au fait d'avoir un Intimissimi, ça vaut le coup de lui prendre un Intimissimi.",
+   "zh": "如果对方比较看重拥有一件Intimissimi，那给她买一件也是很值得的。",
+   "words": [
+    {
+     "w": "sensible",
+     "lemma": "sensible",
+     "pos": "adj.",
+     "zh": "在意的，敏感的",
+     "ipa": "sɑ̃sibl",
+     "def": "réceptif ou attentif à un aspect particulier",
+     "ex_fr": "Il est très sensible à la qualité des finitions.",
+     "ex_zh": "他对做工质量非常敏感讲究。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 29
+  },
+  {
+   "start": 159.59,
+   "end": 164.89,
+   "fr": "Mais là chez Tezenis, ils en ont sorti, je crois qu'ils sont à 19 €. Ils sont vraiment très très similaires.",
+   "zh": "但在Tezenis，他们新出了一款，好像是19欧。真的非常非常相似。",
+   "words": [
+    {
+     "w": "similaires",
+     "lemma": "similaire",
+     "pos": "adj.",
+     "zh": "相似的",
+     "ipa": "similɛʁ",
+     "def": "qui a presque les mêmes caractéristiques, ressemblant",
+     "ex_fr": "Nos deux propositions sont très similaires.",
+     "ex_zh": "我们俩的提议非常相似。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 30
+  },
+  {
+   "start": 164.89,
+   "end": 169.09,
+   "fr": "Mais en tout cas, tout ce qui est t-shirt basique, c'est quelque chose que l'on peut porter pendant des années.",
+   "zh": "但无论如何，基础款T恤这种东西是可以穿很多年的。",
+   "words": [
+    {
+     "w": "basique",
+     "lemma": "basique",
+     "pos": "adj.",
+     "zh": "基础款的",
+     "ipa": "bazik",
+     "def": "simple, élémentaire et essentiel",
+     "ex_fr": "Ce sont des règles de politesse très basiques.",
+     "ex_zh": "这些是非常基本的礼貌规则。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 31
+  },
+  {
+   "start": 169.09,
+   "end": 175.39,
+   "fr": "En plus, aujourd'hui c'est à la mode, je veux dire on porte ça, on met juste un collier, un pantalon et hop, on est habillé.",
+   "zh": "而且现在很流行这种穿搭，我是说穿上它，再戴条项链，配条裤子，瞧，搭配就完成了。",
+   "words": [
+    {
+     "w": "à la mode",
+     "lemma": "à la mode",
+     "pos": "loc.",
+     "zh": "时髦的，流行的",
+     "ipa": "a la mɔd",
+     "def": "qui correspond à la tendance actuelle",
+     "ex_fr": "Ces baskets sont très à la mode en ce moment.",
+     "ex_zh": "这种运动鞋当下非常流行。",
+     "cefr": "A2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 32
+  },
+  {
+   "start": 175.39,
+   "end": 177.09,
+   "fr": "Et surtout, c'est très très utile. Bon, je remets ça au sale.",
+   "zh": "最重要的是，它非常非常实用。好了，我把这个放到脏衣篓里。",
+   "words": [
+    {
+     "w": "au sale",
+     "lemma": "au sale",
+     "pos": "loc.",
+     "zh": "放进待洗衣物中",
+     "ipa": "o sal",
+     "def": "avec les vêtements sales à laver",
+     "ex_fr": "Pense à mettre ta chemise au sale.",
+     "ex_zh": "记得把你的衬衫放去洗。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 33
+  },
+  {
+   "start": 177.09,
+   "end": 182.69,
+   "fr": "Autre chose très utile, alors ça ne paraît pas du tout glamour, je sais, mais ce sont les culottes menstruelles. Voilà.",
+   "zh": "另一件非常实用的东西，我知道这听起来一点也不迷人，那就是经期内裤。就是这样。",
+   "words": [
+    {
+     "w": "glamour",
+     "lemma": "glamour",
+     "pos": "adj.",
+     "zh": "迷人的，有魅力的",
+     "ipa": "ɡlamuʁ",
+     "def": "séduisant, élégant et attirant",
+     "ex_fr": "Elle portait une robe très glamour pour le gala.",
+     "ex_zh": "她参加晚会时穿了一条非常迷人的裙子。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "culottes menstruelles",
+     "lemma": "culotte menstruelle",
+     "pos": "n.f.",
+     "zh": "经期内裤，生理裤",
+     "ipa": "kylɔt mɑ̃stʁyɛl",
+     "def": "sous-vêtement lavable et absorbant pour les règles",
+     "ex_fr": "Elle utilise une culotte menstruelle la nuit.",
+     "ex_zh": "她夜间使用经期裤。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 34
+  },
+  {
+   "start": 182.69,
+   "end": 190.29,
+   "fr": "Évidemment, ça dépend de la personne, mais moi si on m'offre des culottes menstruelles, honnêtement je serais très contente parce que c'est quand même un investissement.",
+   "zh": "当然，这因人而异，但如果有人送我经期内裤，坦白说我会非常高兴，因为这确实是一笔开销。",
+   "words": [
+    {
+     "w": "investissement",
+     "lemma": "investissement",
+     "pos": "n.m.",
+     "zh": "投资，（大笔）花销",
+     "ipa": "ɛ̃vɛstismɑ̃",
+     "def": "dépense d'argent importante mais utile sur le long terme",
+     "ex_fr": "Acheter un bon ordinateur est un vrai investissement.",
+     "ex_zh": "买一台好电脑是一笔实在的长期投入。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 35
+  },
+  {
+   "start": 190.29,
+   "end": 195.09,
+   "fr": "Mais quand vous faites des culottes aussi belles comme ça, ça donne juste envie de se mettre en culotte menstruelle.",
+   "zh": "但是当他们做出这么好看的内裤时，简直让人只想穿经期内裤。",
+   "words": [
+    {
+     "w": "donne juste envie",
+     "lemma": "donner envie",
+     "pos": "loc.",
+     "zh": "让人想，勾起欲望",
+     "ipa": "dɔne ɑ̃vi",
+     "def": "susciter le désir de faire ou d'obtenir quelque chose",
+     "ex_fr": "Cette odeur me donne envie de manger.",
+     "ex_zh": "这香气让我有了食欲。",
+     "cefr": "A2",
+     "cat": "pattern"
+    }
+   ],
+   "i": 36
+  },
+  {
+   "start": 195.09,
+   "end": 201.89,
+   "fr": "Bon, ça fait maintenant très longtemps que je suis passée aux culottes menstruelles, je n'utilise plus que ça pour des questions de santé mais aussi des questions de praticité.",
+   "zh": "好吧，我已经改用经期内裤很长时间了，出于健康以及实用性的考虑，我现在只用这个。",
+   "words": [
+    {
+     "w": "passée aux",
+     "lemma": "passer à",
+     "pos": "v.",
+     "zh": "转向，改用",
+     "ipa": "pase a",
+     "def": "changer d'habitude pour adopter une nouvelle méthode ou chose",
+     "ex_fr": "Beaucoup de gens passent à la voiture électrique.",
+     "ex_zh": "许多人转用电动车了。",
+     "cefr": "B1",
+     "cat": "colloc"
+    },
+    {
+     "w": "praticité",
+     "lemma": "praticité",
+     "pos": "n.f.",
+     "zh": "实用性，便利性",
+     "ipa": "pʁatisite",
+     "def": "caractère pratique et facile d'usage d'une chose",
+     "ex_fr": "J'ai choisi ce sac pour sa grande praticité.",
+     "ex_zh": "我选这个包是因为它非常实用方便。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 37
+  },
+  {
+   "start": 201.89,
+   "end": 207.09,
+   "fr": "Quand j'ai commencé, j'étais étudiante et j'étais vraiment très pauvre. Donc je les avais achetées sur AliExpress.",
+   "zh": "刚开始用的时候我还是个学生，真的很穷。所以当时我是在速卖通上买的。",
+   "words": [],
+   "i": 38
+  },
+  {
+   "start": 207.09,
+   "end": 212.29,
+   "fr": "Dès que j'ai commencé à gagner ma vie, j'ai acheté les culottes Everlyne Co et maintenant Everlyne Co travaille avec moi.",
+   "zh": "当我一开始挣钱，我就买了Everlyne Co的内裤，现在Everlyne Co也与我合作了。",
+   "words": [
+    {
+     "w": "gagner ma vie",
+     "lemma": "gagner sa vie",
+     "pos": "loc.",
+     "zh": "自力更生，挣钱糊口",
+     "ipa": "ɡaɲe sa vi",
+     "def": "gagner de l'argent par son travail pour subvenir à ses besoins",
+     "ex_fr": "Il a commencé à gagner sa vie dès l'âge de vingt ans.",
+     "ex_zh": "他从二十岁起就开始自食其力挣钱谋生了。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 39
+  },
+  {
+   "start": 212.29,
+   "end": 218.19,
+   "fr": "Voilà, cette vidéo n'est pas du tout sponsorisée. Il y a plein de marques de culottes menstruelles, moi c'est vrai que c'est celles que j'utilise et je les trouve très belles.",
+   "zh": "不过这个视频完全没有赞助。市面上有很多经期内裤品牌，确实我用的是这个牌子，而且我觉得它们很好看。",
+   "words": [
+    {
+     "w": "sponsorisée",
+     "lemma": "sponsoriser",
+     "pos": "v.",
+     "zh": "赞助",
+     "ipa": "spɔ̃sɔʁize",
+     "def": "financer ou soutenir matériellement en échange de publicité",
+     "ex_fr": "Cette marque sponsorise un grand événement sportif.",
+     "ex_zh": "该品牌赞助了一场大型体育赛事。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 40
+  },
+  {
+   "start": 218.19,
+   "end": 223.59,
+   "fr": "Et en tout cas, si on veut faire un cadeau utile et qu'on ne veut pas tomber dans la surconsommation de Noël, je trouve que les culottes menstruelles, ça se défend.",
+   "zh": "无论如何，如果想送一份实用的礼物，又不想陷入圣诞节的过度消费，我觉得送经期内裤是站得住脚的选法。",
+   "words": [
+    {
+     "w": "surconsommation",
+     "lemma": "surconsommation",
+     "pos": "n.f.",
+     "zh": "过度消费",
+     "ipa": "syʁkɔ̃sɔmasjɔ̃",
+     "def": "consommation excessive au-delà des besoins réels",
+     "ex_fr": "Il faut limiter la surconsommation d'emballages plastiques.",
+     "ex_zh": "必须遏制塑料包装的过度消费。",
+     "cefr": "B2",
+     "cat": "vocab"
+    },
+    {
+     "w": "se défend",
+     "lemma": "se défendre",
+     "pos": "v.",
+     "zh": "有道理，说得过去",
+     "ipa": "sə defɑ̃dʁ",
+     "def": "être recevable, justifié ou tout à fait convenable",
+     "ex_fr": "Son idée est originale et se défend bien.",
+     "ex_zh": "他的想法很有创意，完全站得住脚。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 41
+  },
+  {
+   "start": 223.59,
+   "end": 226.29,
+   "fr": "Même si vous allez sûrement me dire : « Ouh là Solène, mais qu'est-ce que c'est ta vidéo là ? »",
+   "zh": "即使你们肯定会说：“哎呀Solène，你这拍的都是些什么视频啊？”",
+   "words": [],
+   "i": 42
+  },
+  {
+   "start": 226.29,
+   "end": 230.79,
+   "fr": "Bon maintenant, je vais passer à un truc qui va vous régaler.",
+   "zh": "好了，现在我要讲一个会让你们大呼过瘾的东西。",
+   "words": [
+    {
+     "w": "régaler",
+     "lemma": "régaler",
+     "pos": "v.",
+     "zh": "款待；使大饱眼福，让人享受",
+     "ipa": "ʁeɡale",
+     "def": "faire très plaisir ou procurer un grand plaisir gourmand",
+     "ex_fr": "Ce dessert va vraiment vous régaler.",
+     "ex_zh": "这道甜点一定会让你们大饱口福。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 43
+  },
+  {
+   "start": 230.79,
+   "end": 240.09,
+   "fr": "Je pense que on a toutes une fille autour de nous qui rêve d'avoir le Dyson Airwrap, mais financièrement voilà, c'est hors de prix.",
+   "zh": "我想我们身边都有梦想拥有一台戴森Airwrap的女孩，但经济上来说，它实在太贵了。",
+   "words": [
+    {
+     "w": "hors de prix",
+     "lemma": "hors de prix",
+     "pos": "loc.",
+     "zh": "价格昂贵，天价",
+     "ipa": "ɔʁ də pʁi",
+     "def": "extrêmement cher",
+     "ex_fr": "Ce restaurant est bon mais totalement hors de prix.",
+     "ex_zh": "这家餐厅很好吃，但价格贵得离谱。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 44
+  },
+  {
+   "start": 240.09,
+   "end": 246.39,
+   "fr": "Et donc on a cherché pendant longtemps des alternatives. J'ai l'alternative, c'est le FlexStyle de chez Shark. Euh ben d'ailleurs, j'ai fait mes boucles avec hein.",
+   "zh": "所以我们找了很久的平替。我找到替代品了，就是Shark的FlexStyle。顺便说一下，我的卷发就是用它卷的呢。",
+   "words": [
+    {
+     "w": "alternatives",
+     "lemma": "alternative",
+     "pos": "n.f.",
+     "zh": "替代品，替代方案",
+     "ipa": "altɛʁnativ",
+     "def": "autre choix ou autre solution possible",
+     "ex_fr": "Le vélo est une excellente alternative au métro.",
+     "ex_zh": "骑自行车是替代地铁的一个绝佳选择。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "boucles",
+     "lemma": "boucle",
+     "pos": "n.f.",
+     "zh": "卷发",
+     "ipa": "bukl",
+     "def": "mèche de cheveux courbée ou ondulée",
+     "ex_fr": "Elle a de jolies boucles naturelles.",
+     "ex_zh": "她有一头好看的天然卷发。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 45
+  },
+  {
+   "start": 246.39,
+   "end": 252.59,
+   "fr": "En fait, voilà, si vous voulez un... si vous voulez voir ce que ça donne, c'est le même résultat que Dyson.",
+   "zh": "其实，如果你想看看效果的话，它和戴森的效果一模一样。",
+   "words": [
+    {
+     "w": "ce que ça donne",
+     "lemma": "donner",
+     "pos": "loc.",
+     "zh": "呈现的效果",
+     "ipa": "dɔne",
+     "def": "produire un effet ou un certain résultat visible",
+     "ex_fr": "Regarde ce que donne cette couleur sur le mur.",
+     "ex_zh": "看看这个颜色刷在墙上的实际效果。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 46
+  },
+  {
+   "start": 252.59,
+   "end": 257.49,
+   "fr": "Je dirais juste qu'il fait plus de bruit, qu'il est un petit peu moins ergonomique dans l'utilisation.",
+   "zh": "我只想说它的噪音稍微大一点，使用起来的人体工学设计稍逊一筹。",
+   "words": [
+    {
+     "w": "ergonomique",
+     "lemma": "ergonomique",
+     "pos": "adj.",
+     "zh": "符合人体工程学的，好操作的",
+     "ipa": "ɛʁɡɔnɔmik",
+     "def": "conçu pour être adapté au corps et facile à utiliser",
+     "ex_fr": "Cette chaise de bureau est très ergonomique.",
+     "ex_zh": "这把办公椅非常符合人体工学。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 47
+  },
+  {
+   "start": 257.49,
+   "end": 261.89,
+   "fr": "Mais alors franchement, je chipote pour deux fois moins cher. Euh ça vaut totalement le coup.",
+   "zh": "但说实话，价格便宜了一半，我这纯属吹毛求疵。这完全值得入手。",
+   "words": [
+    {
+     "w": "chipote",
+     "lemma": "chipoter",
+     "pos": "v.",
+     "zh": "吹毛求疵，挑剔",
+     "ipa": "ʃipɔte",
+     "def": "faire des remarques ou des difficultés pour des détails sans importance",
+     "ex_fr": "Ne chipote pas pour quelques centimes.",
+     "ex_zh": "别为了几分钱斤斤计较了。",
+     "cefr": "B2",
+     "cat": "slang"
+    }
+   ],
+   "i": 48
+  },
+  {
+   "start": 261.89,
+   "end": 265.99,
+   "fr": "Alors il y a plusieurs brosses. Il y a aussi celle-ci, hop, pour faire des brushings.",
+   "zh": "它配有好几个刷头。还有这一个，瞧，用来做吹风造型的。",
+   "words": [
+    {
+     "w": "brushings",
+     "lemma": "brushing",
+     "pos": "n.m.",
+     "zh": "吹风造型，吹整",
+     "ipa": "bʁœʃiŋ",
+     "def": "coiffage des cheveux réalisé à la brosse et au sèche-cheveux",
+     "ex_fr": "Elle va chez le coiffeur pour faire un brushing.",
+     "ex_zh": "她去理发店做吹风造型。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 49
+  },
+  {
+   "start": 265.99,
+   "end": 267.39,
+   "fr": "Et vous avez une petite brosse comme ça.",
+   "zh": "还有这样一个像这样的小刷子。",
+   "words": [],
+   "i": 50
+  },
+  {
+   "start": 267.39,
+   "end": 272.79,
+   "fr": "Ça, c'est la brosse anti-frisottis. Donc en fait, vous savez passer au-dessus de votre tête comme ça et ça retire vos frisottis.",
+   "zh": "这是防毛躁刷。所以实际上，你可以像这样在头上梳过去，它就能消除毛躁。",
+   "words": [
+    {
+     "w": "frisottis",
+     "lemma": "frisotti",
+     "pos": "n.m.",
+     "zh": "毛躁发丝 / 小卷发",
+     "ipa": "fʁizɔti",
+     "def": "petite mèche de cheveux rebelle ou frisée",
+     "ex_fr": "L'humidité fait apparaître des frisottis.",
+     "ex_zh": "空气潮湿让头发毛躁起微卷。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 51
+  },
+  {
+   "start": 272.79,
+   "end": 277.89,
+   "fr": "Je l'utilise jamais, je devrais. En fait, il a aussi une fonction sèche-cheveux,",
+   "zh": "我从不用它，但我应该用用的。其实它还有吹风机功能，",
+   "words": [
+    {
+     "w": "sèche-cheveux",
+     "lemma": "sèche-cheveux",
+     "pos": "n.m.",
+     "zh": "吹风机",
+     "ipa": "sɛʃʃəvø",
+     "def": "appareil électrique pour sécher les cheveux",
+     "ex_fr": "J'ai oublié mon sèche-cheveux à l'hôtel.",
+     "ex_zh": "我把吹风机忘在酒店了。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 52
+  },
+  {
+   "start": 277.89,
+   "end": 283.59,
+   "fr": "mais je ne comprends rien à comment ça fonctionne. Ah ben oui, mais il se tourne dans l'autre sens. Voilà. Comme ça. Pof.",
+   "zh": "但我完全搞不懂它是怎么工作的。啊对了，它是往另一个方向转的。看，就像这样。叮！",
+   "words": [
+    {
+     "w": "ne comprends rien",
+     "lemma": "ne comprendre rien à",
+     "pos": "loc.v.",
+     "zh": "完全不懂 / 一无所知",
+     "ipa": "nə kɔ̃pʁɑ̃dʁə ʁjɛ̃ a",
+     "def": "ne saisir absolument rien à quelque chose",
+     "ex_fr": "Je ne comprends rien à ce problème de maths.",
+     "ex_zh": "我对这道数学题一窍不通。",
+     "cefr": "A2",
+     "cat": "pattern"
+    }
+   ],
+   "i": 53
+  },
+  {
+   "start": 283.59,
+   "end": 288.59,
+   "fr": "Il fait aussi sèche-cheveux. Bon, du coup, je n'ai pas utilisé la fonction sèche-cheveux parce que je viens de découvrir avec vous comment ça...",
+   "zh": "它也能当吹风机用。好吧，所以我刚才没用吹风机功能，因为我是刚才和你们一起才发现它是怎么……",
+   "words": [
+    {
+     "w": "du coup",
+     "lemma": "du coup",
+     "pos": "adv.",
+     "zh": "因此 / 所以",
+     "ipa": "dy ku",
+     "def": "par conséquent, alors",
+     "ex_fr": "Il pleuvait, du coup nous sommes restés à la maison.",
+     "ex_zh": "当时下雨了，所以我们就呆在家里。",
+     "cefr": "B1",
+     "cat": "interj"
+    }
+   ],
+   "i": 54
+  },
+  {
+   "start": 288.59,
+   "end": 298.69,
+   "fr": "...fonctionnait. Mais je l'aime vraiment beaucoup et euh si euh votre sœur, votre copine, votre fille, votre maman, que sais-je, adore se faire des brushings,",
+   "zh": "……运作的。但我真的非常喜欢它。如果你的姐妹、女友、女儿、妈妈什么的特别喜欢吹造型，",
+   "words": [
+    {
+     "w": "que sais-je",
+     "lemma": "que sais-je",
+     "pos": "loc.",
+     "zh": "诸如此类 / 我哪知道还有什么",
+     "ipa": "kə sɛ ʒ",
+     "def": "formule pour abréger une liste sans tout citer",
+     "ex_fr": "Achète des pommes, des poires ou que sais-je encore.",
+     "ex_zh": "买点苹果、梨子什么的随便哪种都行。",
+     "cefr": "B2",
+     "cat": "pattern"
+    },
+    {
+     "w": "brushings",
+     "lemma": "brushing",
+     "pos": "n.m.",
+     "zh": "吹风造型 / 吹发",
+     "ipa": "bʁœʃiŋ",
+     "def": "coiffage des cheveux réalisé à la brosse et au sèche-cheveux",
+     "ex_fr": "Elle va chez le coiffeur pour faire un brushing.",
+     "ex_zh": "她去理发店做吹风造型。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 55
+  },
+  {
+   "start": 298.69,
+   "end": 304.99,
+   "fr": "c'est un super investissement. Prêt attention, si c'est pour se boucler les cheveux une fois par an, bon ça vaut pas trop le coup. Dans ces cas-là, vous vous...",
+   "zh": "这是一个超级划算的投资。不过注意，如果一年才烫卷一次头发，那就不太值得了。在这种情况下，你……",
+   "words": [
+    {
+     "w": "investissement",
+     "lemma": "investissement",
+     "pos": "n.m.",
+     "zh": "投资",
+     "ipa": "ɛ̃vɛstismɑ̃",
+     "def": "dépense d'argent importante mais utile sur le long terme",
+     "ex_fr": "Acheter un bon ordinateur est un vrai investissement.",
+     "ex_zh": "买一台好电脑是一笔实在的长期投入。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "vaut pas trop le coup",
+     "lemma": "valoir le coup",
+     "pos": "loc.v.",
+     "zh": "不太划算 / 不太值得",
+     "ipa": "valwaʁ lə ku",
+     "def": "mériter qu'on s'y intéresse ou qu'on dépense pour cela",
+     "ex_fr": "Ce film vaut vraiment le coup d'œil.",
+     "ex_zh": "这部电影真的很值得一看。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 56
+  },
+  {
+   "start": 304.99,
+   "end": 310.19,
+   "fr": "...faites des boucles sans chaleur avec votre ceinture de peignoir ou le boucleur Babyliss que vous avez déjà depuis 10 ans. Mais si vous faites des...",
+   "zh": "……可以用浴袍腰带做无热卷发，或者用你已经用了10年的Babyliss卷发棒。但如果你像我一样……",
+   "words": [
+    {
+     "w": "boucleur",
+     "lemma": "boucleur",
+     "pos": "n.m.",
+     "zh": "卷发器 / 卷发棒",
+     "ipa": "buklœʁ",
+     "def": "appareil chauffant conçu pour friser ou boucler les cheveux",
+     "ex_fr": "Elle s'est brûlé le doigt avec son boucleur.",
+     "ex_zh": "她用卷发棒烫到了手指。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 57
+  },
+  {
+   "start": 310.19,
+   "end": 315.29,
+   "fr": "...brushings deux trois fois par semaine comme moi, ça c'est vraiment une pépite. Vous allez gagner un temps fou. Ce...",
+   "zh": "……每周吹两三次造型，这绝对是个宝藏好物。你会节省大量时间。今天……",
+   "words": [
+    {
+     "w": "pépite",
+     "lemma": "pépite",
+     "pos": "n.f.",
+     "zh": "宝藏 / 极好的东西",
+     "ipa": "pepit",
+     "def": "chose ou personne d'une grande valeur ou d'une qualité rare",
+     "ex_fr": "Ce petit restaurant de quartier est une vraie pépite.",
+     "ex_zh": "这家街角小餐馆真是一块难得的宝藏。",
+     "cefr": "B2",
+     "cat": "slang"
+    },
+    {
+     "w": "gagner un temps fou",
+     "lemma": "gagner un temps fou",
+     "pos": "loc.v.",
+     "zh": "节省大量时间",
+     "ipa": "ɡaɲe œ̃ tɑ̃ fu",
+     "def": "économiser énormément de temps",
+     "ex_fr": "En prenant le métro direct, on a gagné un temps fou.",
+     "ex_zh": "坐直达地铁让我们节省了大量时间。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 58
+  },
+  {
+   "start": 315.29,
+   "end": 320.49,
+   "fr": "...matin, j'ai mis j'ai calculé, j'ai mis 7 minutes à faire mes cheveux en comptant le temps de préparation, c'est-à-dire le...",
+   "zh": "……早上我算了一下，算上准备时间，我只花了7分钟做头发，也就是……",
+   "words": [],
+   "i": 59
+  },
+  {
+   "start": 320.49,
+   "end": 325.79,
+   "fr": "...brossage, mettre un thermoprotecteur, euh mettre les produits pour que mes boucles tiennent. Donc ouais, ça vaut...",
+   "zh": "……梳头、涂防烫喷雾、涂抹定型产品。所以是的，非常……",
+   "words": [
+    {
+     "w": "thermoprotecteur",
+     "lemma": "thermoprotecteur",
+     "pos": "n.m.",
+     "zh": "防热/防烫护发产品",
+     "ipa": "tɛʁmopʁotɛktœʁ",
+     "def": "Produit servant à protéger les cheveux de la chaleur.",
+     "ex_fr": "Applique un thermoprotecteur avant le lissage.",
+     "ex_zh": "在拉直头发前涂抹抗热护发喷雾。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 60
+  },
+  {
+   "start": 325.79,
+   "end": 331.19,
+   "fr": "...vraiment le coup. Toujours dans les cheveux parce que je sais qu'il y a la team cheveux brushingués comme moi.",
+   "zh": "……值得。还在头发这个话题，因为我知道有像我一样的“吹发派”。",
+   "words": [
+    {
+     "w": "team",
+     "lemma": "team",
+     "pos": "n.f.",
+     "zh": "阵营 / 派别",
+     "ipa": "tim",
+     "def": "Groupe ou équipe (terme emprunté à l'anglais).",
+     "ex_fr": "Tu es plutôt team thé ou team café ?",
+     "ex_zh": "你是茶派还是咖啡派？",
+     "cefr": "B1",
+     "cat": "slang"
+    }
+   ],
+   "i": 61
+  },
+  {
+   "start": 331.19,
+   "end": 336.89,
+   "fr": "D'ailleurs apparemment, ça se dit même pas brushing, apparemment c'est un blowout. Mais bref, nous on dit brushing. Laissez-nous avec notre...",
+   "zh": "顺便说一句，据说话这甚至不叫brushing，据说是blowout。但总之，我们叫brushing。让我们保留我们的……",
+   "words": [],
+   "i": 62
+  },
+  {
+   "start": 336.89,
+   "end": 341.99,
+   "fr": "...brushing. Voilà, sinon il y a la team lissage. Qu'est-ce que j'ai pu me lisser les cheveux quand j'étais plus jeune.",
+   "zh": "……brushing吧。好啦，不然还有拉直派。我年轻的时候可没少把头发拉直！",
+   "words": [
+    {
+     "w": "lissage",
+     "lemma": "lissage",
+     "pos": "n.m.",
+     "zh": "直发 / 拉直",
+     "ipa": "lisaʒ",
+     "def": "Action de rendre les cheveux très lisses.",
+     "ex_fr": "Ce lissage rend les cheveux doux et brillants.",
+     "ex_zh": "这次拉直让头发变得柔顺有光泽。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 63
+  },
+  {
+   "start": 341.99,
+   "end": 346.39,
+   "fr": "D'ailleurs, ça m'arrive de le faire encore parfois. Et donc pour ça, je vous recommande vraiment le lisseur GHD. Bon...",
+   "zh": "顺便说，我现在偶尔还会做。所以为此，我真的非常推荐GHD直发器。嗯……",
+   "words": [
+    {
+     "w": "lisseur",
+     "lemma": "lisseur",
+     "pos": "n.m.",
+     "zh": "直发器 / 直板夹",
+     "ipa": "lisœʁ",
+     "def": "Appareil chauffant pour lisser les cheveux.",
+     "ex_fr": "Elle a acheté un nouveau lisseur très performant.",
+     "ex_zh": "她买了一款非常好用的新直发器。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 64
+  },
+  {
+   "start": 346.39,
+   "end": 353.99,
+   "fr": "...alors GHD, c'est vraiment notre empire romain quand on pense cheveux. Euh j'ai pas mal de boucleurs de chez eux, mon lisseur que j'aime beaucoup. Et...",
+   "zh": "……说到头发，GHD简直是我们的“罗马帝国”（常念念不忘的事物）。我有不少他家的卷发器，还有我非常喜欢的直发器。而……",
+   "words": [
+    {
+     "w": "empire romain",
+     "lemma": "empire romain",
+     "pos": "loc.n.",
+     "zh": "罗马帝国 (比喻念念不忘或常挂在嘴边的事情)",
+     "ipa": "ɑ̃piʁ ʁɔmɛ̃",
+     "def": "Sujet ou passion auquel on pense constamment.",
+     "ex_fr": "La mode des années 90, c'est mon empire romain.",
+     "ex_zh": "90年代的时尚是我时刻都在关注和思考的事。",
+     "cefr": "C1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 65
+  },
+  {
+   "start": 353.99,
+   "end": 361.09,
+   "fr": "...celui-ci, c'est le GHD Sculpt et il est vraiment top parce qu'en fait, je sais pas, je crois qu'il y a comme une espèce d'intelligence artificielle dans le...",
+   "zh": "……这款是GHD Sculpt，真的非常棒，因为其实我不知道，我觉得直发器里好像有一种人工智能……",
+   "words": [],
+   "i": 66
+  },
+  {
+   "start": 361.09,
+   "end": 367.39,
+   "fr": "...lisseur. Ça veut dire qu'il va analyser votre cheveux et il va adapter la température et donc ça ne chauffe quasiment pas et c'est censé ne...",
+   "zh": "……直发器。这意味着它会分析你的头发并调节温度，所以几乎不会发烫，据说是为了几乎不……",
+   "words": [
+    {
+     "w": "quasiment",
+     "lemma": "quasiment",
+     "pos": "adv.",
+     "zh": "几乎",
+     "ipa": "kazimɑ̃",
+     "def": "Presque ; à peu de chose près.",
+     "ex_fr": "J'ai quasiment terminé mes devoirs.",
+     "ex_zh": "我几乎完成了我的作业。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 67
+  },
+  {
+   "start": 367.39,
+   "end": 372.89,
+   "fr": "...quasiment pas les abîmer, même si c'est ce qu'ils disent. Je vais pas vous dire quelque chose comme ça parce que forcément il de la chaleur donc ce n'est...",
+   "zh": "……损伤头发，虽然他们是这么宣称的。我不会跟你们保证这种话，因为肯定是有热量的，所以这并非完全……",
+   "words": [
+    {
+     "w": "abîmer",
+     "lemma": "abîmer",
+     "pos": "v.",
+     "zh": "损坏 / 损伤",
+     "ipa": "abime",
+     "def": "Endommager ou détériorer quelque chose.",
+     "ex_fr": "La chaleur du soleil peut abîmer la peau.",
+     "ex_zh": "阳光的暴晒可能会损伤皮肤。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 68
+  },
+  {
+   "start": 372.89,
+   "end": 376.89,
+   "fr": "...pas neutre. En tout cas, c'est vrai que quand je me lisse les cheveux avec, ça ne ressemble pas de la paille quoi. Et...",
+   "zh": "……无害。不管怎样，用它拉直头发后，头发确实看起来不像干草那样糟糕。而且……",
+   "words": [
+    {
+     "w": "paille",
+     "lemma": "paille",
+     "pos": "n.f.",
+     "zh": "干草 / 枯黄毛躁的发丝",
+     "ipa": "paj",
+     "def": "Tige sèche (qualifie des cheveux très secs).",
+     "ex_fr": "Mes cheveux secs ressemblent à de la paille.",
+     "ex_zh": "我干枯的头发看起来像稻草一样。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 69
+  },
+  {
+   "start": 376.89,
+   "end": 381.1,
+   "fr": "...ça c'est pareil un lisseur c'est un super investissement parce qu'on le garde 10 15 ans et pour le coup je crois...",
+   "zh": "……直发器也一样，是一笔非常划算的投资，因为可以用10到15年，而且说实话我觉得……",
+   "words": [
+    {
+     "w": "pour le coup",
+     "lemma": "pour le coup",
+     "pos": "loc.adv.",
+     "zh": "这一次 / 确实",
+     "ipa": "puʁ lə ku",
+     "def": "Pour cette fois ; dans cette situation précise.",
+     "ex_fr": "Pour le coup, il a tout à fait raison.",
+     "ex_zh": "这一次，他完全说得对。",
+     "cefr": "B2",
+     "cat": "interj"
+    }
+   ],
+   "i": 70
+  },
+  {
+   "start": 381.1,
+   "end": 384.89,
+   "fr": "...que c'est l'un des lisseurs sur le marché qui abîme le moins les cheveux donc c'est ça le plus important.",
+   "zh": "……这是市面上最不伤发质的直发器之一，所以这才是最重要的。",
+   "words": [],
+   "i": 71
+  },
+  {
+   "start": 384.89,
+   "end": 391.3,
+   "fr": "Ensuite, il y a un cadeau que je trouve trop sympa à faire, c'est tout ce qui est petit col, vous voyez comme ça.",
+   "zh": "另外，我觉得有一个很适合送礼的东西，就是各种小假领/领圈，你们看，就像这样。",
+   "words": [
+    {
+     "w": "col",
+     "lemma": "col",
+     "pos": "n.m.",
+     "zh": "衣领 / 领圈",
+     "ipa": "kɔl",
+     "def": "Partie d'un vêtement qui entoure le cou.",
+     "ex_fr": "Son manteau a un col en fourrure.",
+     "ex_zh": "他的大衣带有一个毛领。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 72
+  },
+  {
+   "start": 391.3,
+   "end": 394.39,
+   "fr": "Évidemment on connaît les écharpes mais les cols ça ajoute vraiment quelque...",
+   "zh": "当然，我们都知道围巾，但领圈真的能增加一些……",
+   "words": [],
+   "i": 73
+  },
+  {
+   "start": 394.39,
+   "end": 398.1,
+   "fr": "...chose, parce qu'en fait ça remplace l'écharpe. Hop, on le met comme ça.",
+   "zh": "……东西，因为实际上它能代替围巾。看，像这样套上就行。",
+   "words": [
+    {
+     "w": "remplace",
+     "lemma": "remplacer",
+     "pos": "v.",
+     "zh": "替代，取代",
+     "ipa": "ʁɑ̃plase",
+     "def": "Prendre la place de quelque chose.",
+     "ex_fr": "Ce foulard léger peut remplacer une grosse écharpe.",
+     "ex_zh": "这条轻便的丝巾可以代替厚重的围巾。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "écharpe",
+     "lemma": "écharpe",
+     "pos": "n.f.",
+     "zh": "围巾",
+     "ipa": "eʃaʁp",
+     "def": "Bande de tissu chaude portée autour du cou.",
+     "ex_fr": "Mets une écharpe car il fait très froid dehors.",
+     "ex_zh": "戴上围巾，因为外面非常冷。",
+     "cefr": "A1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 74
+  },
+  {
+   "start": 398.1,
+   "end": 403.1,
+   "fr": "J'ai mon brushing, donc je ne vais pas vous montrer, mais c'est vraiment comme si vous aviez un gros col roulé et vous...",
+   "zh": "我做好了发型，所以就不给你们套上演示了，但效果真的就像穿了一件厚高领毛衣一样，而且你……",
+   "words": [
+    {
+     "w": "brushing",
+     "lemma": "brushing",
+     "pos": "n.m.",
+     "zh": "吹风造型",
+     "ipa": "bʁœʃiŋ",
+     "def": "coiffage des cheveux réalisé à la brosse et au sèche-cheveux",
+     "ex_fr": "Elle va chez le coiffeur pour faire un brushing.",
+     "ex_zh": "她去理发店做吹风造型。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "col roulé",
+     "lemma": "col roulé",
+     "pos": "n.m.",
+     "zh": "高领",
+     "ipa": "kɔl ʁule",
+     "def": "Col haut et ajusté qui se rabat sur le cou.",
+     "ex_fr": "En hiver, j'adore porter des pulls à col roulé.",
+     "ex_zh": "冬天我非常喜欢穿高领毛衣。",
+     "cefr": "A2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 75
+  },
+  {
+   "start": 403.1,
+   "end": 408.39,
+   "fr": "...pouvez vraiment trouver des beaux. Regardez les boutons comme c'est trop joli. Oh là là, celui-ci c'est un Rouje.",
+   "zh": "……真的能淘到好看的。看看这些扣子，太漂亮了！天啊，这款是Rouje的。",
+   "words": [
+    {
+     "w": "boutons",
+     "lemma": "bouton",
+     "pos": "n.m.",
+     "zh": "纽扣",
+     "ipa": "butɔ̃",
+     "def": "Petit objet servant à fermer un vêtement.",
+     "ex_fr": "Le bouton de sa chemise se détache.",
+     "ex_zh": "他衬衫上的纽扣要掉了。",
+     "cefr": "A1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 76
+  },
+  {
+   "start": 408.39,
+   "end": 411.0,
+   "fr": "Pour pas que vous ayez à chercher, je vous mets tous les liens en description.",
+   "zh": "为了省去大家搜寻的麻烦，我把所有链接都放在描述栏里了。",
+   "words": [
+    {
+     "w": "description",
+     "lemma": "description",
+     "pos": "n.f.",
+     "zh": "（视频）描述栏，简介",
+     "ipa": "dɛskʁipsjɔ̃",
+     "def": "Texte explicatif sous une vidéo ou un article.",
+     "ex_fr": "Le lien de réservation se trouve dans la description.",
+     "ex_zh": "预订链接位于简介栏中。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 77
+  },
+  {
+   "start": 411.0,
+   "end": 417.39,
+   "fr": "Donc tout ce qui est col comme ça c'est un super cadeau. Évidemment celui-ci est assez cher parce que c'est Rouje, mais vous en trouvez à plusieurs prix...",
+   "zh": "所以像这种假领圈都是绝佳的礼物。当然这款挺贵的，因为是Rouje的，但你能找到各种不同价位的……",
+   "words": [
+    {
+     "w": "Évidemment",
+     "lemma": "évidemment",
+     "pos": "adv.",
+     "zh": "显而易见地，当然",
+     "ipa": "evidamɑ̃",
+     "def": "De toute évidence ; bien sûr.",
+     "ex_fr": "Évidemment, nous serons ravis de vous accueillir.",
+     "ex_zh": "显而易见，我们会非常高兴接待您。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 78
+  },
+  {
+   "start": 417.39,
+   "end": 422.3,
+   "fr": "...et ça c'est pareil. Enfin moi on m'offre ça, je trouve que c'est trop mignon et c'est le truc super utile qu'on met tous les jours.",
+   "zh": "……这个也是一样的道理。如果有人送我这个，我觉得超可爱，而且是每天都能用上的超实用小物。",
+   "words": [
+    {
+     "w": "utile",
+     "lemma": "utile",
+     "pos": "adj.",
+     "zh": "有用的，实用的",
+     "ipa": "ytil",
+     "def": "Qui sert à quelque chose ; pratique.",
+     "ex_fr": "C'est un cadeau à la fois joli et utile.",
+     "ex_zh": "这是一份既美观又实用的礼物。",
+     "cefr": "A1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 79
+  },
+  {
+   "start": 422.3,
+   "end": 426.1,
+   "fr": "Ensuite pour tout ce qui est bijoux, j'ai découvert une marque que j'aime beaucoup qui s'appelle Sigal.",
+   "zh": "接下来关于首饰，我发现了一个我很喜欢的品牌叫Sigal。",
+   "words": [
+    {
+     "w": "bijoux",
+     "lemma": "bijou",
+     "pos": "n.m.",
+     "zh": "珠宝，首饰",
+     "ipa": "biʒu",
+     "def": "Objet d'ornement précieux porté sur le corps.",
+     "ex_fr": "Elle adore porter des bijoux en argent.",
+     "ex_zh": "她非常喜欢佩戴银首饰。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 80
+  },
+  {
+   "start": 426.1,
+   "end": 433.5,
+   "fr": "Ils font des bagues magnifiques, les colliers aussi. Bon c'est du bijoux fantaisie mais je trouve que ça reste du très beau bijoux donc ça j'aime bien...",
+   "zh": "他们家的戒指做得很绝，项链也是。虽然是时尚首饰，但我认为依然是很精致好看的首饰，所以我挺喜欢的……",
+   "words": [
+    {
+     "w": "bijoux fantaisie",
+     "lemma": "bijou fantaisie",
+     "pos": "n.m.",
+     "zh": "时尚首饰，人造首饰",
+     "ipa": "biʒu fɑ̃tɛzi",
+     "def": "Bijou fait de matériaux non précieux.",
+     "ex_fr": "Cette boutique propose de très beaux bijoux fantaisie.",
+     "ex_zh": "这家小店提供极其漂亮的时尚饰品。",
+     "cefr": "B1",
+     "cat": "colloc"
+    },
+    {
+     "w": "magnifiques",
+     "lemma": "magnifique",
+     "pos": "adj.",
+     "zh": "精美的，极好的",
+     "ipa": "maɲifik",
+     "def": "Extrêmement beau ; superbe.",
+     "ex_fr": "Ce paysage de montagne est magnifique.",
+     "ex_zh": "这片山景真是太美了。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 81
+  },
+  {
+   "start": 433.5,
+   "end": 436.89,
+   "fr": "...et j'ai mis cette bague de chez Sigal sur ma liste, voilà.",
+   "zh": "……我就把Sigal的这款戒指放进我的心愿单了，嗯。",
+   "words": [
+    {
+     "w": "bague",
+     "lemma": "bague",
+     "pos": "n.f.",
+     "zh": "戒指",
+     "ipa": "baɡ",
+     "def": "Bijou en forme de cercle porté au doigt.",
+     "ex_fr": "Il lui a offert une bague d'engagement.",
+     "ex_zh": "他送给了她一枚求婚戒指。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 82
+  },
+  {
+   "start": 436.89,
+   "end": 442.1,
+   "fr": "Et ensuite j'ai vu que là Jeanne Damas, donc la créatrice de Rouje — vous savez que j'aime Rouje, hein, voilà...",
+   "zh": "然后我注意到Rouje的创始人Jeanne Damas——你们知道我超喜欢Rouje的对吧，看吧……",
+   "words": [
+    {
+     "w": "créatrice",
+     "lemma": "créateur",
+     "pos": "n.f.",
+     "zh": "创始人，设计者",
+     "ipa": "kʁeatœʁ",
+     "def": "Personne qui conçoit des vêtements ou de la mode.",
+     "ex_fr": "Ce jeune créateur a présenté sa nouvelle collection.",
+     "ex_zh": "这位年轻的设计师展示了他的新系列。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 83
+  },
+  {
+   "start": 442.1,
+   "end": 448.5,
+   "fr": "...Je me suis habillée en Rouje, le col que je viens de vous montrer c'est un Rouje, a sorti une collaboration avec Agatha et elle fait des beaux bijoux.",
+   "zh": "……我今天就穿了Rouje，刚才给你们看的围脖也是Rouje的——她和Agatha推出了联名合作款，做出了很漂亮的首饰。",
+   "words": [
+    {
+     "w": "collaboration",
+     "lemma": "collaboration",
+     "pos": "n.f.",
+     "zh": "合作，联名",
+     "ipa": "kɔlabɔʁasjɔ̃",
+     "def": "Projet réalisé en commun par deux marques ou artistes.",
+     "ex_fr": "Cette collaboration entre les deux marques est un succès.",
+     "ex_zh": "这两个品牌之间的合作非常成功。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 84
+  },
+  {
+   "start": 448.5,
+   "end": 453.89,
+   "fr": "Donc ça fait très Rouje. Si jamais ça vous plaît ça vaut le coup d'aller faire un petit tour si c'est votre style.",
+   "zh": "风格非常有Rouje的感觉。如果你喜欢这种风格，值得顺便去逛一圈。",
+   "words": [
+    {
+     "w": "vaut le coup",
+     "lemma": "valoir le coup",
+     "pos": "loc.",
+     "zh": "值得（一试/一游）",
+     "ipa": "valwaʁ lə ku",
+     "def": "mériter qu'on s'y intéresse ou qu'on dépense pour cela",
+     "ex_fr": "Ce film vaut vraiment le coup d'œil.",
+     "ex_zh": "这部电影真的很值得一看。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 85
+  },
+  {
+   "start": 453.89,
+   "end": 456.19,
+   "fr": "Ensuite passons aux hommes. Ça je trouve que c'est tellement dur de faire des cadeaux pour les hommes.",
+   "zh": "接下来聊聊送男士的礼物。这个我觉得真的太难挑了。",
+   "words": [
+    {
+     "w": "passons aux",
+     "lemma": "passer à",
+     "pos": "v.",
+     "zh": "转到，切入",
+     "ipa": "pase a",
+     "def": "changer d'habitude pour adopter une nouvelle méthode ou chose",
+     "ex_fr": "Beaucoup de gens passent à la voiture électrique.",
+     "ex_zh": "许多人转用电动车了。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 86
+  },
+  {
+   "start": 456.19,
+   "end": 463.19,
+   "fr": "Ce que j'aime bien offrir à mon chéri un cadeau comme ça, mais je trouve que c'est aussi des beaux cadeaux de Noël. Ce sont les tops en maille de chez Massimo Dutti.",
+   "zh": "我平时很喜欢送我男朋友这类礼物，而且我觉得这也是很棒的圣诞礼物，那就是Massimo Dutti的针织上衣。",
+   "words": [
+    {
+     "w": "chéri",
+     "lemma": "chéri",
+     "pos": "n.m.",
+     "zh": "亲爱的（伴侣）",
+     "ipa": "ʃeʁi",
+     "def": "Terme d'affection pour désigner son partenaire.",
+     "ex_fr": "Mon chéri m'a préparé un super petit-déjeuner.",
+     "ex_zh": "我的亲爱的为我准备了一顿丰盛的早餐。",
+     "cefr": "A1",
+     "cat": "vocab"
+    },
+    {
+     "w": "maille",
+     "lemma": "maille",
+     "pos": "n.f.",
+     "zh": "针织衫，针织织物",
+     "ipa": "maj",
+     "def": "Tissu tricoté (pulls, gilets, tops).",
+     "ex_fr": "J'aime porter des hauts en maille en automne.",
+     "ex_zh": "我喜欢在秋天穿针织上衣。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 87
+  },
+  {
+   "start": 463.19,
+   "end": 468.69,
+   "fr": "Je trouve que Massimo Dutti pour les hommes c'est tellement chic. Ils ont des pulls avec des zips, des polos en maille.",
+   "zh": "我觉得Massimo Dutti的男装真的太优雅得体了。他们有带拉链的针织衫、针织Polo衫。",
+   "words": [
+    {
+     "w": "chic",
+     "lemma": "chic",
+     "pos": "adj.",
+     "zh": "别致的，时髦高雅的",
+     "ipa": "ʃik",
+     "def": "Élégant et de bon goût.",
+     "ex_fr": "Elle porte une tenue très chic ce soir.",
+     "ex_zh": "她今晚穿着一身非常典雅得体的衣服。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "zips",
+     "lemma": "zip",
+     "pos": "n.m.",
+     "zh": "拉链",
+     "ipa": "zip",
+     "def": "Fermeture éclair d'un vêtement.",
+     "ex_fr": "Le zip de ce manteau est facile à fermer.",
+     "ex_zh": "这件外套的拉链很好拉。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 88
+  },
+  {
+   "start": 468.69,
+   "end": 478.1,
+   "fr": "Vous en sortirez pour 50-70 € et je trouve que sur un homme c'est très élégant, c'est très joli, les finitions sont belles.",
+   "zh": "一件大概在50到70欧之间，我觉得男士穿起来非常优雅大方，剪裁细节做工都很赞。",
+   "words": [
+    {
+     "w": "élégant",
+     "lemma": "élégant",
+     "pos": "adj.",
+     "zh": "优雅的，得体的",
+     "ipa": "eleɡɑ̃",
+     "def": "Qui a de la grâce, du style et du soin.",
+     "ex_fr": "Il est toujours très élégant dans ses costumes.",
+     "ex_zh": "他穿西装时总是显得非常优雅高大。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "finitions",
+     "lemma": "finition",
+     "pos": "n.f.",
+     "zh": "收尾做工，细节处理",
+     "ipa": "finisjɔ̃",
+     "def": "Détail de fabrication montrant la qualité d'un objet.",
+     "ex_fr": "Les finitions de ce sac en cuir sont impeccables.",
+     "ex_zh": "这款皮包的做工细节无可挑剔。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 89
+  },
+  {
+   "start": 478.1,
+   "end": 482.39,
+   "fr": "Ensuite un cadeau qui peut être sympa pour un homme, c'est tout ce qui est skin care.",
+   "zh": "另外，送男士挺合适的一类礼物就是护肤品。",
+   "words": [
+    {
+     "w": "skin care",
+     "lemma": "skincare",
+     "pos": "n.f.",
+     "zh": "皮肤护理，护肤品",
+     "ipa": "skinkɛʁ",
+     "def": "Ensemble des soins cosmétiques pour la peau.",
+     "ex_fr": "Ma routine de skincare prend dix minutes.",
+     "ex_zh": "我的日常护肤流程需要十分钟。",
+     "cefr": "B1",
+     "cat": "term"
+    }
+   ],
+   "i": 90
+  },
+  {
+   "start": 482.39,
+   "end": 488.6,
+   "fr": "Alors si vous voulez un marketing masculin — parce qu'on les connaît ! —, je vous recommande la gamme Clarins Men.",
+   "zh": "如果你想要那种主打男士营销的产品——毕竟我们都了解男人嘛！——我推荐娇韵诗男士系列（Clarins Men）。",
+   "words": [
+    {
+     "w": "gamme",
+     "lemma": "gamme",
+     "pos": "n.f.",
+     "zh": "系列（产品）",
+     "ipa": "ɡam",
+     "def": "Ensemble de produits assortis d'une marque.",
+     "ex_fr": "Cette marque lance une nouvelle gamme hydratante.",
+     "ex_zh": "该品牌推出了一个新的保湿系列。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "recommande",
+     "lemma": "recommander",
+     "pos": "v.",
+     "zh": "推荐",
+     "ipa": "ʁəkɔmɑ̃de",
+     "def": "Conseiller vivement l'utilisation de quelque chose.",
+     "ex_fr": "Je vous recommande ce sérum pour le visage.",
+     "ex_zh": "我向您推荐这款面部精华。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 91
+  },
+  {
+   "start": 488.6,
+   "end": 495.5,
+   "fr": "J'en avais offert à mon papa et il était trop fan. De toute façon, Clarins de manière générale, c'est une de mes marques préférées. Elle est super.",
+   "zh": "我以前送给我爸爸一套，他超级喜欢。总之，娇韵诗整体上是我最喜欢的品牌之一，真的很好用。",
+   "words": [
+    {
+     "w": "de manière générale",
+     "lemma": "de manière générale",
+     "pos": "loc.",
+     "zh": "总体而言，通常",
+     "ipa": "də manjɛʁ ʒeneʁal",
+     "def": "Globalement ; dans la plupart des cas.",
+     "ex_fr": "De manière générale, je préfère les couleurs neutres.",
+     "ex_zh": "总体而言，我更喜欢中性色彩。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 92
+  },
+  {
+   "start": 495.5,
+   "end": 499.6,
+   "fr": "Après, je sais qu'il y a une marque de skincare aussi pour les hommes qui s'appelle Horace. Je n'ai pas eu de retour.",
+   "zh": "另外，我知道还有一个叫Horace的男士护肤品牌，但我还没收到反馈。",
+   "words": [
+    {
+     "w": "retour",
+     "lemma": "retour",
+     "pos": "n.m.",
+     "zh": "反馈，使用感受",
+     "ipa": "ʁətuʁ",
+     "def": "Avis ou commentaire sur l'essai d'un produit.",
+     "ex_fr": "Donne-moi ton retour après avoir essayé la crème.",
+     "ex_zh": "使用面霜后告诉我你的使用体验反馈。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 93
+  },
+  {
+   "start": 499.6,
+   "end": 504.6,
+   "fr": "Et après, si vous ne cherchez pas le marketing masculin, il y a tout ce qu'il y a autour.",
+   "zh": "然后，如果你不纠结于是否针对男士营销，选择空间就更大了。",
+   "words": [],
+   "i": 94
+  },
+  {
+   "start": 504.6,
+   "end": 511.2,
+   "fr": "Moi, je sais que mon chéri, là, je lui ai offert une gamme de chez Erborian. Il adore. Ça peut aussi faire plaisir, la skincare un peu coréenne...",
+   "zh": "我之前给我对象送了一套艾博妍（Erborian）的产品，他超级喜欢。送偏韩系一点的护肤品也很能让人高兴……",
+   "words": [
+    {
+     "w": "faire plaisir",
+     "lemma": "faire plaisir",
+     "pos": "loc.",
+     "zh": "令人高兴，讨人喜欢",
+     "ipa": "fɛʁ plɛziʁ",
+     "def": "Rendre quelqu'un joyeux en lui offrant quelque chose.",
+     "ex_fr": "Un petit cadeau peut vraiment faire plaisir.",
+     "ex_zh": "一份小礼物真的能让人感到高兴。",
+     "cefr": "A2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 95
+  },
+  {
+   "start": 511.2,
+   "end": 515.3,
+   "fr": "...ou si vous voulez quelque chose de pharmaceutique, tout ce qui est...",
+   "zh": "……或者如果你想找药妆类的，所有那些……",
+   "words": [
+    {
+     "w": "pharmaceutique",
+     "lemma": "pharmaceutique",
+     "pos": "adj.",
+     "zh": "药房的，药妆的",
+     "ipa": "faʁmasøtik",
+     "def": "Qui relève de la pharmacie ou des soins médicaux.",
+     "ex_fr": "J'achète mes soins dans le rayon pharmaceutique.",
+     "ex_zh": "我在医药专区购买我的护肤品。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 96
+  },
+  {
+   "start": 515.3,
+   "end": 522.2,
+   "fr": "Voilà, faut pas juste leur dire 'tiens, une crème hydratante'. Faut un petit peu leur expliquer pourquoi c'est intéressant d'utiliser ça et en général ça prend bien.",
+   "zh": "总之，不能光丢给他们一句‘给，保湿霜’。得稍微跟他们解释一下为什么要用这个，通常他们都会欣然接受的。",
+   "words": [
+    {
+     "w": "hydratante",
+     "lemma": "hydratant",
+     "pos": "adj.",
+     "zh": "保湿的",
+     "ipa": "idʁatɑ̃",
+     "def": "Qui apporte de l'eau à la peau.",
+     "ex_fr": "Il faut appliquer un soin hydratant matin et soir.",
+     "ex_zh": "每天早晚都需要涂抹保湿护肤品。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "ça prend bien",
+     "lemma": "prendre",
+     "pos": "v.",
+     "zh": "效果好，被顺利接受",
+     "ipa": "pʁɑ̃dʁ",
+     "def": "Fonctionner, rencontrer du succès ou être adopté.",
+     "ex_fr": "Cette nouvelle habitude commence à bien prendre.",
+     "ex_zh": "这个新习惯开始逐渐被接受并养成。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 97
+  },
+  {
+   "start": 522.2,
+   "end": 526.4,
+   "fr": "En tout cas, moi j'ai transformé tous les hommes autour de moi à la skincare.",
+   "zh": "反正我身边的男士全被我改造得开始护肤了。",
+   "words": [
+    {
+     "w": "transformé",
+     "lemma": "transformer",
+     "pos": "v.",
+     "zh": "改造，改变",
+     "ipa": "tʁɑ̃sfɔʁme",
+     "def": "Convertir ou inciter quelqu'un à adopter un usage.",
+     "ex_fr": "Elle a transformé toute sa famille aux soins naturels.",
+     "ex_zh": "她让全家人都改用了天然护肤品。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 98
+  },
+  {
+   "start": 526.4,
+   "end": 530.1,
+   "fr": "D'ailleurs, mon père m'a envoyé une photo ce matin avec sa crème Clarins terminée. Il me dit : 'Regarde...'.",
+   "zh": "顺便说一句，我爸今天早上还给我发了一张空瓶的娇韵诗面霜照片，跟我说：‘你看……’。",
+   "words": [
+    {
+     "w": "D'ailleurs",
+     "lemma": "d'ailleurs",
+     "pos": "adv.",
+     "zh": "顺便一提，此外",
+     "ipa": "dajœʁ",
+     "def": "Mot servant à introduire une information supplémentaire.",
+     "ex_fr": "D'ailleurs, as-tu aimé le cadeau que je t'ai offert ?",
+     "ex_zh": "顺便问一下，你喜欢我送你的礼物吗？",
+     "cefr": "B1",
+     "cat": "interj"
+    }
+   ],
+   "i": 99
+  },
+  {
+   "start": 530.1,
+   "end": 532.9,
+   "fr": "J'ai fini ma crème. Je lui dis bravo, c'est très très bien.",
+   "zh": "我用完了我的面霜。我夸奖了它，非常非常棒。",
+   "words": [],
+   "i": 100
+  },
+  {
+   "start": 532.9,
+   "end": 540.4,
+   "fr": "Ensuite, si je devais faire un cadeau à un homme, là, que ce soit mon chéri, mon papa, mon frère, je lui offrirais un parfum Guerlain.",
+   "zh": "接下来的话，如果我要送礼物给男士，无论是我的男朋友、爸爸还是哥哥，我都会送他一款娇兰香水。",
+   "words": [
+    {
+     "w": "offrirais",
+     "lemma": "offrir",
+     "pos": "v.",
+     "zh": "赠送，送礼",
+     "ipa": "ɔfʁiʁ",
+     "def": "Donner un présent à quelqu'un.",
+     "ex_fr": "Je vais lui offrir une écharpe pour son anniversaire.",
+     "ex_zh": "我要送他一条围巾作为生日礼物。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 101
+  },
+  {
+   "start": 540.4,
+   "end": 543.8,
+   "fr": "Alors moi, je suis fan de Guerlain, c'est vraiment mon parfumeur préféré.",
+   "zh": "我本人是娇兰的粉丝，它真的是我最喜欢的香水品牌。",
+   "words": [
+    {
+     "w": "parfumeur",
+     "lemma": "parfumeur",
+     "pos": "n.m.",
+     "zh": "调香师，香水品牌/商",
+     "ipa": "paʁfymœʁ",
+     "def": "Maison ou créateur spécialisé dans les parfums.",
+     "ex_fr": "Ce parfumeur créateur utilise des essences rares.",
+     "ex_zh": "这家调香品牌使用的是稀有香精。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 102
+  },
+  {
+   "start": 543.8,
+   "end": 550.6,
+   "fr": "Pourtant, j'ai testé vraiment beaucoup de parfums mais je suis sensible à Guerlain et ils ont tout un rayon homme.",
+   "zh": "尽管我确实试过很多香水，但我对娇兰情有独钟，而且他们有一个完整的男士专区。",
+   "words": [
+    {
+     "w": "rayon",
+     "lemma": "rayon",
+     "pos": "n.m.",
+     "zh": "货架，专区",
+     "ipa": "ʁɛjɔ̃",
+     "def": "Section spécialisée d'un magasin.",
+     "ex_fr": "Le rayon cosmétiques est situé à l'entrée.",
+     "ex_zh": "化妆品专区位于入口处。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 103
+  },
+  {
+   "start": 550.6,
+   "end": 556.8,
+   "fr": "À un moment, mon copain cherchait un nouveau parfum, il voulait un parfum un petit peu élaboré. Donc il avait regardé Le Labo.",
+   "zh": "有一次，我男朋友想找一款新香水，他想要一款稍微精细考究一点的香水，所以他之前看了 Le Labo。",
+   "words": [
+    {
+     "w": "élaboré",
+     "lemma": "élaboré",
+     "pos": "adj.",
+     "zh": "精致的，考究的",
+     "ipa": "elabɔʁe",
+     "def": "Complexe et fait avec beaucoup de soin.",
+     "ex_fr": "Ce parfum propose un mélange très élaboré.",
+     "ex_zh": "这款香水拥有非常香调丰富的特调组合。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 104
+  },
+  {
+   "start": 556.8,
+   "end": 561.5,
+   "fr": "Je me souviens plus trop des noms mais on était allé au Bon Marché voir tout ça. Oui, il y en avait qui sentaient bon mais c'était pas transcendant.",
+   "zh": "我不大记得那些名字了，但我们当时去了乐蓬马歇百货看这些。是的，有些闻起来不错，但并没有令人惊艳。",
+   "words": [
+    {
+     "w": "transcendant",
+     "lemma": "transcendant",
+     "pos": "adj.",
+     "zh": "卓越的，令人惊艳的",
+     "ipa": "tʁɑ̃sɑ̃dɑ̃",
+     "def": "Superbe, extraordinaire (souvent utilisé au négatif).",
+     "ex_fr": "Le résultat est bon, mais ce n'est pas transcendant.",
+     "ex_zh": "结果不错，但也算不上极其惊艳。",
+     "cefr": "C1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 105
+  },
+  {
+   "start": 561.5,
+   "end": 567.1,
+   "fr": "Et je lui ai dit : « Mais viens, je t'emmène chez Guerlain, à la boutique des Champs-Élysées, ils ont un choix énorme. »",
+   "zh": "我跟他说：“来吧，我带你去娇兰，去香榭丽舍大街的精品店，他们的选择超级多。”",
+   "words": [],
+   "i": 106
+  },
+  {
+   "start": 567.1,
+   "end": 572.1,
+   "fr": "Il me dit : « Mais non mais Guerlain, c'est ce qu'on voit en parfumerie. » Je lui dis : « Mais non, t'arrêtes pas à ce qu'il y a chez Marionnaud.",
+   "zh": "他跟我说：“不要啦，娇兰不就是普通香水店里常看到的那些嘛。”我跟他说：“别这样，不要局限于 Marionnaud 店里的那些。”",
+   "words": [],
+   "i": 107
+  },
+  {
+   "start": 572.1,
+   "end": 578.8,
+   "fr": "Viens, on va à la boutique des Champs-Élysées. Et en fait, ils ont une gamme gigantesque de parfums autant pour les femmes que pour les hommes.",
+   "zh": "走，我们去香榭丽舍大道的总店。实际上，不论是女香还是男香，他们的产品线都极其丰富。",
+   "words": [
+    {
+     "w": "gamme",
+     "lemma": "gamme",
+     "pos": "n.f.",
+     "zh": "系列，范围",
+     "ipa": "ɡam",
+     "def": "Ensemble de produits assortis d'une marque.",
+     "ex_fr": "Cette marque lance une nouvelle gamme hydratante.",
+     "ex_zh": "该品牌推出了一个新的保湿系列。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "gigantesque",
+     "lemma": "gigantesque",
+     "pos": "adj.",
+     "zh": "巨大的，庞大的",
+     "ipa": "ʒiɡɑ̃tɛsk",
+     "def": "Extrêmement grand ; immense.",
+     "ex_fr": "Ce magasin propose une sélection gigantesque.",
+     "ex_zh": "这家商店提供极其巨大的商品选择。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 108
+  },
+  {
+   "start": 578.8,
+   "end": 582.8,
+   "fr": "Et donc quand il est arrivé déjà dans celui-là, il a trouvé ça fantastique. Et en plus, il a commencé à sentir, il a dit : « Mais c'est vrai que c'est autre chose. »",
+   "zh": "所以当他进到那家店里时，他就觉得太棒了。而且当他开始试闻时，他说：“这确实完全不一样。”",
+   "words": [],
+   "i": 109
+  },
+  {
+   "start": 582.8,
+   "end": 587.3,
+   "fr": "Et en fait, les parfums Guerlain, ce sont des parfums qui m'envoûtent.",
+   "zh": "实际上，娇兰的香水都是那种让我迷恋无比的香水。",
+   "words": [
+    {
+     "w": "m'envoûtent",
+     "lemma": "envoûter",
+     "pos": "v.",
+     "zh": "使迷住，迷蛊",
+     "ipa": "ɑ̃vute",
+     "def": "Séduire totalement par son charme ou sa senteur.",
+     "ex_fr": "Son odeur de vanille m'a totalement envoûté.",
+     "ex_zh": "它的香草气息彻底把我迷住了。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 110
+  },
+  {
+   "start": 587.3,
+   "end": 591.5,
+   "fr": "D'ailleurs, je ne porte quasiment que du Guerlain. Et donc je l'ai converti aussi à Guerlain.",
+   "zh": "顺便说一句，我几乎只用娇兰。所以我也把他成功圈粉娇兰了。",
+   "words": [
+    {
+     "w": "quasiment",
+     "lemma": "quasiment",
+     "pos": "adv.",
+     "zh": "几乎，差不多",
+     "ipa": "kazimɑ̃",
+     "def": "Presque ; à peu de chose près.",
+     "ex_fr": "J'ai quasiment terminé mes devoirs.",
+     "ex_zh": "我几乎完成了我的作业。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "converti",
+     "lemma": "convertir",
+     "pos": "v.",
+     "zh": "使转变，使改变习惯",
+     "ipa": "kɔ̃vɛʁtiʁ",
+     "def": "Amener quelqu'un à adopter ses goûts.",
+     "ex_fr": "J'ai converti mon frère à la cosmétique bio.",
+     "ex_zh": "我已经把我弟弟也带得喜欢上有机护肤品了。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 111
+  },
+  {
+   "start": 591.5,
+   "end": 596.3,
+   "fr": "Et en plus, les flacons sont très beaux, il y a beaucoup de choix et je trouve que les odeurs, on ne les retrouve nulle part ailleurs.",
+   "zh": "而且瓶身很漂亮，选择很多，我觉得那些香味在其他任何地方都找不到。",
+   "words": [
+    {
+     "w": "flacons",
+     "lemma": "flacon",
+     "pos": "n.m.",
+     "zh": "香水瓶，小瓶",
+     "ipa": "flakɔ̃",
+     "def": "Petite bouteille élégante pour parfum ou soin.",
+     "ex_fr": "Le flacon de ce parfum a une très belle forme.",
+     "ex_zh": "这款香水的瓶子形状非常优雅。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 112
+  },
+  {
+   "start": 596.3,
+   "end": 600.3,
+   "fr": "Je vais jamais réussir à boire ma Ricoré moi parce qu'elle est trop chaude.",
+   "zh": "我可能永远没办法喝我的 Ricoré 咖啡了，因为它太烫了。",
+   "words": [],
+   "i": 113
+  },
+  {
+   "start": 600.3,
+   "end": 604.9,
+   "fr": "Ensuite, pour tout ce qui est cadeau mixte, alors c'est ce que m'a offert justement mon copain l'année dernière à Noël.",
+   "zh": "接下来的中性礼物，正好是我男朋友去年圣诞节送我的。",
+   "words": [],
+   "i": 114
+  },
+  {
+   "start": 604.9,
+   "end": 609.1,
+   "fr": "Je lui dis : « Non non, on s'offre pas de cadeau de Noël, je préfère qu'on s'offre un voyage. » C'est notre début de relation, je trouve ça plus sympa.",
+   "zh": "我跟他说：“不用不用，我们不送圣诞礼物，我更希望我们送彼此一次旅行。”这是我们刚在一起的时候，我觉得这样更有意思。",
+   "words": [],
+   "i": 115
+  },
+  {
+   "start": 609.1,
+   "end": 614.9,
+   "fr": "Il me dit OK. En fait, il se voyait pas ne rien m'offrir de matériel. Donc il m'a quand même offert la panoplie d'écharpe, bonnet et gants de chez Uniqlo.",
+   "zh": "他说好。但实际上，他觉得不送任何实体礼物过意不去。所以他还是送了我优衣库的围巾、帽子和手套整套系列。",
+   "words": [
+    {
+     "w": "panoplie",
+     "lemma": "panoplie",
+     "pos": "n.f.",
+     "zh": "全套装备，整套物品",
+     "ipa": "panɔpli",
+     "def": "Ensemble d'accessoires complets et assortis.",
+     "ex_fr": "Il a acheté la panoplie complète pour le ski.",
+     "ex_zh": "他买齐了去滑雪的整套装备。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 116
+  },
+  {
+   "start": 614.9,
+   "end": 624.2,
+   "fr": "Donc tout en rose pastel et c'est trop trop mignon et ça c'est un trop beau cadeau.",
+   "zh": "全是柔和粉色系，超级可爱，这真的是一份极好的礼物。",
+   "words": [
+    {
+     "w": "pastel",
+     "lemma": "pastel",
+     "pos": "adj.",
+     "zh": "柔和的，淡色的",
+     "ipa": "pastɛl",
+     "def": "Couleur douce, claire et peu saturée.",
+     "ex_fr": "Elle porte un pull bleu pastel très doux.",
+     "ex_zh": "她穿了一件非常柔和的淡蓝色毛衣。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 117
+  },
+  {
+   "start": 624.2,
+   "end": 628.9,
+   "fr": "Je l'ai utilisé tout l'hiver dernier, je vais encore le réutiliser cette année. Voilà, je l'ai en rose de chez Uniqlo, je l'ai aussi en gris de chez Uniqlo,",
+   "zh": "我去年整个冬天都在用，今年还会接着用。我买的优衣库粉色款，也有优衣库灰色款，",
+   "words": [],
+   "i": 118
+  },
+  {
+   "start": 628.9,
+   "end": 634.3,
+   "fr": "et je l'ai en ocre de chez Kusmi Tea et Kusmi Tea j'ai fait un petit mix des deux.",
+   "zh": "还有 Kusmi Tea 的赭石色，我把两家的搭配混着用。",
+   "words": [
+    {
+     "w": "ocre",
+     "lemma": "ocre",
+     "pos": "adj.",
+     "zh": "赭石色的，黄褐色的",
+     "ipa": "ɔkʁ",
+     "def": "Couleur jaune-orange-brun tirant sur la terre.",
+     "ex_fr": "Cette écharpe couleur ocre va bien avec ton manteau.",
+     "ex_zh": "这条赭黄色的围巾和你的大衣很搭配。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 119
+  },
+  {
+   "start": 634.3,
+   "end": 641.3,
+   "fr": "Et c'est vrai que c'est trop chouette d'avoir la panoplie, je porte ça tous les hivers. Donc je trouve que ça c'est un beau cadeau.",
+   "zh": "有一整套真的很棒，我每年冬天都穿戴。所以我觉得这是一份很好的礼物。",
+   "words": [],
+   "i": 120
+  },
+  {
+   "start": 641.3,
+   "end": 646.6,
+   "fr": "Bon ça c'était tout ce qui était mode et tout. Maintenant on va passer aux livres.",
+   "zh": "好啦，那些就是时尚类的所有东西。现在我们要聊聊书籍了。",
+   "words": [],
+   "i": 121
+  },
+  {
+   "start": 646.6,
+   "end": 651.8,
+   "fr": "Alors si vous avez une personne autour de vous qui est dans le médical ou pas mais qui est sensible à l'humain,",
+   "zh": "如果你身边有人在医疗行业，或者哪怕不在医疗行业但感情细腻关注人性，",
+   "words": [],
+   "i": 122
+  },
+  {
+   "start": 651.8,
+   "end": 656.3,
+   "fr": "je vous recommande le livre « Où vont les larmes quand elles sèchent » de Baptiste Beaulieu. C'était le best-seller de cet été, c'était vraiment trop sympa.",
+   "zh": "我推荐巴普蒂斯特·博利厄写的《眼泪干涸后去了哪里》这本书。这是今年夏天的畅销书，真的非常好。",
+   "words": [
+    {
+     "w": "best-seller",
+     "lemma": "best-seller",
+     "pos": "n.m.",
+     "zh": "畅销书",
+     "ipa": "bɛstsɛlœʁ",
+     "def": "Livre ou produit qui enregistre les meilleures ventes.",
+     "ex_fr": "Ce livre de cuisine est le nouveau best-seller.",
+     "ex_zh": "本烹饪书是最新的畅销书。",
+     "cefr": "B1",
+     "cat": "term"
+    }
+   ],
+   "i": 123
+  },
+  {
+   "start": 656.3,
+   "end": 659.5,
+   "fr": "On l'a lu ensemble avec mon chéri, en fait on se faisait une lecture commune.",
+   "zh": "我和我亲爱的两个人一起读的，实际上我们做了一场共同阅读。",
+   "words": [],
+   "i": 124
+  },
+  {
+   "start": 659.5,
+   "end": 665.0,
+   "fr": "C'est un livre écrit par un médecin généraliste et je trouve que c'est le livre touchant qui redonne foi en l'humanité.",
+   "zh": "这是一本由全科医生写的书，我觉得这是一本感人至深、让人重拾对人性信任的书。",
+   "words": [
+    {
+     "w": "touchant",
+     "lemma": "touchant",
+     "pos": "adj.",
+     "zh": "动人的，感人的",
+     "ipa": "tuʃɑ̃",
+     "def": "Qui suscite une émotion douce ou de la sympathie.",
+     "ex_fr": "C'est une histoire très touchante qui fait réfléchir.",
+     "ex_zh": "这是一个非常动人且令人深思的故事。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "foi",
+     "lemma": "foi",
+     "pos": "n.f.",
+     "zh": "信心，信仰",
+     "ipa": "fwa",
+     "def": "Confiance absolue ou croyance positive.",
+     "ex_fr": "Ce geste de générosité me redonne foi en l'humain.",
+     "ex_zh": "这种慷慨的举动让我重新对人性充满信心。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 125
+  },
+  {
+   "start": 665.0,
+   "end": 671.0,
+   "fr": "Préférez le théâtre, il a été adapté en pièce de théâtre au théâtre Le Pic. On est aussi allé le voir, c'était très sympa. Alors quand on pense théâtre, on...",
+   "zh": "（如果你更）喜欢戏剧，它已经被改编成话剧在Le Pic剧院上演了。我们也去看了，非常棒。所以当我们想到戏剧时，我们……",
+   "words": [
+    {
+     "w": "adapté",
+     "lemma": "adapter",
+     "pos": "v.",
+     "zh": "改编",
+     "ipa": "adapte",
+     "def": "Transposer un texte pour la scène ou l'écran.",
+     "ex_fr": "Ce roman a été adapté au théâtre avec succès.",
+     "ex_zh": "这部小说被成功改编成了戏剧作品。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "sympa",
+     "lemma": "sympa",
+     "pos": "adj.",
+     "zh": "棒的；讨人喜欢的",
+     "ipa": "sɛ̃pa",
+     "def": "Agréable ou amical (familiers).",
+     "ex_fr": "Nous avons passé un moment très sympa ensemble.",
+     "ex_zh": "我们在一起度过了非常愉快的时光。",
+     "cefr": "A1",
+     "cat": "slang"
+    }
+   ],
+   "i": 126
+  },
+  {
+   "start": 671.0,
+   "end": 674.9,
+   "fr": "...pense que c'est pas forcément accessible à tous quand on connaît pas trop, mais ça, c'est le genre de pièce que tout le...",
+   "zh": "……觉得不一定所有人都能接受，特别是了解不太深的时候，但这种戏是所有人……",
+   "words": [
+    {
+     "w": "accessible",
+     "lemma": "accessible",
+     "pos": "adj.",
+     "zh": "通俗易懂的；平易近人的",
+     "ipa": "aksɛsibl",
+     "def": "Facile à comprendre ou abordable pour tous.",
+     "ex_fr": "C'est une pièce de théâtre très accessible.",
+     "ex_zh": "这是一部非常通俗易懂的戏剧。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 127
+  },
+  {
+   "start": 674.9,
+   "end": 678.3,
+   "fr": "...monde peut aller voir, ce n'est pas la Comédie-Française quoi, c'est très...",
+   "zh": "……大家都可以去看的，又不是法兰西喜剧院那种正统剧，非常……",
+   "words": [
+    {
+     "w": "Comédie-Française",
+     "lemma": "Comédie-Française",
+     "pos": "n.f.",
+     "zh": "法兰西喜剧院",
+     "ipa": "kɔmedi fʁɑ̃sɛz",
+     "def": "Institution théâtrale française emblématique et classique.",
+     "ex_fr": "Les comédiens de la Comédie-Française sont célèbres.",
+     "ex_zh": "法兰西喜剧院的演员们非常有名。",
+     "cefr": "C1",
+     "cat": "term"
+    }
+   ],
+   "i": 128
+  },
+  {
+   "start": 678.3,
+   "end": 684.6,
+   "fr": "...accessible. Ensuite, si vous voulez offrir un classique, je recommanderai un de mes livres préférés qui est...",
+   "zh": "……接地气。接下来，如果你想送一本经典著作，我会推荐我最喜欢的书之一……",
+   "words": [
+    {
+     "w": "classique",
+     "lemma": "classique",
+     "pos": "n.m.",
+     "zh": "经典名著",
+     "ipa": "klasik",
+     "def": "Œuvre ou valeur sûre qui traverse le temps.",
+     "ex_fr": "Ce manteau noir est un grand classique du vestiaire.",
+     "ex_zh": "这款黑色大衣是衣橱里的经典必备款。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 129
+  },
+  {
+   "start": 684.6,
+   "end": 689.5,
+   "fr": "...Frankenstein de Mary Shelley. En fait, on se fait une idée de ce qu'est Frankenstein à travers les histoires...",
+   "zh": "……玛丽·雪莱的《科学怪人》。其实，我们是通过那些讲述给我们的故事……",
+   "words": [
+    {
+     "w": "se fait une idée",
+     "lemma": "se faire une idée",
+     "pos": "loc.",
+     "zh": "形成印象/看法",
+     "ipa": "sə fɛʁ yn i.de",
+     "def": "Avoir une opinion ou une impression sur quelque chose.",
+     "ex_fr": "Je dois lire ce livre pour me faire une idée.",
+     "ex_zh": "我必须读这本书才能有个印象。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 130
+  },
+  {
+   "start": 689.5,
+   "end": 696.7,
+   "fr": "...qu'on nous a racontées ou encore via les films qu'on a vus, mais je vous assure que lire le livre, c'était incroyable. Je...",
+   "zh": "……或是看过的电影来了解《科学怪人》的，但我向你保证，读原著的感觉太棒了。我……",
+   "words": [
+    {
+     "w": "assure",
+     "lemma": "assurer",
+     "pos": "v.",
+     "zh": "向……保证",
+     "ipa": "a.sy.ʁe",
+     "def": "Garantir ou affirmer quelque chose avec certitude.",
+     "ex_fr": "Je t'assure que ce film est génial.",
+     "ex_zh": "我向你保证这部电影太棒了。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "incroyable",
+     "lemma": "incroyable",
+     "pos": "adj.",
+     "zh": "绝妙的；难以置信的",
+     "ipa": "ɛ̃.kʁwa.jabl",
+     "def": "Extraordinaire, difficile à croire tellement c'est bien.",
+     "ex_fr": "Le paysage du sommet était incroyable.",
+     "ex_zh": "山顶的风景令人难以置信。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 131
+  },
+  {
+   "start": 696.7,
+   "end": 703.0,
+   "fr": "...suis désolée, je vous regarde pas beaucoup dans les yeux parce qu'en fait, j'ai le soleil juste devant moi qui me tape, qui a tourné lors de la vidéo et...",
+   "zh": "……很抱歉没怎么看着你们的眼睛，因为阳光刚好直射在我面前，录视频时太阳移动了，并且……",
+   "words": [
+    {
+     "w": "tape",
+     "lemma": "taper",
+     "pos": "v.",
+     "zh": "直射；暴晒",
+     "ipa": "ta.pe",
+     "def": "frapper ou irriter (ici en parlant de la lumière du soleil).",
+     "ex_fr": "Le soleil tape fort aujourd'hui.",
+     "ex_zh": "今天的太阳晒得很厉害。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "lors de",
+     "lemma": "lors de",
+     "pos": "loc.",
+     "zh": "在……期间",
+     "ipa": "lɔʁ də",
+     "def": "Pendant, au moment de.",
+     "ex_fr": "Il a plu lors de notre voyage.",
+     "ex_zh": "我们旅行时下雨了。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 132
+  },
+  {
+   "start": 703.0,
+   "end": 709.2,
+   "fr": "...je ne m'y attendais pas. En le lisant, je me suis dit : « Bon allez, voilà, je le lis pour savoir de quoi ça parle, quel est le livre original...",
+   "zh": "……我没想到。读的时候，我对自己说：好吧，读读看，了解一下讲的是什么，原著是什么样的……",
+   "words": [
+    {
+     "w": "attendais",
+     "lemma": "s'attendre à",
+     "pos": "v.",
+     "zh": "预料；期待",
+     "ipa": "s‿a.tɑ̃d.ʁe a",
+     "def": "Prévoir ou espérer qu'un événement va se produire.",
+     "ex_fr": "Je ne m'attendais pas à cette surprise.",
+     "ex_zh": "我没料到会有这个惊喜。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 133
+  },
+  {
+   "start": 709.2,
+   "end": 715.0,
+   "fr": "...l'histoire originale. Mon Dieu, mais c'est un un énorme coup de cœur ! La façon dont c'est écrit, les...",
+   "zh": "……原汁原味的故事。天哪，但这真的超级吸引我！它的文字写作方式、那些……",
+   "words": [
+    {
+     "w": "coup de cœur",
+     "lemma": "coup de cœur",
+     "pos": "n.m.",
+     "zh": "心头好；特别喜爱的事物",
+     "ipa": "ku də kœʁ",
+     "def": "Un coup de foudre, un enthousiasme soudain et très fort pour quelque chose.",
+     "ex_fr": "Ce tableau a été un véritable coup de cœur.",
+     "ex_zh": "这幅画真是让我一见倾心。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 134
+  },
+  {
+   "start": 715.0,
+   "end": 721.1,
+   "fr": "...sentiments, et puis en plus, on comprend à la fois le créateur et la créature alors que dans les films et les histoires...",
+   "zh": "……情感，而且我们还能同时理解造物者和怪物，而在电影和故事里……",
+   "words": [
+    {
+     "w": "créateur",
+     "lemma": "créateur",
+     "pos": "n.m.",
+     "zh": "创作者；造物者",
+     "ipa": "kʁeatœʁ",
+     "def": "Personne qui conçoit des vêtements ou de la mode.",
+     "ex_fr": "Ce jeune créateur a présenté sa nouvelle collection.",
+     "ex_zh": "这位年轻的设计师展示了他的新系列。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "créature",
+     "lemma": "créature",
+     "pos": "n.f.",
+     "zh": "创造物；怪物",
+     "ipa": "kʁe.a.tyʁ",
+     "def": "Être vivant, être créé.",
+     "ex_fr": "Cette légende parle d'une créature mystérieuse.",
+     "ex_zh": "这个传说讲述了一个神秘的生物。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 135
+  },
+  {
+   "start": 721.1,
+   "end": 726.5,
+   "fr": "...qu'on nous raconte, il y a souvent un parti pris et dans le livre, je ne l'ai pas tant trouvé que ça, ce parti pris.",
+   "zh": "……人们讲给我们的故事中，往往带有某种偏见/立场，但在书里我并没有觉得有那么明显的倾向。",
+   "words": [
+    {
+     "w": "parti pris",
+     "lemma": "parti pris",
+     "pos": "n.m.",
+     "zh": "偏见；预设立场",
+     "ipa": "paʁ.ti pʁi",
+     "def": "Une opinion pré conçue ou un choix subjectif.",
+     "ex_fr": "Ce journaliste montre un clair parti pris dans son article.",
+     "ex_zh": "这位记者在他的文章中表现出明显的偏见。",
+     "cefr": "C1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 136
+  },
+  {
+   "start": 726.5,
+   "end": 733.8,
+   "fr": "Donc c'est très beau et ça, ça aide à nuancer. Bref, c'est une belle histoire, je recommande vraiment de lire Frankenstein ou de l'offrir dans une...",
+   "zh": "所以这非常美好，有助于更客观看待事物。总之这是一个好故事，我非常推荐阅读《科学怪人》或者送人一套……",
+   "words": [
+    {
+     "w": "nuancer",
+     "lemma": "nuancer",
+     "pos": "v.",
+     "zh": "使更细腻；更客观看待",
+     "ipa": "nɥɑ̃.se",
+     "def": "Atténuer ou préciser une idée pour éviter les extrêmes.",
+     "ex_fr": "Il faut nuancer cette affirmation.",
+     "ex_zh": "必须对这种说法进行辩证看待。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 137
+  },
+  {
+   "start": 733.8,
+   "end": 736.5,
+   "fr": "...belle édition. Moi, j'ai une très belle édition, je vais vous montrer. Voilà.",
+   "zh": "……精装版本。我自己有一套非常漂亮的装帧，我拿给你们看看。看，就是这个。",
+   "words": [
+    {
+     "w": "édition",
+     "lemma": "édition",
+     "pos": "n.f.",
+     "zh": "版本；出版",
+     "ipa": "e.di.sjɔ̃",
+     "def": "Publication d'un livre ou version imprimée d'un ouvrage.",
+     "ex_fr": "J'ai acheté une édition collector de ce roman.",
+     "ex_zh": "我买了这个小说的珍藏版。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 138
+  },
+  {
+   "start": 736.5,
+   "end": 742.6,
+   "fr": "Ben, justement, je l'avais mis sur ma liste de Noël, euh, l'année dernière. Regardez comme c'est beau.",
+   "zh": "嗯，刚好我去年把它放进了我的圣诞心愿单里。看看多漂亮啊。",
+   "words": [
+    {
+     "w": "justement",
+     "lemma": "justement",
+     "pos": "adv.",
+     "zh": "刚好；恰好",
+     "ipa": "ʒyst.mɑ̃",
+     "def": "Précisément, à l'instant ou par coïncidence.",
+     "ex_fr": "Je pensais justement à toi !",
+     "ex_zh": "我正巧在想你呢！",
+     "cefr": "B1",
+     "cat": "interj"
+    }
+   ],
+   "i": 139
+  },
+  {
+   "start": 742.6,
+   "end": 751.5,
+   "fr": "C'est sublime. Voir l'intérieur, il y a pas d'illustrations, c'est juste écrit comme ça, mais en tout cas, le livre est très beau et l'édition, c'est Monsieur...",
+   "zh": "太绝了。看里面，虽然没有插图，只是纯文字，但无论如何，这本书很漂亮，出版方是……",
+   "words": [
+    {
+     "w": "sublime",
+     "lemma": "sublime",
+     "pos": "adj.",
+     "zh": "绝美的；极好的",
+     "ipa": "sy.blim",
+     "def": "D'une beauté extraordinaire.",
+     "ex_fr": "Le coucher de soleil sur la mer était sublime.",
+     "ex_zh": "海上的日落美极了。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "illustrations",
+     "lemma": "illustration",
+     "pos": "n.f.",
+     "zh": "插图",
+     "ipa": "i.lys.tʁa.sjɔ̃",
+     "def": "Dessin ou image qui accompagne un texte.",
+     "ex_fr": "Ce livre pour enfants contient de jolies illustrations.",
+     "ex_zh": "这本儿童读物包含漂亮的插图。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 140
+  },
+  {
+   "start": 751.5,
+   "end": 757.4,
+   "fr": "...Toussaint Louverture. C'est ceux qui ont, euh, édité, euh, Blackwater aussi, vous savez, les livres qui sont magnifiques.",
+   "zh": "……Monsieur Toussaint Louverture出版社。他们也出版了《黑水》，你知道的，就是那些装帧超赞的书。",
+   "words": [
+    {
+     "w": "édité",
+     "lemma": "éditer",
+     "pos": "v.",
+     "zh": "出版",
+     "ipa": "e.di.te",
+     "def": "Publier un livre ou un document.",
+     "ex_fr": "Cette maison d'édition édite beaucoup de romans policiers.",
+     "ex_zh": "这家出版社出版很多侦探小说。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 141
+  },
+  {
+   "start": 757.4,
+   "end": 764.0,
+   "fr": "Donc Frankenstein, je recommande. Et ensuite, un deuxième classique, c'est Le Parfum de Patrick Süskind. Pareil, j'ai une vieille édition comme ça qui est...",
+   "zh": "所以《科学怪人》我推荐。接着，第二本经典是帕特里克·聚斯金德的《香水》。同样，我有一本像这样的老版本，非常……",
+   "words": [
+    {
+     "w": "pareil",
+     "lemma": "pareil",
+     "pos": "adv.",
+     "zh": "同样",
+     "ipa": "pa.ʁɛj",
+     "def": "Identique ou semblable, de même.",
+     "ex_fr": "Je veux la même robe, ou une pareille.",
+     "ex_zh": "我想要那件同样的裙子，或者类似的。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 142
+  },
+  {
+   "start": 764.0,
+   "end": 768.8,
+   "fr": "...très belle. Celle-ci, je l'avais trouvée sur Vinted. Malheureusement, j'ai renversé de l'eau dessus, donc ça se voit.",
+   "zh": "……漂亮。这本是我在Vinted二手平台买到的。可惜我不小心把水倒在上面了，所以留下了痕迹。",
+   "words": [
+    {
+     "w": "renversé",
+     "lemma": "renverser",
+     "pos": "v.",
+     "zh": "打翻；洒出",
+     "ipa": "ʁɑ̃.vɛʁ.se",
+     "def": "Faire tomber un liquide par maladresse.",
+     "ex_fr": "J'ai renversé mon café sur la table.",
+     "ex_zh": "我把咖啡洒在桌子上了。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 143
+  },
+  {
+   "start": 768.8,
+   "end": 774.9,
+   "fr": "Bref, Solène, Solène, Solène. Ensuite, si la personne est plutôt science-fiction, euh, celui-ci est...",
+   "zh": "总之，Solène啊Solène。接下来，如果对方更偏向科幻小说，这本……",
+   "words": [
+    {
+     "w": "science-fiction",
+     "lemma": "science-fiction",
+     "pos": "n.f.",
+     "zh": "科幻",
+     "ipa": "sjɑ̃s fik.sjɔ̃",
+     "def": "Genre artistique basé sur des inventions scientifiques futuristes.",
+     "ex_fr": "J'adore lire des romans de science-fiction.",
+     "ex_zh": "我酷爱阅读科幻小说。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 144
+  },
+  {
+   "start": 774.9,
+   "end": 782.08,
+   "fr": "...génial, c'est le livre de Margaret Atwood, donc La Servante... The Testaments, où il est dédicacé.",
+   "zh": "……非常棒，是玛格丽特·阿特伍德的书，《使女的故事》作者的《逐赎女巫》（The Testaments），这本上面还有签名。",
+   "words": [
+    {
+     "w": "dédicacé",
+     "lemma": "dédicacer",
+     "pos": "v.",
+     "zh": "有作者签名的",
+     "ipa": "de.di.ka.se",
+     "def": "Écrire un mot personnalisé sur un livre pour quelqu'un.",
+     "ex_fr": "L'écrivain va dédicacer son livre après la conférence.",
+     "ex_zh": "作家将在会议结束后为他的书签名。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 145
+  },
+  {
+   "start": 782.08,
+   "end": 786.4,
+   "fr": "Je suis trop contente. J'avais une collab avec Disney Plus et donc ils...",
+   "zh": "（笑）我太开心了。我和Disney Plus有合作，所以他们……",
+   "words": [
+    {
+     "w": "collab",
+     "lemma": "collaboration",
+     "pos": "n.f.",
+     "zh": "合作",
+     "ipa": "kɔlabɔʁasjɔ̃",
+     "def": "Projet réalisé en commun par deux marques ou artistes.",
+     "ex_fr": "Cette collaboration entre les deux marques est un succès.",
+     "ex_zh": "这两个品牌之间的合作非常成功。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 146
+  },
+  {
+   "start": 786.4,
+   "end": 792.5,
+   "fr": "...m'ont envoyé le livre dédicacé. Donc j'en avais deux et j'en ai un que j'ai fait gagner à une abonnée. Voilà voilà.",
+   "zh": "……寄给了我带有签名的书。所以我当时有两本，其中一本我送给了一位粉丝。就是这样。",
+   "words": [
+    {
+     "w": "abonnée",
+     "lemma": "abonné",
+     "pos": "n.f.",
+     "zh": "粉丝；订阅者",
+     "ipa": "a.bɔ.ne",
+     "def": "Personne qui a un abonnement (à une chaîne, un magazine, etc.).",
+     "ex_fr": "Cette chaîne YouTube a un million d'abonnés.",
+     "ex_zh": "这个YouTube频道有一百万订阅者。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 147
+  },
+  {
+   "start": 792.5,
+   "end": 797.3,
+   "fr": "Donc voilà, The Testaments, donc Margaret Atwood, vous devez connaître avec, euh...",
+   "zh": "所以就是这样，《逐赎女巫》，玛格丽特·阿特伍德的作品，你们应该知道她写的……",
+   "words": [],
+   "i": 148
+  },
+  {
+   "start": 797.3,
+   "end": 800.5,
+   "fr": "...euh, La Servante écarlate, donc The Handmaid's, The...",
+   "zh": "……《使女的故事》，也就是The Handmaid's, The……",
+   "words": [
+    {
+     "w": "écarlate",
+     "lemma": "écarlate",
+     "pos": "adj.",
+     "zh": "鲜红色的",
+     "ipa": "e.kaʁ.lat",
+     "def": "D'un rouge très vif.",
+     "ex_fr": "Elle est devenue écarlate en entendant ce compliment.",
+     "ex_zh": "听到这个夸奖，她的脸变得通红。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 149
+  },
+  {
+   "start": 800.5,
+   "end": 805.5,
+   "fr": "...The Handmaid's Tale. Oh, c'est trop dur à dire, je n'y arrive pas, j'ai un accent anglais pourri. Et donc, euh, si...",
+   "zh": "……《使女的故事》（The Handmaid's Tale）。噢，这太难念了，我读不好，我的英语口音太烂了。所以，如果……",
+   "words": [
+    {
+     "w": "pourri",
+     "lemma": "pourri",
+     "pos": "adj.",
+     "zh": "烂的；极差的",
+     "ipa": "pu.ʁi",
+     "def": "Qui est gâté, de très mauvaise qualité (familier).",
+     "ex_fr": "Nous avons eu un temps pourri pendant les vacances.",
+     "ex_zh": "我们假期遇到了糟糕透顶的天气。",
+     "cefr": "B1",
+     "cat": "slang"
+    }
+   ],
+   "i": 150
+  },
+  {
+   "start": 805.5,
+   "end": 812.5,
+   "fr": "Vous avez vu La Servante écarlate ? Là, c'est la suite : que deviennent les petites filles qui grandissent dans cette société. C'est génial. J'ai",
+   "zh": "你看过《使女的故事》吗？这里是续集：在这个社会长大的女孩子们后来都怎么样了？太棒了。我",
+   "words": [
+    {
+     "w": "la suite",
+     "lemma": "suite",
+     "pos": "n.f.",
+     "zh": "续集，后续",
+     "ipa": "sɥit",
+     "def": "La continuation d'une histoire ou d'un livre.",
+     "ex_fr": "J'attends avec impatience la suite de cette série.",
+     "ex_zh": "我迫不及待地等待这部剧的续集。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 151
+  },
+  {
+   "start": 812.5,
+   "end": 815.7,
+   "fr": "beaucoup aimé. Alors je ne suis pas très science-fiction, mais ça, j'ai adoré. Si",
+   "zh": "非常喜欢。虽然我不太喜欢科幻，但这部我真的很超爱。如果",
+   "words": [
+    {
+     "w": "science-fiction",
+     "lemma": "science-fiction",
+     "pos": "n.f.",
+     "zh": "科幻",
+     "ipa": "sjɑ̃s fik.sjɔ̃",
+     "def": "Genre artistique basé sur des inventions scientifiques futuristes.",
+     "ex_fr": "J'adore lire des romans de science-fiction.",
+     "ex_zh": "我酷爱阅读科幻小说。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 152
+  },
+  {
+   "start": 815.7,
+   "end": 820.9,
+   "fr": "vous avez envie d'offrir un bon roman, moi j'ai beaucoup aimé les deux cette année. Donc le premier, c'est Célèbre de",
+   "zh": "你想送一本好小说，今年这两本我都非常喜欢。所以第一本是莫德·文图拉的《Célèbre》，",
+   "words": [
+    {
+     "w": "envie",
+     "lemma": "envie",
+     "pos": "n.f.",
+     "zh": "渴望，想法",
+     "ipa": "ɑ̃.vi",
+     "def": "Désir de faire ou d'avoir quelque chose.",
+     "ex_fr": "J'ai envie de manger une glace.",
+     "ex_zh": "我想吃冰淇淋。",
+     "cefr": "A1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 153
+  },
+  {
+   "start": 820.9,
+   "end": 825.2,
+   "fr": "Maud Ventura. De toute façon, Maud Ventura, je l'adore, c'est elle aussi qui avait écrit Mon mari, que vous avez",
+   "zh": "莫德·文图拉写的。反正我超喜欢莫德·文图拉，她也是《Mon mari》的作者，你们可能",
+   "words": [
+    {
+     "w": "De toute façon",
+     "lemma": "de toute façon",
+     "pos": "adv.",
+     "zh": "反正，无论如何",
+     "ipa": "də tut fa.sɔ̃",
+     "def": "Quoi qu'il arrive, de toute manière.",
+     "ex_fr": "De toute façon, il est trop tard pour y aller.",
+     "ex_zh": "无论如何，现在去已经太迟了。",
+     "cefr": "A2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 154
+  },
+  {
+   "start": 825.2,
+   "end": 834.2,
+   "fr": "peut-être lu. C'est l'histoire d'une Française qui devient une pop star internationale et euh ça a toujours été son objectif de devenir une pop star,",
+   "zh": "读过。这是一个讲述法国女子成为国际流行巨星的故事，成为流行巨星一直是她的目标，",
+   "words": [
+    {
+     "w": "objectif",
+     "lemma": "objectif",
+     "pos": "n.m.",
+     "zh": "目标",
+     "ipa": "ɔb.ʒɛk.tif",
+     "def": "But que l'on se propose d'atteindre.",
+     "ex_fr": "Mon objectif principal est d'apprendre le français.",
+     "ex_zh": "我的主要目标是学法语。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 155
+  },
+  {
+   "start": 834.2,
+   "end": 839.7,
+   "fr": "donc elle est un petit peu allumée, mais donc on découvre toute sa psychologie et ça finit un petit peu comme un polar,",
+   "zh": "所以她有点疯疯癫癫的，但我们可以探究她的整个心理过程，结局有点像悬疑侦探小说，",
+   "words": [
+    {
+     "w": "allumée",
+     "lemma": "allumé",
+     "pos": "adj.",
+     "zh": "疯狂的，古怪的",
+     "ipa": "a.ly.me",
+     "def": "Excentrique, un peu fou (familier).",
+     "ex_fr": "Il est un peu allumé mais très sympathique.",
+     "ex_zh": "他有点神经质但人很好。",
+     "cefr": "B2",
+     "cat": "slang"
+    },
+    {
+     "w": "polar",
+     "lemma": "polar",
+     "pos": "n.m.",
+     "zh": "侦探小说，犯罪小说",
+     "ipa": "pɔ.laʁ",
+     "def": "Roman policier (familier).",
+     "ex_fr": "J'ai acheté un super polar pour les vacances.",
+     "ex_zh": "我买了一本超棒的侦探小说度过假期。",
+     "cefr": "B1",
+     "cat": "slang"
+    }
+   ],
+   "i": 156
+  },
+  {
+   "start": 839.7,
+   "end": 845.8,
+   "fr": "c'est vraiment très sympa, c'est écrit d'une façon chirurgicale à la Maud Ventura. Je pense que ça va vous plaire.",
+   "zh": "真的非常棒，笔触有着独特的精确与犀利。我想你们会喜欢的。",
+   "words": [
+    {
+     "w": "chirurgicale",
+     "lemma": "chirurgical",
+     "pos": "adj.",
+     "zh": "精准的，犀利的",
+     "ipa": "ʃi.ʁyʁ.ʒi.kal",
+     "def": "Précis et méthodique, tel un travail de chirurgien.",
+     "ex_fr": "Son analyse de la situation a été chirurgicale.",
+     "ex_zh": "他对局势的分析精确得像做手术一样。",
+     "cefr": "C1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 157
+  },
+  {
+   "start": 845.8,
+   "end": 850.5,
+   "fr": "Mon mari aussi, si vous ne l'avez pas vu, ça va vous plaire. Et euh La Fugue d'Oriane Lavallogne, donc ça c'est",
+   "zh": "《Mon mari》也是，如果你还没读过，也会喜欢的。还有奥里安娜·拉瓦隆的《La Fugue》，这本",
+   "words": [
+    {
+     "w": "Fugue",
+     "lemma": "fugue",
+     "pos": "n.f.",
+     "zh": "出走，离家出走",
+     "ipa": "fyg",
+     "def": "Action de s'enfuir de chez soi.",
+     "ex_fr": "L'adolescent a fait une fugue.",
+     "ex_zh": "这个青少年离家出走了。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 158
+  },
+  {
+   "start": 850.5,
+   "end": 856.1,
+   "fr": "pareil, c'est une super édition. Je l'ai achetée parce que j'avais lu L'Envol d'elle sur une histoire de transclasse,",
+   "zh": "也一样，版本非常好。我买它是以为我读过她的《L'Envol》，那是关于跨越社会阶层的故事，",
+   "words": [
+    {
+     "w": "transclasse",
+     "lemma": "transclasse",
+     "pos": "n.m.",
+     "zh": "跨阶层者（打破原阶层的人）",
+     "ipa": "tʁɑ̃s.klas",
+     "def": "Personne qui a changé de milieu social d'origine.",
+     "ex_fr": "Ce livre raconte l'histoire d'un transclasse brillant.",
+     "ex_zh": "这本书讲述了一个跨越阶层杰出人物的故事。",
+     "cefr": "C1",
+     "cat": "term"
+    }
+   ],
+   "i": 159
+  },
+  {
+   "start": 856.1,
+   "end": 861.1,
+   "fr": "j'avais beaucoup aimé. C'est l'histoire d'une femme qui part de chez elle, qui quitte son mari, qui quitte ses enfants.",
+   "zh": "我很喜欢。这是一个女人离家出走的故事，她离开了丈夫，离开了孩子们。",
+   "words": [
+    {
+     "w": "quitte",
+     "lemma": "quitter",
+     "pos": "v.",
+     "zh": "离开，抛下",
+     "ipa": "ki.te",
+     "def": "Abandonner ou laisser un lieu ou une personne.",
+     "ex_fr": "Elle a décidé de quitter son travail.",
+     "ex_zh": "她决定辞职。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 160
+  },
+  {
+   "start": 861.1,
+   "end": 867.5,
+   "fr": "Ses enfants sont grands, ils sont partis étudier, mais elle, ça y est, elle s'évade et en fait, elle va le plus loin possible et et elle se voit reconstruire",
+   "zh": "她的孩子们都大了，出外求学了，而她决定逃离，事实上她走得尽可能远，并试着重塑",
+   "words": [
+    {
+     "w": "s'évade",
+     "lemma": "s'évader",
+     "pos": "v.",
+     "zh": "逃离，逃跑",
+     "ipa": "s‿e.va.de",
+     "def": "S'échapper, s'enfuir ou s'évader par l'esprit.",
+     "ex_fr": "La lecture permet de s'évader du quotidien.",
+     "ex_zh": "阅读能让人逃离日常生活。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "reconstruire",
+     "lemma": "reconstruire",
+     "pos": "v.",
+     "zh": "重建（生活）",
+     "ipa": "ʁə.kɔ̃s.tʁɥiʁ",
+     "def": "Construire à nouveau, réparer.",
+     "ex_fr": "Il essaie de reconstruire sa vie après le divorce.",
+     "ex_zh": "离婚后他正试图重建生活。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 161
+  },
+  {
+   "start": 867.5,
+   "end": 875.5,
+   "fr": "sa vie. C'est très beau, euh s'entourer de femmes, s'entourer de nouvelles amies. Bref, c'était un un très chouette livre. Je je pense que ça",
+   "zh": "自己的生活。这很动人，让自己身边围绕着女性和新朋友。简言之，这是一本很棒的书。我觉得这",
+   "words": [
+    {
+     "w": "s'entourer",
+     "lemma": "s'entourer",
+     "pos": "v.",
+     "zh": "结交，与……为伍",
+     "ipa": "s‿ɑ̃.tu.ʁe",
+     "def": "Choisir d'avoir des personnes près de soi.",
+     "ex_fr": "Il est important de s'entourer de bons amis.",
+     "ex_zh": "周围有良师益友很重要。",
+     "cefr": "B1",
+     "cat": "colloc"
+    },
+    {
+     "w": "chouette",
+     "lemma": "chouette",
+     "pos": "adj.",
+     "zh": "棒的，极好的",
+     "ipa": "ʃwet",
+     "def": "Sympathique, agréable, super (familier).",
+     "ex_fr": "Nous avons passé une chouette soirée.",
+     "ex_zh": "我们度过了一个美好的夜晚。",
+     "cefr": "A2",
+     "cat": "slang"
+    }
+   ],
+   "i": 162
+  },
+  {
+   "start": 875.5,
+   "end": 883.4,
+   "fr": "va vous plaire. Et enfin, si vous voulez un livre féministe, donc il y a Un jour sans femme de Laetitia Colombani. Euh j'en ai pas mal parlé sur mes réseaux.",
+   "zh": "你们也会喜欢的。最后，如果你想看女性主义书籍，有莱蒂西娅·科隆巴尼的《Un jour sans femme》。我在社交平台上聊过不少次。",
+   "words": [
+    {
+     "w": "féministe",
+     "lemma": "féministe",
+     "pos": "adj.",
+     "zh": "女性主义的",
+     "ipa": "fe.mi.nist",
+     "def": "Qui défend les droits et l'égalité des femmes.",
+     "ex_fr": "Elle lit beaucoup d'essais féministes.",
+     "ex_zh": "她读很多女性主义散文。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "réseaux",
+     "lemma": "réseau",
+     "pos": "n.m.",
+     "zh": "社交网络",
+     "ipa": "ʁe.zo",
+     "def": "Ici, les réseaux sociaux.",
+     "ex_fr": "Je partage mes photos sur les réseaux.",
+     "ex_zh": "我在社交网络上分享照片。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 163
+  },
+  {
+   "start": 883.4,
+   "end": 891.5,
+   "fr": "C'est vrai que ça c'est un livre qui m'a beaucoup touché. Euh donc il y a quatre histoires de femmes dans le monde et un jour elles décident de faire une grève",
+   "zh": "这本书确实深深打动了我。里面讲述了世界上四个女性的故事，有一天她们决定举行联合罢工",
+   "words": [
+    {
+     "w": "touché",
+     "lemma": "toucher",
+     "pos": "v.",
+     "zh": "打动，触动",
+     "ipa": "tu.ʃe",
+     "def": "Émouvoir profondément.",
+     "ex_fr": "Cette belle histoire m'a beaucoup touché.",
+     "ex_zh": "这个美丽的故事深深打动了我。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "grève",
+     "lemma": "grève",
+     "pos": "n.f.",
+     "zh": "罢工",
+     "ipa": "gʁɛv",
+     "def": "Arrêt collectif du travail pour revendiquer quelque chose.",
+     "ex_fr": "Il y a une grève des transports aujourd'hui.",
+     "ex_zh": "今天交通部门在罢工。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 164
+  },
+  {
+   "start": 891.5,
+   "end": 898.7,
+   "fr": "commune où euh en fait, elles ne servent plus la société pendant une journée pour que les choses changent. Et c'est un",
+   "zh": "在这一天里她们不再服务于社会，以此推动改变。这是一本",
+   "words": [
+    {
+     "w": "commune",
+     "lemma": "commun",
+     "pos": "adj.",
+     "zh": "共同的，联合的",
+     "ipa": "kɔ.mœ̃",
+     "def": "Partagé par plusieurs personnes, général.",
+     "ex_fr": "Ils ont un ami commun.",
+     "ex_zh": "他们有一个共同的朋友。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 165
+  },
+  {
+   "start": 898.7,
+   "end": 904.6,
+   "fr": "très beau livre qui m'a appris beaucoup de choses sur la condition des femmes dans le monde et aussi sur le pouvoir de la grève parce que c'est y est une",
+   "zh": "非常棒的书，让我对世界女性的生存状况以及罢工的力量有了很多了解，因为这是一个",
+   "words": [
+    {
+     "w": "condition",
+     "lemma": "condition",
+     "pos": "n.f.",
+     "zh": "生存状况，境况",
+     "ipa": "kɔ̃.di.sjɔ̃",
+     "def": "État ou situation dans laquelle quelqu'un vit.",
+     "ex_fr": "Il faut améliorer les conditions de travail.",
+     "ex_zh": "必须改善工作条件。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 166
+  },
+  {
+   "start": 904.6,
+   "end": 911.1,
+   "fr": "histoire vraie. Maintenant, la culture, si vous voulez faire un cadeau culturel, il y a un truc que j'ai adoré, mais adoré,",
+   "zh": "真实的故事。现在说到文化，如果你想送一份文化类的礼物，有一个我超级无比喜欢的娱乐活动，",
+   "words": [
+    {
+     "w": "culturel",
+     "lemma": "culturel",
+     "pos": "adj.",
+     "zh": "文化的",
+     "ipa": "kyl.ty.ʁɛl",
+     "def": "Relatif à la culture.",
+     "ex_fr": "Paris offre une grande richesse culturelle.",
+     "ex_zh": "巴黎拥有丰富的文化底蕴。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 167
+  },
+  {
+   "start": 911.1,
+   "end": 920.2,
+   "fr": "c'est Singing in the Rain au Lido. Donc si vous n'êtes pas au courant, en fait, le Lido avant c'était un cabaret, il a été racheté en 2020 je crois par Indexo",
+   "zh": "那就是在丽都（Lido）看的《雨中曲》。如果你还不知道的话，丽都以前是个夜总会歌舞厅，好像是在2020年被收购了，",
+   "words": [
+    {
+     "w": "au courant",
+     "lemma": "au courant",
+     "pos": "adj.",
+     "zh": "知情的，了解的",
+     "ipa": "o ku.ʁɑ̃",
+     "def": "Informé de quelque chose.",
+     "ex_fr": "Es-tu au courant du changement d'horaire ?",
+     "ex_zh": "你知道时间变了的事吗？",
+     "cefr": "B1",
+     "cat": "colloc"
+    },
+    {
+     "w": "cabaret",
+     "lemma": "cabaret",
+     "pos": "n.m.",
+     "zh": "卡巴莱夜总会，歌舞剧场",
+     "ipa": "ka.ba.ʁɛ",
+     "def": "Établissement de spectacles avec boissons et chansons.",
+     "ex_fr": "Le Moulin Rouge est un cabaret célèbre à Paris.",
+     "ex_zh": "红磨坊是巴黎著名的歌舞表演场所。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "racheté",
+     "lemma": "racheter",
+     "pos": "v.",
+     "zh": "收购",
+     "ipa": "ʁaʃ.te",
+     "def": "Acheter à nouveau ou acquérir une entreprise.",
+     "ex_fr": "Une grande entreprise a racheté notre petite startup.",
+     "ex_zh": "一家大公司收购了我们的小初创公司。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 168
+  },
+  {
+   "start": 920.2,
+   "end": 925.0,
+   "fr": "il me semble, mais ensuite il a été racheté par Accord et donc ils en ont fait une salle de spectacle. Donc ça",
+   "zh": "我记得是这样，但后来又被雅高集团收购，改造成了一个演艺剧场。这就",
+   "words": [
+    {
+     "w": "il me semble",
+     "lemma": "sembler",
+     "pos": "loc.v.",
+     "zh": "在我看来，我记得",
+     "ipa": "sɑ̃.ble",
+     "def": "Paraître, donner l'impression d'être.",
+     "ex_fr": "Il semble fatigué aujourd'hui.",
+     "ex_zh": "他今天看起来很累。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "salle de spectacle",
+     "lemma": "salle de spectacle",
+     "pos": "n.f.",
+     "zh": "演艺厅，剧场",
+     "ipa": "sal də spɛk.takl",
+     "def": "Bâtiment aménagé pour des représentations artistiques.",
+     "ex_fr": "Cette nouvelle salle de spectacle peut accueillir 2000 personnes.",
+     "ex_zh": "这个新的演出大厅可容纳2000人。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 169
+  },
+  {
+   "start": 925.0,
+   "end": 931.9,
+   "fr": "veut dire qu'il y a plus de cabaret, ce n'est plus le spectacle avec les plumes. Aujourd'hui, quand vous allez au Lido, euh vous allez voir une comédie musicale",
+   "zh": "意味着不再有传统的歌舞表演，不再是那种带羽毛服饰的秀。如今你去丽都，是去看音乐剧",
+   "words": [
+    {
+     "w": "plumes",
+     "lemma": "plume",
+     "pos": "n.f.",
+     "zh": "羽毛（指夜总会羽毛歌舞秀）",
+     "ipa": "plym",
+     "def": "Tige cornée d'oiseau, utilisée autrefois pour écrire ou comme ornement (ici costume de cabaret).",
+     "ex_fr": "Les danseuses portent des costumes avec des plumes.",
+     "ex_zh": "女舞者们穿着带有羽毛的服装。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "comédie musicale",
+     "lemma": "comédie musicale",
+     "pos": "n.f.",
+     "zh": "音乐剧",
+     "ipa": "kɔ.me.di my.zi.kal",
+     "def": "Spectacle chanté, dansé et joué.",
+     "ex_fr": "J'ai vu une superbe comédie musicale à Broadway.",
+     "ex_zh": "我在百老汇看了一部精彩的音乐剧。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 170
+  },
+  {
+   "start": 931.9,
+   "end": 937.8,
+   "fr": "ou un spectacle musical. J'ai été voir trois spectacles différents depuis l'ouverture. J'ai été voir The Rocky",
+   "zh": "或音乐演出。自重新开业以来我去看过三场不同的演出。我看过《The Rocky",
+   "words": [
+    {
+     "w": "ouverture",
+     "lemma": "ouverture",
+     "pos": "n.f.",
+     "zh": "开业，重新开放",
+     "ipa": "u.vɛʁ.tyʁ",
+     "def": "Action d'ouvrir ou début d'un lieu.",
+     "ex_fr": "J'ai assisté à l'ouverture du nouveau musée.",
+     "ex_zh": "我参加了新博物馆的开幕式。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 171
+  },
+  {
+   "start": 937.8,
+   "end": 943.3,
+   "fr": "Horror Show, mais là c'était une production londonienne, c'était génial. Je suis allé voir Les Demoiselles de",
+   "zh": "Horror Show》，不过当时那是伦敦团队制作的，非常棒。我还去看了《Les Demoiselles de",
+   "words": [
+    {
+     "w": "production",
+     "lemma": "production",
+     "pos": "n.f.",
+     "zh": "制作，剧目制作",
+     "ipa": "pʁɔ.dyk.sjɔ̃",
+     "def": "Création ou réalisation d'un film, d'un spectacle.",
+     "ex_fr": "C'est une production française très réussie.",
+     "ex_zh": "这是一部非常成功的法国制片作品。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 172
+  },
+  {
+   "start": 943.3,
+   "end": 948.4,
+   "fr": "Rochefort, donc ça c'était une production du Lido, c'était super aussi. Et là Singing in the Rain qui est aussi",
+   "zh": "Rochefort》，那是丽都自制的剧目，也很赞。现在这部《雨中曲》同样是",
+   "words": [],
+   "i": 173
+  },
+  {
+   "start": 948.4,
+   "end": 951.9,
+   "fr": "une production du Lido. Ça veut dire que c'est le Lido qui produit le spectacle,",
+   "zh": "丽都出品的。这意味着是丽都亲自制作了这场演出，",
+   "words": [
+    {
+     "w": "produit",
+     "lemma": "produire",
+     "pos": "v.",
+     "zh": "制作，出品",
+     "ipa": "pʁɔ.dɥiʁ",
+     "def": "Fabriquer, créer ou financer un spectacle.",
+     "ex_fr": "Cette maison de disques produit de jeunes artistes.",
+     "ex_zh": "这家唱片公司包装并推出年轻艺术家。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 174
+  },
+  {
+   "start": 951.9,
+   "end": 958.6,
+   "fr": "...qui engage les danseurs, qui forme, qui met en scène, qui fait tout quoi à partir du film.",
+   "zh": "……包含招募舞者、培训、排练指导，也就是根据电影完成所有的制作。",
+   "words": [
+    {
+     "w": "met en scène",
+     "lemma": "mettre en scène",
+     "pos": "v.",
+     "zh": "导演，排演",
+     "ipa": "mɛt.ʁ‿ɑ̃ sɛn",
+     "def": "Préparer et diriger un spectacle ou une pièce de théâtre.",
+     "ex_fr": "Il a mis en scène une pièce de Molière.",
+     "ex_zh": "他导演了一部莫里哀的戏剧。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 175
+  },
+  {
+   "start": 958.6,
+   "end": 963.9,
+   "fr": "Et pour vous dire, en un mois après sa sortie, je suis allée voir deux fois Singin' in the Rain au Lido parce que c'était incroyable.",
+   "zh": "实话跟你说，在它上映后的一个月内，我就去丽都看了两次《雨中曲》，因为太不可思议了。",
+   "words": [
+    {
+     "w": "sortie",
+     "lemma": "sortie",
+     "pos": "n.f.",
+     "zh": "（电影、书籍等的）上映，出版",
+     "ipa": "sɔʁ.ti",
+     "def": "Action de sortir, publication d'une œuvre.",
+     "ex_fr": "La sortie du livre est prévue pour demain.",
+     "ex_zh": "这本书预定于明天发行。",
+     "cefr": "A1",
+     "cat": "vocab"
+    },
+    {
+     "w": "incroyable",
+     "lemma": "incroyable",
+     "pos": "adj.",
+     "zh": "难以置信的，绝妙的",
+     "ipa": "ɛ̃.kʁwa.jabl",
+     "def": "Extraordinaire, difficile à croire tellement c'est bien.",
+     "ex_fr": "Le paysage du sommet était incroyable.",
+     "ex_zh": "山顶的风景令人难以置信。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 176
+  },
+  {
+   "start": 963.9,
+   "end": 968.0,
+   "fr": "Vraiment, c'est un spectacle de très haut niveau.",
+   "zh": "真的，这是一场水平非常高的演出。",
+   "words": [
+    {
+     "w": "haut niveau",
+     "lemma": "haut niveau",
+     "pos": "loc.",
+     "zh": "高水平",
+     "ipa": "o nə.vo",
+     "def": "D'une excellente qualité ou compétence.",
+     "ex_fr": "C'est un match de football de haut niveau.",
+     "ex_zh": "这是一场高水平的足球比赛。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 177
+  },
+  {
+   "start": 968.0,
+   "end": 970.5,
+   "fr": "La plupart des performers sont des Anglais.",
+   "zh": "大多数演员都是英国人。",
+   "words": [
+    {
+     "w": "La plupart des",
+     "lemma": "la plupart de",
+     "pos": "loc.",
+     "zh": "大多数的",
+     "ipa": "la ply.paʁ də",
+     "def": "Le plus grand nombre de, la majorité de.",
+     "ex_fr": "La plupart des étudiants ont réussit l'examen.",
+     "ex_zh": "大多数学生都通过了考试。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 178
+  },
+  {
+   "start": 970.5,
+   "end": 976.3,
+   "fr": "C'est bien connu, les deux meilleures écoles de comédie musicale dans le monde, c'est Broadway, donc à New York, et c'est Londres.",
+   "zh": "众所周知，世界上最好的两个音乐剧中心就是纽约的百老汇和伦敦。",
+   "words": [
+    {
+     "w": "comédie musicale",
+     "lemma": "comédie musicale",
+     "pos": "n.f.",
+     "zh": "音乐剧",
+     "ipa": "kɔ.me.di my.zi.kal",
+     "def": "Spectacle chanté, dansé et joué.",
+     "ex_fr": "J'ai vu une superbe comédie musicale à Broadway.",
+     "ex_zh": "我在百老汇看了一部精彩的音乐剧。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 179
+  },
+  {
+   "start": 976.3,
+   "end": 978.4,
+   "fr": "Donc très, très haut niveau.",
+   "zh": "所以水平非常非常高。",
+   "words": [],
+   "i": 180
+  },
+  {
+   "start": 978.4,
+   "end": 980.0,
+   "fr": "Déjà, le film, c'est un de mes films préférés.",
+   "zh": "首先，这部电影本身就是我最喜欢的电影之一。",
+   "words": [],
+   "i": 181
+  },
+  {
+   "start": 980.0,
+   "end": 984.4,
+   "fr": "En fait, je l'avais regardé il y a peut-être dix ans pour la première fois,",
+   "zh": "其实，我第一次看这部电影大概是在十年前，",
+   "words": [
+    {
+     "w": "En fait",
+     "lemma": "en fait",
+     "pos": "adv.",
+     "zh": "其实，实际上",
+     "ipa": "ɑ̃ fɛ",
+     "def": "Effectivement, pour dire la vérité, en réalité.",
+     "ex_fr": "En fait, je préfère le thé au café.",
+     "ex_zh": "事实上，我比起咖啡更喜欢茶。",
+     "cefr": "A2",
+     "cat": "interj"
+    }
+   ],
+   "i": 182
+  },
+  {
+   "start": 984.4,
+   "end": 989.0,
+   "fr": "parce que juste dans l'objectif de me cultiver, vous voyez,",
+   "zh": "纯粹是为了提升自己的文化修养，你懂的，",
+   "words": [
+    {
+     "w": "dans l'objectif de",
+     "lemma": "dans l'objectif de",
+     "pos": "loc.",
+     "zh": "为了……的目的",
+     "ipa": "dɑ̃ l‿ɔb.ʒɛk.tif də",
+     "def": "Dans le but de, pour.",
+     "ex_fr": "J'étudie l'espagnol dans l'objectif de voyager en Argentine.",
+     "ex_zh": "我学习西班牙语是为了去阿根廷旅游。",
+     "cefr": "B2",
+     "cat": "pattern"
+    },
+    {
+     "w": "me cultiver",
+     "lemma": "se cultiver",
+     "pos": "v.",
+     "zh": "丰富文化知识，提升自我",
+     "ipa": "sə kyl.ti.ve",
+     "def": "Acquérir des connaissances par la lecture, l'art, etc.",
+     "ex_fr": "Aller au musée est un bon moyen de se cultiver.",
+     "ex_zh": "去博物馆是丰富自己知识的好方法。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 183
+  },
+  {
+   "start": 989.0,
+   "end": 993.7,
+   "fr": "j'avais des listes de films à regarder par époque et par catégorie.",
+   "zh": "我有一张按年代和类型分类的必看电影清单。",
+   "words": [
+    {
+     "w": "époque",
+     "lemma": "époque",
+     "pos": "n.f.",
+     "zh": "时代，时期",
+     "ipa": "epɔk",
+     "def": "Période de l'histoire ou moment dans la vie.",
+     "ex_fr": "Cette époque était très différente d'aujourd'hui.",
+     "ex_zh": "这个时期和今天非常不同。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "catégorie",
+     "lemma": "catégorie",
+     "pos": "n.f.",
+     "zh": "类别，类型",
+     "ipa": "katɡɔʁi",
+     "def": "Classe ou groupe de choses qui ont des points communs.",
+     "ex_fr": "Ces livres sont rangés par catégorie.",
+     "ex_zh": "这些书按类别整理好了。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 184
+  },
+  {
+   "start": 993.7,
+   "end": 995.0,
+   "fr": "Je me dis : « Bon bah allez, je vais regarder ça. »",
+   "zh": "我当时想：“好吧，那就看这部吧。”",
+   "words": [],
+   "i": 185
+  },
+  {
+   "start": 995.0,
+   "end": 998.2,
+   "fr": "Et en fait, j'étais devant le film, j'étais là : « Mais c'est trop bien ce film ! »",
+   "zh": "结果看电影的时候，我直呼：“这部电影也太棒了吧！”",
+   "words": [],
+   "i": 186
+  },
+  {
+   "start": 998.2,
+   "end": 1000.0,
+   "fr": "Mais il est génial !",
+   "zh": "简直太赞了！",
+   "words": [
+    {
+     "w": "génial",
+     "lemma": "génial",
+     "pos": "adj.",
+     "zh": "绝妙的，棒极了的",
+     "ipa": "ʒenjal",
+     "def": "Fantastique, excellent, très bien.",
+     "ex_fr": "Ce film est vraiment génial !",
+     "ex_zh": "这部电影真的很棒！",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 187
+  },
+  {
+   "start": 1000.0,
+   "end": 1005.8,
+   "fr": "Et j'ai tellement été agréablement surprise par ce film, et donc le spectacle aussi est exceptionnel.",
+   "zh": "我被这部电影深深惊喜到了，所以现场的演出也同样出色。",
+   "words": [
+    {
+     "w": "agréablement",
+     "lemma": "agréablement",
+     "pos": "adv.",
+     "zh": "愉快地，惊喜地",
+     "ipa": "aɡʁeabləmɑ̃",
+     "def": "D'une manière qui procure du plaisir ou de la surprise positive.",
+     "ex_fr": "J'ai été agréablement surpris par sa gentillesse.",
+     "ex_zh": "他的善良让我感到惊喜。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "exceptionnel",
+     "lemma": "exceptionnel",
+     "pos": "adj.",
+     "zh": "卓越的，非凡的",
+     "ipa": "ɛksep.sjɔ.nɛl",
+     "def": "Qui sort de l'ordinaire, remarquable.",
+     "ex_fr": "Le paysage de cette montagne est exceptionnel.",
+     "ex_zh": "这座山的风景非常exceptional（非凡的）。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 188
+  },
+  {
+   "start": 1005.8,
+   "end": 1007.1,
+   "fr": "Donc voilà, je ne peux que vous recommander ce spectacle.",
+   "zh": "所以，我强烈向你们推荐这部剧。",
+   "words": [
+    {
+     "w": "recommander",
+     "lemma": "recommander",
+     "pos": "v.",
+     "zh": "推荐",
+     "ipa": "ʁəkɔmɑ̃de",
+     "def": "Conseiller vivement l'utilisation de quelque chose.",
+     "ex_fr": "Je vous recommande ce sérum pour le visage.",
+     "ex_zh": "我向您推荐这款面部精华。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 189
+  },
+  {
+   "start": 1007.1,
+   "end": 1009.9,
+   "fr": "Ensuite, évidemment, un cadeau trop simple, c'est un concert.",
+   "zh": "接下来，显然一个非常简单明了的礼物就是演唱会门票。",
+   "words": [
+    {
+     "w": "évidemment",
+     "lemma": "évidemment",
+     "pos": "adv.",
+     "zh": "显而易见地",
+     "ipa": "evidamɑ̃",
+     "def": "De toute évidence ; bien sûr.",
+     "ex_fr": "Évidemment, nous serons ravis de vous accueillir.",
+     "ex_zh": "显而易见，我们会非常高兴接待您。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 190
+  },
+  {
+   "start": 1009.9,
+   "end": 1012.8,
+   "fr": "Donc soit vous offrez deux places et la personne y va avec la personne de son choix,",
+   "zh": "要么你送两张票，让对方和Ta想带的人一起去，",
+   "words": [
+    {
+     "w": "offrez",
+     "lemma": "offrir",
+     "pos": "v.",
+     "zh": "赠送",
+     "ipa": "ɔfʁiʁ",
+     "def": "Donner un présent à quelqu'un.",
+     "ex_fr": "Je vais lui offrir une écharpe pour son anniversaire.",
+     "ex_zh": "我要送他一条围巾作为生日礼物。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 191
+  },
+  {
+   "start": 1012.8,
+   "end": 1017.9,
+   "fr": "soit vous prenez une place pour la personne et pour vous, et comme ça, vous passez en plus un moment ensemble.",
+   "zh": "要么你给自己和对方各买一张，这样你们还能一起度过一段时光。",
+   "words": [
+    {
+     "w": "en plus",
+     "lemma": "en plus",
+     "pos": "adv.",
+     "zh": "此外，另外",
+     "ipa": "ɑ̃ ply",
+     "def": "De surcroît, en outre, en plus de cela.",
+     "ex_fr": "Il pleut, et en plus il n'y a plus de bus.",
+     "ex_zh": "下雨了，而且还没有公交车了。",
+     "cefr": "A2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 192
+  },
+  {
+   "start": 1017.9,
+   "end": 1019.1,
+   "fr": "Donc ça, c'est très chouette.",
+   "zh": "所以这非常棒。",
+   "words": [
+    {
+     "w": "chouette",
+     "lemma": "chouette",
+     "pos": "adj.",
+     "zh": "棒的，极好的",
+     "ipa": "ʃwet",
+     "def": "Sympathique, agréable, super (familier).",
+     "ex_fr": "Nous avons passé une chouette soirée.",
+     "ex_zh": "我们度过了一个美好的夜晚。",
+     "cefr": "A2",
+     "cat": "slang"
+    }
+   ],
+   "i": 193
+  },
+  {
+   "start": 1019.1,
+   "end": 1022.0,
+   "fr": "Et si vous aimez le théâtre, on m'a recommandé toutes les pièces du théâtre des Béliers.",
+   "zh": "如果你喜欢戏剧，有人向我推荐了贝利埃剧院的所有剧目。",
+   "words": [
+    {
+     "w": "pièces",
+     "lemma": "pièce",
+     "pos": "n.f.",
+     "zh": "戏剧，剧目",
+     "ipa": "pjɛs",
+     "def": "Œuvre jouée au théâtre.",
+     "ex_fr": "Nous allons voir une pièce classique ce soir.",
+     "ex_zh": "我们今晚去看一场古典戏剧。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 194
+  },
+  {
+   "start": 1022.0,
+   "end": 1025.1,
+   "fr": "Donc c'est dans le 18e, c'est un petit peu mal placé parce que c'est à Jules Joffrin,",
+   "zh": "剧院在第18区，位置稍微有点偏，因为在Jules Joffrin站附近，",
+   "words": [
+    {
+     "w": "mal placé",
+     "lemma": "mal placé",
+     "pos": "loc.",
+     "zh": "位置不佳的",
+     "ipa": "mal plase",
+     "def": "Situé dans un endroit peu pratique ou excentré.",
+     "ex_fr": "Son appartement est un peu mal placé pour le métro.",
+     "ex_zh": "他的公寓离地铁站有点远，位置不太方便。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 195
+  },
+  {
+   "start": 1025.1,
+   "end": 1027.4,
+   "fr": "mais croyez-moi, ça vaut le coup de faire le déplacement.",
+   "zh": "但相信我，绝对值得专门跑一趟。",
+   "words": [
+    {
+     "w": "vaut le coup",
+     "lemma": "valoir le coup",
+     "pos": "loc.",
+     "zh": "值得",
+     "ipa": "valwaʁ lə ku",
+     "def": "mériter qu'on s'y intéresse ou qu'on dépense pour cela",
+     "ex_fr": "Ce film vaut vraiment le coup d'œil.",
+     "ex_zh": "这部电影真的很值得一看。",
+     "cefr": "B1",
+     "cat": "colloc"
+    },
+    {
+     "w": "faire le déplacement",
+     "lemma": "faire le déplacement",
+     "pos": "loc.",
+     "zh": "专程跑一趟",
+     "ipa": "fɛʁ lə deplasmɑ̃",
+     "def": "Se rendre quelque part pour voir ou faire quelque chose.",
+     "ex_fr": "Le concert était magnifique, ça valait le déplacement.",
+     "ex_zh": "音乐会太精彩了，不虚此行。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 196
+  },
+  {
+   "start": 1027.4,
+   "end": 1034.3,
+   "fr": "Il y a quelques jours, je suis allée voir la pièce Big Mother et j'ai adoré ça.",
+   "zh": "几天前，我去看了《Big Mother》这部剧，我太喜欢了。",
+   "words": [],
+   "i": 197
+  },
+  {
+   "start": 1034.3,
+   "end": 1037.9,
+   "fr": "C'est un thriller policier sur une campagne électorale, donc très actuel.",
+   "zh": "这是一部关于竞选的警匪惊悚剧，非常切合当下现实。",
+   "words": [
+    {
+     "w": "thriller policier",
+     "lemma": "thriller policier",
+     "pos": "n.m.",
+     "zh": "警匪惊悚剧",
+     "ipa": "tʁilɛʁ pɔlisje",
+     "def": "Roman ou film à suspense basé sur une enquête policière.",
+     "ex_fr": "J'adore lire un bon thriller policier le soir.",
+     "ex_zh": "我喜欢在晚上看一本精彩的警匪悬疑小说。",
+     "cefr": "B1",
+     "cat": "term"
+    },
+    {
+     "w": "campagne électorale",
+     "lemma": "campagne électorale",
+     "pos": "n.f.",
+     "zh": "竞选活动",
+     "ipa": "kɑ̃paɲ elɛktɔʁal",
+     "def": "Période de propagande avant une élection.",
+     "ex_fr": "Les candidats voyagent beaucoup pendant la campagne électorale.",
+     "ex_zh": "候选人在竞选期间四处奔走。",
+     "cefr": "B2",
+     "cat": "term"
+    }
+   ],
+   "i": 198
+  },
+  {
+   "start": 1037.9,
+   "end": 1041.6,
+   "fr": "Bon, elle est jouée depuis 2023.",
+   "zh": "嗯，这部剧从2023年就开始上演了。",
+   "words": [],
+   "i": 199
+  },
+  {
+   "start": 1041.6,
+   "end": 1043.0,
+   "fr": "J'étais voir la 1080e représentation.",
+   "zh": "我看的是第1080场演出。",
+   "words": [
+    {
+     "w": "représentation",
+     "lemma": "représentation",
+     "pos": "n.f.",
+     "zh": "演出，场次",
+     "ipa": "ʁəpʁezɑ̃tasjɔ̃",
+     "def": "Séance où l'on joue une pièce de théâtre, un spectacle.",
+     "ex_fr": "La dernière représentation aura lieu dimanche.",
+     "ex_zh": "最后一场演出将在周日举行。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 200
+  },
+  {
+   "start": 1043.0,
+   "end": 1045.5,
+   "fr": "Donc c'est pour vous dire à quel point le succès est fou.",
+   "zh": "可想而知它有多成功、多火爆。",
+   "words": [
+    {
+     "w": "à quel point",
+     "lemma": "à quel point",
+     "pos": "loc.",
+     "zh": "到何种程度",
+     "ipa": "a kɛl pwɛ̃",
+     "def": "Dans quelle mesure, combien.",
+     "ex_fr": "Tu ne sais pas à quel point je suis fatigué.",
+     "ex_zh": "你不知道我有多累。",
+     "cefr": "B1",
+     "cat": "pattern"
+    }
+   ],
+   "i": 201
+  },
+  {
+   "start": 1045.5,
+   "end": 1049.4,
+   "fr": "Ils ont eu cinq nominations aux Molières.",
+   "zh": "他们获得了莫里哀奖的五项提名。",
+   "words": [
+    {
+     "w": "nominations",
+     "lemma": "nomination",
+     "pos": "n.f.",
+     "zh": "提名",
+     "ipa": "nɔminasjɔ̃",
+     "def": "Action d'être nommé candidat pour un prix ou une récompense.",
+     "ex_fr": "Ce film a reçu trois nominations aux Oscars.",
+     "ex_zh": "这部电影获得了三项奥斯卡提名。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 202
+  },
+  {
+   "start": 1049.4,
+   "end": 1050.5,
+   "fr": "Enfin bref, vraiment très belle pièce, je vous recommande.",
+   "zh": "总之，真的是非常棒的一部剧，我推荐给大家。",
+   "words": [
+    {
+     "w": "Enfin bref",
+     "lemma": "enfin bref",
+     "pos": "loc.",
+     "zh": "总之，简言之",
+     "ipa": "ɑ̃fɛ̃ bʁɛf",
+     "def": "Formule pour abréger un discours ou changer de sujet.",
+     "ex_fr": "Enfin bref, tout s'est bien terminé.",
+     "ex_zh": "总之，一切都圆满结束了。",
+     "cefr": "B1",
+     "cat": "interj"
+    }
+   ],
+   "i": 203
+  },
+  {
+   "start": 1050.5,
+   "end": 1055.7,
+   "fr": "Néanmoins, je ne suis pas sûre qu'elle reste encore longtemps sur les planches.",
+   "zh": "不过，我不确定它还会上映多久。",
+   "words": [
+    {
+     "w": "Néanmoins",
+     "lemma": "néanmoins",
+     "pos": "adv.",
+     "zh": "然而，不过",
+     "ipa": "neanmwɛ̃",
+     "def": "Cependant, pourtant, toutefois.",
+     "ex_fr": "Il fait froid, néanmoins il y a du soleil.",
+     "ex_zh": "天很冷，然而阳光很好。",
+     "cefr": "B2",
+     "cat": "vocab"
+    },
+    {
+     "w": "sur les planches",
+     "lemma": "sur les planches",
+     "pos": "loc.",
+     "zh": "在舞台上（演出）",
+     "ipa": "syʁ le plɑ̃ʃ",
+     "def": "Sur la scène d'un théâtre.",
+     "ex_fr": "Cet acteur adore jouer sur les planches.",
+     "ex_zh": "这位演员非常热爱在舞台上表演。",
+     "cefr": "B2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 204
+  },
+  {
+   "start": 1055.7,
+   "end": 1058.6,
+   "fr": "Donc allez-y vraiment s'il y a encore des places pour Noël.",
+   "zh": "所以如果圣诞节还有票的话，一定抓紧去。",
+   "words": [],
+   "i": 205
+  },
+  {
+   "start": 1058.6,
+   "end": 1062.7,
+   "fr": "Et demain, je vais voir la troisième pièce qui se joue au théâtre des Béliers parce qu'il y en a trois : c'est Le Goût de la Framboise.",
+   "zh": "明天我要去看在贝利埃剧院上演的第三部剧——因为总共有三部——叫《树莓的滋味》。",
+   "words": [],
+   "i": 206
+  },
+  {
+   "start": 1062.7,
+   "end": 1066.5,
+   "fr": "Donc voilà, j'y retourne, j'ai envie de tout voir tellement j'ai adoré.",
+   "zh": "所以啦，我又要去看了，太喜欢了以至于想把所有的都看一遍。",
+   "words": [
+    {
+     "w": "tellement",
+     "lemma": "tellement",
+     "pos": "adv.",
+     "zh": "如此，非常",
+     "ipa": "tɛlmɑ̃",
+     "def": "À un haut degré, tant.",
+     "ex_fr": "J'ai tellement faim que je mangerais un cheval.",
+     "ex_zh": "我饿得能吃下一匹马。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 207
+  },
+  {
+   "start": 1066.5,
+   "end": 1069.2,
+   "fr": "Donc encore une fois, c'est du théâtre accessible.",
+   "zh": "所以再说一次，这是非常接地气/通俗易懂的戏剧。",
+   "words": [
+    {
+     "w": "accessible",
+     "lemma": "accessible",
+     "pos": "adj.",
+     "zh": "通俗易懂的，大众化的",
+     "ipa": "aksɛsibl",
+     "def": "Facile à comprendre ou abordable pour tous.",
+     "ex_fr": "C'est une pièce de théâtre très accessible.",
+     "ex_zh": "这是一部非常通俗易懂的戏剧。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 208
+  },
+  {
+   "start": 1069.2,
+   "end": 1072.0,
+   "fr": "Si vous avez envie de découvrir un petit peu plus le théâtre,",
+   "zh": "如果你想多了解一点戏剧，",
+   "words": [],
+   "i": 209
+  },
+  {
+   "start": 1072.0,
+   "end": 1075.5,
+   "fr": "si vous avez envie de passer une bonne soirée, c'est incroyable ! Avec ma copine Alexia, on était là,",
+   "zh": "如果你想度过一个愉快的夜晚，这体验太棒了！我和闺蜜 Alexia 当时在现场，",
+   "words": [],
+   "i": 210
+  },
+  {
+   "start": 1075.5,
+   "end": 1081.8,
+   "fr": "on se disait : « Mais tu sais que pendant Big Mother, en fait, on était dedans ? »",
+   "zh": "我们对彼此说：“你知道吗？看《Big Mother》的时候，我们完全沉浸进去了。”",
+   "words": [
+    {
+     "w": "dedans",
+     "lemma": "dedans",
+     "pos": "adv.",
+     "zh": "在其中（指身临其境、入戏）",
+     "ipa": "dədɑ̃",
+     "def": "À l'intérieur de quelque chose.",
+     "ex_fr": "Où sont mes clés ? Elles sont dedans.",
+     "ex_zh": "我的钥匙在哪？在里面。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 211
+  },
+  {
+   "start": 1081.8,
+   "end": 1084.7,
+   "fr": "On ne se rendait même plus compte qu'on était au théâtre, c'est assez fou.",
+   "zh": "我们甚至都没意识到自己是在看剧，真的太疯狂了。",
+   "words": [
+    {
+     "w": "se rendait même plus compte",
+     "lemma": "se rendre compte",
+     "pos": "v.",
+     "zh": "意识到",
+     "ipa": "sə ʁɑ̃dʁ kɔ̃t",
+     "def": "S'apercevoir de quelque chose, réaliser.",
+     "ex_fr": "Je ne me rendais pas compte de la difficulté du travail.",
+     "ex_zh": "我之前没有意识到这项工作有多难。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 212
+  },
+  {
+   "start": 1084.7,
+   "end": 1089.0,
+   "fr": "Ensuite, pour ce qui est des activités, évidemment, je ne peux pas faire cette vidéo sans évoquer les puzzles.",
+   "zh": "接下来，说到活动项目，显然我录这个视频不能不提拼图。",
+   "words": [
+    {
+     "w": "pour ce qui est",
+     "lemma": "pour ce qui est de",
+     "pos": "loc.",
+     "zh": "关于，至于",
+     "ipa": "puʁ sə ki ɛ də",
+     "def": "En ce qui concerne, quant à.",
+     "ex_fr": "Pour ce qui est du prix, c'est très abordable.",
+     "ex_zh": "至于价格，非常实惠。",
+     "cefr": "B1",
+     "cat": "pattern"
+    },
+    {
+     "w": "évoquer",
+     "lemma": "évoquer",
+     "pos": "v.",
+     "zh": "提及，谈及",
+     "ipa": "evɔke",
+     "def": "Mentionner, parler brièvement de quelque chose.",
+     "ex_fr": "Il a évoqué ses projets d'avenir.",
+     "ex_zh": "他提到了他未来的计划。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 213
+  },
+  {
+   "start": 1089.0,
+   "end": 1092.9,
+   "fr": "Moi, j'aime beaucoup les puzzles Hibou ; j'ai une collection, je crois d'ailleurs que je les ai tous.",
+   "zh": "我非常喜欢 Hibou 品牌的拼图；我有全套收藏，甚至觉得我已经把全部款式都买了。",
+   "words": [
+    {
+     "w": "d'ailleurs",
+     "lemma": "d'ailleurs",
+     "pos": "adv.",
+     "zh": "此外，而且",
+     "ipa": "dajœʁ",
+     "def": "Mot servant à introduire une information supplémentaire.",
+     "ex_fr": "D'ailleurs, as-tu aimé le cadeau que je t'ai offert ?",
+     "ex_zh": "顺便问一下，你喜欢我送你的礼物吗？",
+     "cefr": "B1",
+     "cat": "interj"
+    }
+   ],
+   "i": 214
+  },
+  {
+   "start": 1092.9,
+   "end": 1099.0,
+   "fr": "En fait, j'adore ces puzzles déjà parce que la qualité est très belle. Les pièces sont sont vernies, c'est",
+   "zh": "其实我特别喜欢这些拼图，首先是因为质量非常好。拼图碎片都上了漆，真的很……",
+   "words": [
+    {
+     "w": "vernies",
+     "lemma": "vernir",
+     "pos": "adj.",
+     "zh": "上漆的，涂亮光漆的",
+     "ipa": "vɛʁniʁ",
+     "def": "Appliquer un vernis pour protéger ou faire briller.",
+     "ex_fr": "Il faut vernir cette table en bois.",
+     "ex_zh": "需要给这张木桌刷上一层清漆。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 215
+  },
+  {
+   "start": 1099.0,
+   "end": 1102.9,
+   "fr": "magnifique, ça tient bien. Et surtout, il y a beaucoup de détails. Moi j'aime",
+   "zh": "太漂亮了，拼得很稳固。而且最重要的是，细节非常丰富。我喜欢",
+   "words": [],
+   "i": 216
+  },
+  {
+   "start": 1102.9,
+   "end": 1109.9,
+   "fr": "les puzzles quand il y a des détails parce que quand c'est juste beau à regarder comme ça, OK, mais en fait moi j'aime le faire",
+   "zh": "细节丰富的拼图，因为如果只是好看的话也还行，但其实我喜欢拼",
+   "words": [],
+   "i": 217
+  },
+  {
+   "start": 1109.9,
+   "end": 1115.3,
+   "fr": "mon puzzle et après le détruire pour après le refaire. Donc en fait plus il y a des détails et plus c'est plaisant et",
+   "zh": "我的拼图，拆掉然后再重拼。所以其实细节越多就越有乐趣，而且",
+   "words": [
+    {
+     "w": "plaisant",
+     "lemma": "plaisant",
+     "pos": "adj.",
+     "zh": "令人愉快的，有趣的",
+     "ipa": "plɛzɑ̃",
+     "def": "Qui procure du plaisir, agréable.",
+     "ex_fr": "C'est une promenade très plaisante par ce temps.",
+     "ex_zh": "好天气里散步非常惬意。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 218
+  },
+  {
+   "start": 1115.3,
+   "end": 1120.3,
+   "fr": "pour ça Ibo c'est exceptionnel. Mais là j'ai découvert une marque quand j'étais à Édimbourg qui font des puzzles dans",
+   "zh": "在这方面 Ibo 真的很棒。不过这次我在爱丁堡时发现了一个品牌，他们制作的拼图符合",
+   "words": [
+    {
+     "w": "exceptionnel",
+     "lemma": "exceptionnel",
+     "pos": "adj.",
+     "zh": "卓越的，出色的",
+     "ipa": "ɛksep.sjɔ.nɛl",
+     "def": "Qui sort de l'ordinaire, remarquable.",
+     "ex_fr": "Le paysage de cette montagne est exceptionnel.",
+     "ex_zh": "这座山的风景非常exceptional（非凡的）。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 219
+  },
+  {
+   "start": 1120.3,
+   "end": 1124.7,
+   "fr": "les esprits littéraires et je veux le puzzle de Jane Austen, je l'ai mis sur",
+   "zh": "文学主题风格，我很想要简·奥斯汀的拼图，我已经把它加进了",
+   "words": [
+    {
+     "w": "littéraires",
+     "lemma": "littéraire",
+     "pos": "adj.",
+     "zh": "文学的",
+     "ipa": "liteʁɛʁ",
+     "def": "Qui concerne la littérature.",
+     "ex_fr": "Elle fait des études littéraires à l'université.",
+     "ex_zh": "她在大学里攻读文学专业。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 220
+  },
+  {
+   "start": 1124.7,
+   "end": 1128.9,
+   "fr": "ma liste de Noël d'ailleurs et j'ai mis aussi le puzzle Frankenstein. Voilà.",
+   "zh": "我的圣诞愿望清单，顺便说一句，我还把《弗兰肯斯坦》的拼图加进去了。就是这样。",
+   "words": [],
+   "i": 221
+  },
+  {
+   "start": 1128.9,
+   "end": 1133.5,
+   "fr": "Donc je vous mets les petites photos et pareil encore une fois je vous mets tous les liens en description et j'adore ces",
+   "zh": "所以我会把小照片放出来，同样地，我也再次把所有链接放在简介里。我非常喜欢这些",
+   "words": [],
+   "i": 222
+  },
+  {
+   "start": 1133.5,
+   "end": 1139.2,
+   "fr": "puzzles parce que déjà j'aime l'univers euh littéraire mais en plus il y a plein de détails donc c'est cool à faire.",
+   "zh": "拼图，因为首先我喜欢文学主题，其次细节丰富，拼起来很酷。",
+   "words": [
+    {
+     "w": "univers",
+     "lemma": "univers",
+     "pos": "n.m.",
+     "zh": "领域，世界",
+     "ipa": "ynivɛʁ",
+     "def": "Monde particulier, ensemble de caractéristiques d'une œuvre.",
+     "ex_fr": "J'aime beaucoup l'univers de ce dessinateur.",
+     "ex_zh": "我很喜欢这位画家的艺术风格世界。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 223
+  },
+  {
+   "start": 1139.2,
+   "end": 1144.4,
+   "fr": "Ensuite une activité moi je suis pas hyper fan mais je sais qu'il y a beaucoup de gens autour de moi qui adorent, c'est la peinture numérotée.",
+   "zh": "接下来的一项活动，我虽然不是很迷，但我知道身边有很多人非常喜欢，那就是数字油画。",
+   "words": [
+    {
+     "w": "peinture numérotée",
+     "lemma": "peinture numérotée",
+     "pos": "n.f.",
+     "zh": "数字油画",
+     "ipa": "pɛ̃tyʁ nymʁɔte",
+     "def": "Activité artistique consistant à peindre des zones numérotées.",
+     "ex_fr": "Elle passe ses dimanches à faire de la peinture numérotée.",
+     "ex_zh": "她周日都在画数字油画。",
+     "cefr": "B2",
+     "cat": "term"
+    }
+   ],
+   "i": 224
+  },
+  {
+   "start": 1144.4,
+   "end": 1149.5,
+   "fr": "S'il y a une personne qui est sensible au DIY autour de vous, je pense que ça lui fera plaisir de recevoir ça. Enfin,",
+   "zh": "如果你身边有人喜欢手工 DIY，我想收到这个他们会很高兴的。最后，",
+   "words": [
+    {
+     "w": "sensible au",
+     "lemma": "sensible à",
+     "pos": "adj.",
+     "zh": "对……感兴趣的，对……敏感的",
+     "ipa": "sɑ̃sibl a",
+     "def": "Réceptif à, qui s'intéresse à quelque chose.",
+     "ex_fr": "Il est très sensible à l'art contemporain.",
+     "ex_zh": "他对当代艺术很敏感/感兴趣。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 225
+  },
+  {
+   "start": 1149.5,
+   "end": 1159.1,
+   "fr": "on termine avec la cuisine. Alors quand je parle de cuisine, ça peut aller d'épices euh terre exotique ou Rollinger. J'en ai beaucoup chez moi,",
+   "zh": "我们以美食结尾。当我提到美食时，可以是来自 Terre Exotique 或 Roellinger 的香料。我家里有很多，",
+   "words": [
+    {
+     "w": "épices",
+     "lemma": "épice",
+     "pos": "n.f.",
+     "zh": "香料，调料",
+     "ipa": "epis",
+     "def": "Substance végétale parfumée utilisée en cuisine.",
+     "ex_fr": "J'ajoute toujours beaucoup d'épices dans mes plats.",
+     "ex_zh": "我在菜里总是加很多香料。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 226
+  },
+  {
+   "start": 1159.1,
+   "end": 1163.9,
+   "fr": "c'est un plaisir à chaque fois de mettre des bonnes épices dans mes plats parce que ça change absolument tout. Enfin",
+   "zh": "每次在菜里放好香料都是一种享受，因为这能改变一切。不过，",
+   "words": [],
+   "i": 227
+  },
+  {
+   "start": 1163.9,
+   "end": 1170.6,
+   "fr": "non, ça change pas tout. Euh la qualité des produits et euh la technique de cuisson, c'est bien mais c'est vrai",
+   "zh": "不对，也不能改变一切。食材的质量和烹饪技巧固然重要，但确实",
+   "words": [
+    {
+     "w": "cuisson",
+     "lemma": "cuisson",
+     "pos": "n.f.",
+     "zh": "烹饪，蒸煮",
+     "ipa": "kɥisɔ̃",
+     "def": "Action de faire cuire des aliments.",
+     "ex_fr": "La cuisson de ce gâteau prend trente minutes.",
+     "ex_zh": "这个蛋糕需要烤三十分钟。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 228
+  },
+  {
+   "start": 1170.6,
+   "end": 1176.0,
+   "fr": "quand on rajoute des petites épices même sur une salade de tomates, franchement euh c'est trop trop bon quoi. Et puis je",
+   "zh": "当加上一点点香料，哪怕是放在番茄沙拉上，坦白讲真的太美味了。而且我",
+   "words": [
+    {
+     "w": "franchement",
+     "lemma": "franchement",
+     "pos": "adv.",
+     "zh": "坦白地说，说实话",
+     "ipa": "fʁɑ̃ʃmɑ̃",
+     "def": "Honnêtement, vraiment.",
+     "ex_fr": "Franchement, je ne sais pas quoi faire.",
+     "ex_zh": "说实话，我不知道该怎么办。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 229
+  },
+  {
+   "start": 1176.0,
+   "end": 1182.5,
+   "fr": "crois qu'une petite boîte d'épices ouais c'est 11 €. Donc si on veut vraiment faire un seul cadeau à un petit budget euh c'est chouette. Ensuite pour tout ce",
+   "zh": "记得一小盒香料好像才 11 欧。所以如果预算有限但只想送一份礼物的话，这很棒。接下来关于所有的",
+   "words": [
+    {
+     "w": "chouette",
+     "lemma": "chouette",
+     "pos": "adj.",
+     "zh": "棒的，极好的",
+     "ipa": "ʃwet",
+     "def": "Sympathique, agréable, super (familier).",
+     "ex_fr": "Nous avons passé une chouette soirée.",
+     "ex_zh": "我们度过了一个美好的夜晚。",
+     "cefr": "A2",
+     "cat": "slang"
+    }
+   ],
+   "i": 230
+  },
+  {
+   "start": 1182.5,
+   "end": 1188.2,
+   "fr": "qui était et tisane, moi je suis ultra fan de la Fleur Nue, je vous en ai déjà parlé. Alors je suis une grande",
+   "zh": "茶和草本茶，我超级迷 La Fleur Nue 这个品牌，我之前跟你们提到过。我是一个非常喜欢",
+   "words": [
+    {
+     "w": "tisane",
+     "lemma": "tisane",
+     "pos": "n.f.",
+     "zh": "花草茶",
+     "ipa": "tizan",
+     "def": "Boisson à base d'infusion de plantes.",
+     "ex_fr": "Je bois une tisane le soir pour mieux dormir.",
+     "ex_zh": "我晚上喝一杯花草茶以便睡得更好。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 231
+  },
+  {
+   "start": 1188.2,
+   "end": 1195.7,
+   "fr": "consommatrice de thé, vous le savez. Ouh là là là là, trop de soleil. J'ai un placard à thé qui est rempli. Mais pourquoi je vous parle de la Fleur Nue ?",
+   "zh": "喝茶的人，你们知道的。哎呀，阳光太强烈了！我有一个茶柜都装满了。但我为什么向你们推荐 La Fleur Nue 呢？",
+   "words": [
+    {
+     "w": "consommatrice",
+     "lemma": "consommateur",
+     "pos": "n.f.",
+     "zh": "饮用者，消费者",
+     "ipa": "kɔ̃sɔmatœʁ",
+     "def": "Personne qui achète et utilise des biens ou des produits.",
+     "ex_fr": "Les consommateurs achètent de plus en plus en ligne.",
+     "ex_zh": "消费者越来越多地在网上购物。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 232
+  },
+  {
+   "start": 1195.7,
+   "end": 1203.3,
+   "fr": "Parce qu'en fait tout est bio, que les fleurs qui sont dans les infusions et dans les thés sont toutes des fleurs françaises qui même la camomille vient",
+   "zh": "因为其实所有材料都是有机的，花草茶和茶里用到的花全都是法国本地的花，甚至连甘菊都来自",
+   "words": [
+    {
+     "w": "bio",
+     "lemma": "bio",
+     "pos": "adj.",
+     "zh": "有机的",
+     "ipa": "bio",
+     "def": "Produit issu de l'agriculture biologique.",
+     "ex_fr": "J'achète des légumes bio au marché.",
+     "ex_zh": "我在市场买有机蔬菜。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "infusions",
+     "lemma": "infusion",
+     "pos": "n.f.",
+     "zh": "花草茶，浸泡茶",
+     "ipa": "ɛ̃fyzjɔ̃",
+     "def": "Boisson obtenue en versant de l'eau bouillante sur des plantes.",
+     "ex_fr": "Prépare-moi une infusion de verveine s'il te plaît.",
+     "ex_zh": "请帮我泡一杯马鞭草茶。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "camomille",
+     "lemma": "camomille",
+     "pos": "n.f.",
+     "zh": "洋甘菊",
+     "ipa": "kamomil",
+     "def": "Plante aux fleurs blanches utilisée en infusion calmante.",
+     "ex_fr": "La camomille aide à trouver le sommeil.",
+     "ex_zh": "洋甘菊有助于睡眠。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 233
+  },
+  {
+   "start": 1203.3,
+   "end": 1208.4,
+   "fr": "de Corse. Euh donc déjà l'impact écologique est énormément réduit et en plus il n'y a pas tous ces pesticides",
+   "zh": "科西嘉岛。所以首先环境影响大大减少，而且也没有所有那些农药，",
+   "words": [
+    {
+     "w": "impact",
+     "lemma": "impact",
+     "pos": "n.m.",
+     "zh": "影响，冲击",
+     "ipa": "ɛ̃pakt",
+     "def": "Effet, influence, conséquence.",
+     "ex_fr": "Nos choix ont un impact direct sur la planète.",
+     "ex_zh": "我们的选择对地球有着直接的影响。",
+     "cefr": "B1",
+     "cat": "vocab"
+    },
+    {
+     "w": "pesticides",
+     "lemma": "pesticide",
+     "pos": "n.m.",
+     "zh": "农药，杀虫剂",
+     "ipa": "pɛstisid",
+     "def": "Produit chimique utilisé en agriculture pour tuer les nuisibles.",
+     "ex_fr": "Il faut réduire l'usage des pesticides dans les cultures.",
+     "ex_zh": "必须减少农作物中农药的使用。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 234
+  },
+  {
+   "start": 1208.4,
+   "end": 1215.7,
+   "fr": "que l'on retrouve dans les fleurs qui viennent d'Asie qui sont importées et donc des pesticides que l'on va boire dans nos thés et dans nos tisanes. En",
+   "zh": "那些在进口的亚洲花茶里常见的农药，防止我们喝茶或花草茶时把农药喝进肚子。另外",
+   "words": [
+    {
+     "w": "importées",
+     "lemma": "importer",
+     "pos": "v.",
+     "zh": "进口的",
+     "ipa": "ɛ̃pɔʁte",
+     "def": "Faire venir des marchandises d'un pays étranger.",
+     "ex_fr": "La France importe beaucoup de fruits d'Espagne.",
+     "ex_zh": "法国从西班牙进口大量水果。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 235
+  },
+  {
+   "start": 1215.7,
+   "end": 1220.6,
+   "fr": "plus c'est délicieux, c'est une marque française. Voilà moi je trouve que c'est un merveilleux cadeau. J'en ai chez moi",
+   "zh": "它味道极佳，是一个法国品牌。总之，我觉得这是一个极好的礼物。我家里就有，",
+   "words": [
+    {
+     "w": "merveilleux",
+     "lemma": "merveilleux",
+     "pos": "adj.",
+     "zh": "绝妙的，极好的",
+     "ipa": "mɛʁvɛjø",
+     "def": "Magnifique, extraordinaire, qui вызывает l'admiration.",
+     "ex_fr": "Nous avons passé un séjour merveilleux à la mer.",
+     "ex_zh": "我们在海边度过了一段美妙的时光。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 236
+  },
+  {
+   "start": 1220.6,
+   "end": 1225.9,
+   "fr": "dès que j'ai des amis qui viennent, ils adorent boire ça et il m'arrive d'en offrir et c'est toujours un beau cadeau.",
+   "zh": "每当有朋友来家里，他们都很喜欢喝，我有时也会买来送人，这总是一份体面的礼物。",
+   "words": [
+    {
+     "w": "il m'arrive d'en",
+     "lemma": "arriver (il me/te/lui... arrive de)",
+     "pos": "loc.",
+     "zh": "我偶尔会……",
+     "ipa": "il m‿aʁiv də",
+     "def": "Se produire, avoir l'habitude de faire quelque chose occasionnellement.",
+     "ex_fr": "Il m'arrive de travailler tard le soir.",
+     "ex_zh": "我有时会工作到深夜。",
+     "cefr": "B1",
+     "cat": "pattern"
+    }
+   ],
+   "i": 237
+  },
+  {
+   "start": 1225.9,
+   "end": 1233.01,
+   "fr": "Et puis même une boîte comme ça, tu ouvres, tu as la rose comme ça. Non mais moi j'adore.",
+   "zh": "而且即使只是这样一个盒装，你打开就能看到原朵玫瑰。讲真我真的很喜欢。",
+   "words": [],
+   "i": 238
+  },
+  {
+   "start": 1233.01,
+   "end": 1241.81,
+   "fr": "Ensuite, plus gros budget, mes cadeaux que l'on garde à vie qui fait très très plaisir, c'est tout ce qui est cocotte Staub et le Creuset. Moi c'est vrai que",
+   "zh": "接下来是高预算选项，可以终身保存且送人非常体面的礼物，那就是 Staub 和 Le Creuset 的铸铁锅。我确实",
+   "words": [
+    {
+     "w": "cocotte",
+     "lemma": "cocotte",
+     "pos": "n.f.",
+     "zh": "炖锅，铸铁锅",
+     "ipa": "kɔkɔt",
+     "def": "Récipient de cuisine fermé par un couvercle pour mijoter les plats.",
+     "ex_fr": "Elle prépare un bœuf bourguignon dans sa cocotte.",
+     "ex_zh": "她用铸铁锅炖勃艮第牛肉。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 239
+  },
+  {
+   "start": 1241.81,
+   "end": 1246.51,
+   "fr": "J'ai deux Staub, j'ai la cocotte citrouille, la fameuse que vous connaissez qui est sublime.",
+   "zh": "我有两个Staub的锅，我有那款大家熟知的、非常绝美的南瓜炖锅。",
+   "words": [
+    {
+     "w": "cocotte",
+     "lemma": "cocotte",
+     "pos": "n.f.",
+     "zh": "炖锅，铸铁锅",
+     "ipa": "kɔkɔt",
+     "def": "Récipient de cuisine fermé par un couvercle pour mijoter les plats.",
+     "ex_fr": "Elle prépare un bœuf bourguignon dans sa cocotte.",
+     "ex_zh": "她用铸铁锅炖勃艮第牛肉。",
+     "cefr": "B2",
+     "cat": "vocab"
+    },
+    {
+     "w": "sublime",
+     "lemma": "sublime",
+     "pos": "adj.",
+     "zh": "绝美的，极其完美的",
+     "ipa": "sy.blim",
+     "def": "D'une beauté extraordinaire.",
+     "ex_fr": "Le coucher de soleil sur la mer était sublime.",
+     "ex_zh": "海上的日落美极了。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 240
+  },
+  {
+   "start": 1246.51,
+   "end": 1251.51,
+   "fr": "Je l'avais d'ailleurs eu à Noël et mon anniversaire, c'était un cadeau de toute ma famille qui avait été cumulé.",
+   "zh": "顺便说一句，这是我圣诞节和生日收到的，是我全家人凑在一起送的礼物。",
+   "words": [
+    {
+     "w": "d'ailleurs",
+     "lemma": "d'ailleurs",
+     "pos": "adv.",
+     "zh": "顺便一提，此外",
+     "ipa": "dajœʁ",
+     "def": "Mot servant à introduire une information supplémentaire.",
+     "ex_fr": "D'ailleurs, as-tu aimé le cadeau que je t'ai offert ?",
+     "ex_zh": "顺便问一下，你喜欢我送你的礼物吗？",
+     "cefr": "B1",
+     "cat": "interj"
+    },
+    {
+     "w": "cumulé",
+     "lemma": "cumuler",
+     "pos": "v.",
+     "zh": "合并，累计",
+     "ipa": "kymyle",
+     "def": "Rassembler, additionner plusieurs choses.",
+     "ex_fr": "Il cumule deux emplois pour gagner sa vie.",
+     "ex_zh": "他兼两份工作来谋生。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 241
+  },
+  {
+   "start": 1251.51,
+   "end": 1256.01,
+   "fr": "Et la Staub c'est pareil, c'était ma mère qui me l'avait offerte pour un Noël, donc voilà.",
+   "zh": "另一款Staub也是一样，是我妈妈在某一个圣诞节送给我的，所以就是这样。",
+   "words": [],
+   "i": 242
+  },
+  {
+   "start": 1256.01,
+   "end": 1260.61,
+   "fr": "Ça, ça fait partie de mes cadeaux préférés. Bon maintenant j'ai ce qu'il faut, mais c'est vrai que ça fait toujours plaisir.",
+   "zh": "这算是我最喜欢的礼物之一。好吧，现在我该有的都有了，但收到这些真的总是让人开心。",
+   "words": [
+    {
+     "w": "ce qu'il faut",
+     "lemma": "ce qu'il faut",
+     "pos": "loc.",
+     "zh": "所需的一切",
+     "ipa": "sə kil fo",
+     "def": "La quantité ou la chose nécessaire.",
+     "ex_fr": "J'ai tout ce qu'il faut pour cuisiner ce plat.",
+     "ex_zh": "我做这道菜需要的东西都有了。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 243
+  },
+  {
+   "start": 1260.61,
+   "end": 1264.01,
+   "fr": "Après ça va aussi pour tout ce qui est plat, vous savez les plats que l'on met dans le four ou même pour les moules à gâteaux,",
+   "zh": "另外，这也适用于各种烤盘，就是那种放进烤箱里的烤盘，甚至是蛋糕模具，",
+   "words": [
+    {
+     "w": "moules à gâteaux",
+     "lemma": "moule à gâteau",
+     "pos": "n.m.",
+     "zh": "蛋糕模具",
+     "ipa": "mul a ɡato",
+     "def": "Récipient pour donner une forme aux gâteaux en cuisant.",
+     "ex_fr": "Verse la pâte dans le moule à gâteau.",
+     "ex_zh": "把面糊倒进蛋糕模具里。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 244
+  },
+  {
+   "start": 1264.01,
+   "end": 1269.31,
+   "fr": "toutes ces choses-là. Le Creuset fait aussi des plats. Moi j'ai Émile Henry donc voilà, c'est un petit peu la même gamme,",
+   "zh": "所有这类东西。Le Creuset也出烤盘。我有Émile Henry的，所以你看，算是一个档次的品牌，",
+   "words": [
+    {
+     "w": "gamme",
+     "lemma": "gamme",
+     "pos": "n.f.",
+     "zh": "档次，系列",
+     "ipa": "ɡam",
+     "def": "Ensemble de produits assortis d'une marque.",
+     "ex_fr": "Cette marque lance une nouvelle gamme hydratante.",
+     "ex_zh": "该品牌推出了一个新的保湿系列。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 245
+  },
+  {
+   "start": 1269.31,
+   "end": 1273.61,
+   "fr": "mais en tout cas je trouve que c'est chouette d'avoir du beau matériel de cuisine, ça donne envie de cuisiner et puis ça",
+   "zh": "但无论如何，我觉得拥有漂亮的厨具真的很棒，让人有下厨的欲望，而且",
+   "words": [
+    {
+     "w": "chouette",
+     "lemma": "chouette",
+     "pos": "adj.",
+     "zh": "棒的，讨人喜欢的",
+     "ipa": "ʃwet",
+     "def": "Sympathique, agréable, super (familier).",
+     "ex_fr": "Nous avons passé une chouette soirée.",
+     "ex_zh": "我们度过了一个美好的夜晚。",
+     "cefr": "A2",
+     "cat": "slang"
+    },
+    {
+     "w": "matériel",
+     "lemma": "matériel",
+     "pos": "n.m.",
+     "zh": "用具，设备",
+     "ipa": "matɛʁjɛl",
+     "def": "Ensemble des objets et outils nécessaires pour une activité.",
+     "ex_fr": "Le professeur a apporté tout le matériel pour l'expérience.",
+     "ex_zh": "老师带齐了做实验的所有设备。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 246
+  },
+  {
+   "start": 1273.61,
+   "end": 1276.81,
+   "fr": "change tout quoi. Vraiment d me avoir une cocotte en fonte !",
+   "zh": "真的能改变一切。拥有一款铸铁炖锅真的太棒了！",
+   "words": [
+    {
+     "w": "fonte",
+     "lemma": "fonte",
+     "pos": "n.f.",
+     "zh": "铸铁",
+     "ipa": "fɔ̃t",
+     "def": "Alliage de fer et de carbone utilisé pour des ustensiles lourds.",
+     "ex_fr": "Une poêle en fonte retient très bien la chaleur.",
+     "ex_zh": "铸铁煎锅保温性能非常好。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 247
+  },
+  {
+   "start": 1276.81,
+   "end": 1283.51,
+   "fr": "En plus vous savez moi sur mes Staub, il y a la technologie où sur le couvercle il y a des petits pointons, il y a des petits...",
+   "zh": "而且你知道吗，在我的Staub锅盖上有一种特别的技术，上面有一些小凸起...",
+   "words": [
+    {
+     "w": "couvercle",
+     "lemma": "couvercle",
+     "pos": "n.m.",
+     "zh": "锅盖",
+     "ipa": "kuvɛʁkl",
+     "def": "Objet qui sert à fermer un récipient.",
+     "ex_fr": "N'oublie pas de mettre le couvercle sur la casserole.",
+     "ex_zh": "别忘了给锅盖上盖子。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 248
+  },
+  {
+   "start": 1283.51,
+   "end": 1288.61,
+   "fr": "il y a du relief en fait pour conserver l'humidité dans la cocotte et ça fonctionne super bien.",
+   "zh": "实际上是有凹凸纹理来保持锅内的水分，效果非常好。",
+   "words": [
+    {
+     "w": "relief",
+     "lemma": "relief",
+     "pos": "n.m.",
+     "zh": "凹凸纹理，浮雕",
+     "ipa": "ʁəljɛf",
+     "def": "Partie qui dépasse, qui est en saillie par rapport à une surface.",
+     "ex_fr": "Cette carte géographique a du relief.",
+     "ex_zh": "这幅地理地图是有立体浮雕感的。",
+     "cefr": "B2",
+     "cat": "vocab"
+    },
+    {
+     "w": "humidité",
+     "lemma": "humidité",
+     "pos": "n.f.",
+     "zh": "湿度，水分",
+     "ipa": "ymidite",
+     "def": "Présence d'eau ou de vapeur d'eau dans l'air ou dans un corps.",
+     "ex_fr": "Il y a beaucoup d'humidité dans cette cave.",
+     "ex_zh": "这个地窖里有很多湿气。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 249
+  },
+  {
+   "start": 1288.61,
+   "end": 1293.51,
+   "fr": "Et enfin si vous voulez vous séparer de tout ce qui est poêle en téflon, tous ces trucs plein de cochonneries,",
+   "zh": "最后，如果你想淘汰所有的特氟龙不粘锅，那些装满有害化学物质的东西，",
+   "words": [
+    {
+     "w": "cochonneries",
+     "lemma": "cochonnerie",
+     "pos": "n.f.",
+     "zh": "脏东西，垃圾/有害物质",
+     "ipa": "kɔʃɔnʁi",
+     "def": "Chose de mauvaise qualité ou malsaine (familier).",
+     "ex_fr": "Il ne faut pas manger toutes ces cochonneries industrielles.",
+     "ex_zh": "不应该吃那些垃圾加工食品。",
+     "cefr": "B2",
+     "cat": "slang"
+    }
+   ],
+   "i": 250
+  },
+  {
+   "start": 1293.51,
+   "end": 1297.51,
+   "fr": "moi c'est vrai que je suis fan de mes poêles de Buyer, j'ai aussi des casseroles de Buyer.",
+   "zh": "我真的非常喜欢我的De Buyer平底锅，我也有De Buyer的汤锅。",
+   "words": [
+    {
+     "w": "poêles",
+     "lemma": "poêle",
+     "pos": "n.f.",
+     "zh": "平底煎锅",
+     "ipa": "pwal",
+     "def": "Ustensile de cuisine pour faire frire ou sauter des aliments.",
+     "ex_fr": "Fais chauffer un peu d'huile dans la poêle.",
+     "ex_zh": "在平底锅里烧热一点油。",
+     "cefr": "A2",
+     "cat": "vocab"
+    },
+    {
+     "w": "casseroles",
+     "lemma": "casserole",
+     "pos": "n.f.",
+     "zh": "带柄小炖锅，汤锅",
+     "ipa": "kasʁɔl",
+     "def": "Récipient profond avec un manche pour cuire des aliments.",
+     "ex_fr": "Fais bouillir de l'eau dans une casserole.",
+     "ex_zh": "在一个小汤锅里烧开水。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 251
+  },
+  {
+   "start": 1297.51,
+   "end": 1300.81,
+   "fr": "Donc ça c'est un cadeau sympa à faire si on veut faire un cadeau sur plusieurs années,",
+   "zh": "所以如果想送一份跨越好几年的礼物，这是个很棒的选择，",
+   "words": [],
+   "i": 252
+  },
+  {
+   "start": 1300.81,
+   "end": 1306.2,
+   "fr": "je sais pas à Noël tu achètes deux poêles, le suivant tu achètes encore deux poêles, après tu achètes les casseroles.",
+   "zh": "比如某一年圣诞节你买两口平底锅，下一年你再买两口，之后你再买汤锅。",
+   "words": [],
+   "i": 253
+  },
+  {
+   "start": 1306.2,
+   "end": 1309.9,
+   "fr": "Enfin bref tu achètes au fur et à mesure",
+   "zh": "总之，你一步一步地分批买，",
+   "words": [
+    {
+     "w": "au fur et à mesure",
+     "lemma": "au fur et à mesure",
+     "pos": "loc.adv.",
+     "zh": "逐渐，一步步地",
+     "ipa": "o fyʁ e a m(ə)zyʁ",
+     "def": "Progressivement, petit à petit en même temps que le temps passe.",
+     "ex_fr": "J'apprends le français au fur et à mesure des leçons.",
+     "ex_zh": "我随着课程的推进一点点学习法语。",
+     "cefr": "B1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 254
+  },
+  {
+   "start": 1309.9,
+   "end": 1313.7,
+   "fr": "et pour le coup des poêles en acier ou des casseroles professionnelles, ça se garde toute une vie.",
+   "zh": "这样一来，精钢平底锅或专业锅具真的是可以用一辈子。",
+   "words": [
+    {
+     "w": "pour le coup",
+     "lemma": "pour le coup",
+     "pos": "loc.adv.",
+     "zh": "这一次，就这一点而言",
+     "ipa": "puʁ lə ku",
+     "def": "Pour cette fois ; dans cette situation précise.",
+     "ex_fr": "Pour le coup, il a tout à fait raison.",
+     "ex_zh": "这一次，他完全说得对。",
+     "cefr": "B2",
+     "cat": "interj"
+    },
+    {
+     "w": "acier",
+     "lemma": "acier",
+     "pos": "n.m.",
+     "zh": "钢",
+     "ipa": "asje",
+     "def": "Alliage de fer et de carbone très résistant.",
+     "ex_fr": "Ces couteaux de cuisine sont en acier inoxydable.",
+     "ex_zh": "这些厨房刀具是不锈钢制的。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 255
+  },
+  {
+   "start": 1313.7,
+   "end": 1318.9,
+   "fr": "Évidemment il faut quand même l'offrir à quelqu'un de soigneux qui connaît la valeur de ces choses-là,",
+   "zh": "当然，这还是得送给细心爱物、懂得这些东西价值的人，",
+   "words": [
+    {
+     "w": "soigneux",
+     "lemma": "soigneux",
+     "pos": "adj.",
+     "zh": "细心的，爱惜物品的",
+     "ipa": "swaɲø",
+     "def": "Qui fait les choses avec soin, application et propreté.",
+     "ex_fr": "C'est un élève très soigneux avec ses cahiers.",
+     "ex_zh": "这是一个对作业本非常爱惜的学生。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 256
+  },
+  {
+   "start": 1318.9,
+   "end": 1324.51,
+   "fr": "parce que moi ça m'arrive par exemple de recevoir des gens à la maison et qui m'aident très gentiment à faire la vaisselle",
+   "zh": "因为比如像我，有时家里来客人，他们非常热心地帮我洗碗，",
+   "words": [
+    {
+     "w": "faire la vaisselle",
+     "lemma": "faire la vaisselle",
+     "pos": "loc.v.",
+     "zh": "洗碗",
+     "ipa": "fɛʁ la vɛsɛl",
+     "def": "Laver les assiettes, couverts et ustensiles après le repas.",
+     "ex_fr": "Après dîner, nous faisons la vaisselle ensemble.",
+     "ex_zh": "晚饭后，我们一起洗碗。",
+     "cefr": "A1",
+     "cat": "colloc"
+    }
+   ],
+   "i": 257
+  },
+  {
+   "start": 1324.51,
+   "end": 1328.31,
+   "fr": "et je vois qu'il malmène un peu ma poêle ou qu'il la met au lave-vaisselle et je suis là en mode",
+   "zh": "然后我看到他对待我的平底锅有点粗鲁，或者把它放进洗碗机，我当时就那种表情（笑）。",
+   "words": [
+    {
+     "w": "malmène",
+     "lemma": "malmener",
+     "pos": "v.",
+     "zh": "粗暴对待，损害",
+     "ipa": "malmᵅne",
+     "def": "Traiter sans ménagement, rudoyer un objet ou une personne.",
+     "ex_fr": "Il ne faut pas malmener tes affaires de sport.",
+     "ex_zh": "你不能粗鲁对待你的运动装备。",
+     "cefr": "B2",
+     "cat": "vocab"
+    },
+    {
+     "w": "lave-vaisselle",
+     "lemma": "lave-vaisselle",
+     "pos": "n.m.",
+     "zh": "洗碗机",
+     "ipa": "lav vɛsɛl",
+     "def": "Appareil électroménager qui lave la vaisselle automatiquement.",
+     "ex_fr": "Range les assiettes sales dans le lave-vaisselle.",
+     "ex_zh": "把脏盘子放进洗碗机里。",
+     "cefr": "A1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 258
+  },
+  {
+   "start": 1328.31,
+   "end": 1331.81,
+   "fr": "Un petit peu comme les couteaux de cuisine. Voilà j'ai aussi des beaux couteaux de cuisine",
+   "zh": "有点像厨刀。你看，我也有很好的厨刀，",
+   "words": [],
+   "i": 259
+  },
+  {
+   "start": 1331.81,
+   "end": 1338.2,
+   "fr": "et les gens en fait ne savent pas prendre soin des belles choses comme ça. Donc ça demande quand même un peu une éducation.",
+   "zh": "但人们其实不知道该怎么保养这么好的东西。所以这确实需要一些了解和习惯。",
+   "words": [
+    {
+     "w": "prendre soin",
+     "lemma": "prendre soin",
+     "pos": "loc.v.",
+     "zh": "保养，爱护",
+     "ipa": "pʁɑ̃dʁ swɛ̃",
+     "def": "Veiller sur quelqu'un ou quelque chose pour le protéger.",
+     "ex_fr": "Il faut prendre soin de sa santé.",
+     "ex_zh": "必须照顾好自己的身体。",
+     "cefr": "A2",
+     "cat": "colloc"
+    }
+   ],
+   "i": 260
+  },
+  {
+   "start": 1338.2,
+   "end": 1341.9,
+   "fr": "Si la personne n'est pas sensible, ça ne sert à rien de leur offrir ça.",
+   "zh": "如果这个人对此不敏感/不在意，送给他们这个完全没意义。",
+   "words": [
+    {
+     "w": "ça ne sert à rien de",
+     "lemma": "ne servir à rien de",
+     "pos": "loc.v.",
+     "zh": "做……毫无意义",
+     "ipa": "nə sɛʁvʁ a ʁjɛ̃ də",
+     "def": "il est inutile de faire quelque chose",
+     "ex_fr": "Il ne sert à rien de s'inquiéter.",
+     "ex_zh": "担心是没有用的。",
+     "cefr": "B1",
+     "cat": "pattern"
+    }
+   ],
+   "i": 261
+  },
+  {
+   "start": 1341.9,
+   "end": 1347.01,
+   "fr": "Mais si une personne est soigneuse et aime prendre au des éléments, alors ouais pour moi c'est vraiment l'un des meilleurs",
+   "zh": "但如果一个人很细致并且喜欢这些物件，那么对我来说，这真的是最好的",
+   "words": [],
+   "i": 262
+  },
+  {
+   "start": 1347.01,
+   "end": 1352.61,
+   "fr": "cadeaux qu'on puisse faire. Pour moi niveau cuisine, je suis méga occupée, je n'ai plus besoin de rien.",
+   "zh": "礼物之一。对我来说，厨房用品方面，我已经完全齐备了，什么都不缺了。",
+   "words": [],
+   "i": 263
+  },
+  {
+   "start": 1352.61,
+   "end": 1356.61,
+   "fr": "J'ai voilà, ça ça m'a fait mes Noël et mes anniversaires pendant des années, mais en tout cas ce sont de très beaux",
+   "zh": "你看，这些东西包揽了我好几年的圣诞和生日礼物，但无论如何，这些都是极好的",
+   "words": [],
+   "i": 264
+  },
+  {
+   "start": 1356.61,
+   "end": 1360.71,
+   "fr": "cadeaux. Voilà, je crois que j'ai fait le tour. Là franchement, je pense que je vous ai donné beaucoup beaucoup d'idées de cadeaux de Noël.",
+   "zh": "礼物。好了，我想我已经说得差不多了。坦白讲，我觉得我已经给了你们非常非常多圣诞礼物的点子。",
+   "words": [],
+   "i": 265
+  },
+  {
+   "start": 1360.71,
+   "end": 1367.61,
+   "fr": "Alors juste assis, attendez, il y a aussi un autre cadeau de Noël que j'ai proposé à mon frère",
+   "zh": "啊，等等，还有一份我建议给我弟弟/哥哥的圣诞礼物，",
+   "words": [],
+   "i": 266
+  },
+  {
+   "start": 1367.61,
+   "end": 1370.61,
+   "fr": "parce que je je vous en ai déjà vaguement parlé mais moi je suis très prévoyante par rapport à ma retraite,",
+   "zh": "因为我之前跟你们隐约提过，我对自己的养老计划非常有远见，",
+   "words": [
+    {
+     "w": "vaguement",
+     "lemma": "vaguement",
+     "pos": "adv.",
+     "zh": "含糊地，隐约地",
+     "ipa": "vaɡmɑ̃",
+     "def": "d'une manière peu précise",
+     "ex_fr": "Je connais vaguement cette ville.",
+     "ex_zh": "我对这座城市略知一二。",
+     "cefr": "B2",
+     "cat": "vocab"
+    },
+    {
+     "w": "prévoyante",
+     "lemma": "prévoyant",
+     "pos": "adj.",
+     "zh": "有远见的，未雨绸缪的",
+     "ipa": "pʁevwajɑ̃",
+     "def": "qui pense à l'avenir et prend des précautions",
+     "ex_fr": "Il est très prévoyant pour ses vacances.",
+     "ex_zh": "他为假期做了充分的预先准备。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 267
+  },
+  {
+   "start": 1370.61,
+   "end": 1373.91,
+   "fr": "enfin je construis mon patrimoine. Pardon, que dis-je, mon mariage et j'en...",
+   "zh": "总之我在积累资产。抱歉，我在说什么呢，是我的婚礼，我...",
+   "words": [],
+   "i": 268
+  },
+  {
+   "start": 1373.91,
+   "end": 1378.11,
+   "fr": "J'ai parlé à mon frère et mon frère a aussi ouvert son PEA comme moi. Et donc,",
+   "zh": "我和我兄弟聊了聊，他也跟我一样开通了个人股票账户（PEA）。所以，",
+   "words": [
+    {
+     "w": "ouvert",
+     "lemma": "ouvrir",
+     "pos": "v.",
+     "zh": "开立（账户）",
+     "ipa": "uvʁiʁ",
+     "def": "commencer ou créer un compte en banque",
+     "ex_fr": "Je voudrais ouvrir un compte épargne.",
+     "ex_zh": "我想开一个储蓄账户。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 269
+  },
+  {
+   "start": 1378.11,
+   "end": 1382.11,
+   "fr": "je lui dis : « Mais qu'est-ce que tu veux à Noël ? Parce que je t'ai pas en plus pas acheté de cadeau d'anniversaire, mais si...",
+   "zh": "我问他：“你圣诞节想要什么？因为我还没给你买生日礼物，但如果你...”，",
+   "words": [],
+   "i": 270
+  },
+  {
+   "start": 1382.11,
+   "end": 1386.61,
+   "fr": "tu veux, je peux te faire un combo des deux. Donc soit je t'offre un plus gros cadeau, tu choisis, soit si tu veux, je...",
+   "zh": "想的话，我可以给你合在一起买。所以要么我送你一份更大份的礼物，你自己选；要么如果你愿意，我...",
+   "words": [
+    {
+     "w": "combo",
+     "lemma": "combo",
+     "pos": "n.m.",
+     "zh": "组合，合体",
+     "ipa": "kɔmbo",
+     "def": "une combinaison de plusieurs choses",
+     "ex_fr": "C'est le combo parfait entre le travail et les loisirs.",
+     "ex_zh": "这是工作和休闲的完美结合。",
+     "cefr": "B2",
+     "cat": "slang"
+    }
+   ],
+   "i": 271
+  },
+  {
+   "start": 1386.61,
+   "end": 1392.91,
+   "fr": "t'offre des ETF. Oui, on peut aussi offrir des placements en bourse pour Noël. Bon, c'est assez...",
+   "zh": "送你ETF基金。是的，圣诞节也可以送股市理财产品 [笑]。好吧，这还挺...",
+   "words": [
+    {
+     "w": "placements",
+     "lemma": "placement",
+     "pos": "n.m.",
+     "zh": "投资，理财",
+     "ipa": "plasmɑ̃",
+     "def": "un investissement financier",
+     "ex_fr": "Il cherche un placement sûr pour son argent.",
+     "ex_zh": "他正在为自己的钱寻找一个安全的投资方式。",
+     "cefr": "B2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 272
+  },
+  {
+   "start": 1392.91,
+   "end": 1397.61,
+   "fr": "drôle, mais en fait quand on n'est pas matérialiste ou qu'on a déjà beaucoup de choses et qu'on ne pense à rien, bah ça...",
+   "zh": "搞笑的，但实际上当一个人不追求物质，或者已经有很多东西、想不到想要什么时，这...",
+   "words": [
+    {
+     "w": "matérialiste",
+     "lemma": "matérialiste",
+     "pos": "adj.",
+     "zh": "物质主义的，看重物质的",
+     "ipa": "mateʁjalist",
+     "def": "qui accorde trop d'importance à l'argent et aux biens matériels",
+     "ex_fr": "Elle n'est pas du tout matérialiste.",
+     "ex_zh": "她一点也不物质。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 273
+  },
+  {
+   "start": 1397.61,
+   "end": 1402.21,
+   "fr": "peut être le cadeau sympa. Bon, j'attends la réponse de mon frère. Je sais pas s'il va me dire oui ou non,",
+   "zh": "可能是一个挺不错的礼物。好吧，我在等我弟的回复。我不知道他会答应还是拒绝，",
+   "words": [],
+   "i": 274
+  },
+  {
+   "start": 1402.21,
+   "end": 1407.91,
+   "fr": "mais en tout cas c'est vrai que j'ai pensé à ça. Je vous souhaite bien du courage pour vos achats de Noël et si...",
+   "zh": "但无论如何我确实想到这个了。祝大家选购圣诞礼物顺利！如果...",
+   "words": [],
+   "i": 275
+  },
+  {
+   "start": 1407.91,
+   "end": 1412.41,
+   "fr": "vous pouvez aussi faire une liste de Noël, franchement ça réduira la charge mentale de tout votre entourage. Je...",
+   "zh": "你们也能列一份圣诞愿望清单，说实话这能减轻你周围所有人的心理负担。我...",
+   "words": [
+    {
+     "w": "charge mentale",
+     "lemma": "charge mentale",
+     "pos": "n.f.",
+     "zh": "心理负担，心智负担",
+     "ipa": "ʃaʁʒ mɑ̃tal",
+     "def": "poids psychologique lié à la gestion quotidienne et domestique",
+     "ex_fr": "Elle ressent une forte charge mentale au travail.",
+     "ex_zh": "她在工作中感受到了巨大的心理负担。",
+     "cefr": "B2",
+     "cat": "colloc"
+    },
+    {
+     "w": "entourage",
+     "lemma": "entourage",
+     "pos": "n.m.",
+     "zh": "身边的人，亲朋好友",
+     "ipa": "ɑ̃tuʁaʒ",
+     "def": "le groupe de personnes qui entourent quelqu'un (famille, amis)",
+     "ex_fr": "Il a besoin du soutien de son entourage.",
+     "ex_zh": "他需要周围人的支持。",
+     "cefr": "B1",
+     "cat": "vocab"
+    }
+   ],
+   "i": 276
+  },
+  {
+   "start": 1412.41,
+   "end": 1418.91,
+   "fr": "réduis la charge mentale de mon entourage, j'aimerais bien qu'ils réduisent la mienne en m'envoyant leur liste, mais on ne peut pas être parfait.",
+   "zh": "减轻了我身边人的心理负担，我也挺希望他们能给我发清单来减轻我的负担，但人无完人嘛。",
+   "words": [],
+   "i": 277
+  },
+  {
+   "start": 1418.91,
+   "end": 1422.51,
+   "fr": "Surtout si vous avez des idées, n'hésitez pas à les mettre en commentaire. Je vous fais des gros...",
+   "zh": "特别是如果您有什么好主意，欢迎在评论区留言。给你们送上大大的...",
+   "words": [
+    {
+     "w": "n'hésitez pas",
+     "lemma": "hésiter",
+     "pos": "v.",
+     "zh": "毫不犹豫，别客气",
+     "ipa": "ezite",
+     "def": "ne pas savoir quelle décision prendre",
+     "ex_fr": "N'hésitez pas à me poser des questions.",
+     "ex_zh": "请随时向我提问。",
+     "cefr": "A2",
+     "cat": "vocab"
+    }
+   ],
+   "i": 278
+  },
+  {
+   "start": 1422.51,
+   "end": 1437.14,
+   "fr": "bisous et je vous dis à vendredi prochain pour une nouvelle vidéo. [chant]",
+   "zh": "亲吻，我们下周五的新视频再见！",
+   "words": [],
+   "i": 279
+  }
+ ]
+}

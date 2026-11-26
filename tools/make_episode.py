@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Free tier quota is per model per day, so rotate to the next model on 429/503.
 MODELS = os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite").split(",")
 CHUNK = 80
+TAG = re.compile(r"\s*[\[（(]\s*(?:musique|music|rires?|applaudissements|音乐|唱歌|笑声|掌声|歌声)[^\]）)]*[\]）)]\s*", re.I)
 
 PROMPT = """Tu prépares du matériel d'écoute intensive pour des apprenants chinois de français.
 Voici des sous-titres numérotés (index, texte). Ils peuvent être fragmentés ou mal ponctués.
@@ -151,13 +152,24 @@ def main():
     cues = parse_srt(a.srt)
     print(f"{len(cues)} cues")
     sentences = build_sentences(cues, not a.no_llm, ROOT / '.cache' / a.slug)
+    # drop caption sound tags like [Musique] / [音乐]
+    for s in sentences:
+        s["fr"], s["zh"] = TAG.sub(" ", s["fr"]).strip(), TAG.sub("", s["zh"]).strip()
+    sentences = [s for s in sentences if s["fr"]]
     for i, s in enumerate(sentences):
         s["i"] = i
         s["start"], s["end"] = round(s["start"], 2), round(s["end"], 2)
 
     meta = {"title_zh": "", "desc": "", "level": "", "topic": ""}
     if not a.no_llm:
-        meta.update(llm(META_PROMPT + " ".join(s["fr"] for s in sentences[:40])))
+        for attempt in range(6):
+            try:
+                meta.update(llm(META_PROMPT + " ".join(s["fr"] for s in sentences[:40])))
+                break
+            except Exception as e:
+                print(f"  meta failed ({e}), retry {attempt + 1}", flush=True)
+                MODELS.append(MODELS.pop(0))
+                time.sleep(3)
 
     media = ROOT / "media" / a.slug
     media.mkdir(parents=True, exist_ok=True)
