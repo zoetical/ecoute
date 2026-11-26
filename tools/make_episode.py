@@ -24,6 +24,7 @@ Tâche :
    Chaque sous-titre doit appartenir à exactement une phrase, dans l'ordre, sans trou.
 2. Corrige orthographe/ponctuation/majuscules du français sans changer les mots prononcés.
    Les sous-titres automatiques contiennent parfois des mots mal reconnus : corrige-les quand le contexte ou le titre de la vidéo le montre clairement.
+   Écris les abréviations usuelles comme à l'écrit : « etc. » et non « et cetera ».
 3. Traduis chaque phrase en chinois simplifié naturel.
 4. Pour chaque phrase, choisis 0 à 3 mots ou expressions utiles (niveau B1-C1, pas les mots basiques).
    "w" doit être recopié EXACTEMENT tel qu'il apparaît dans "fr".
