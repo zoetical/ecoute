@@ -33,6 +33,7 @@ def main():
     seen = {}
     for s in data["sentences"]:
         for w in s["words"]:
+            w["lemma"] = w.get("lemma") or w["w"]
             seen.setdefault(w["lemma"].lower(), (w["lemma"], s["fr"]))
     keys = list(seen)
     cache = me.ROOT / ".cache" / slug
@@ -52,7 +53,7 @@ def main():
                     print(f"  batch {off} failed ({e}), retry {attempt + 1}", flush=True)
                     if "HTTP Error" in str(e):
                         me.MODELS.append(me.MODELS.pop(0))
-                    time.sleep(3)
+                    time.sleep(me.backoff(e, attempt))
             else:
                 sys.exit(f"batch {off} failed; re-run to resume")
             cfile.write_text(json.dumps(out, ensure_ascii=False))

@@ -13,15 +13,17 @@ ROOT = Path(__file__).resolve().parent.parent
 # Free tier quota is per model per day, so rotate to the next model on 429/503.
 MODELS = os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite").split(",")
 CHUNK = 80
-TAG = re.compile(r"\s*[\[（(]\s*(?:musique|music|rires?|applaudissements|音乐|唱歌|笑声|掌声|歌声)[^\]）)]*[\]）)]\s*", re.I)
+TAG = re.compile(r"\s*\[[^\]]{0,40}\]\s*|\s*[（(]\s*(?:musique|music|rires?|applaudissements|音乐|唱歌|笑声|掌声|歌声)[^）)]*[）)]\s*", re.I)
 
 PROMPT = """Tu prépares du matériel d'écoute intensive pour des apprenants chinois de français.
 Voici des sous-titres numérotés (index, texte). Ils peuvent être fragmentés ou mal ponctués.
 
 Tâche :
-1. Regroupe les sous-titres consécutifs en phrases complètes (une phrase = 1 à 4 sous-titres, max ~25 mots).
+1. Regroupe les sous-titres consécutifs en phrases (une phrase = 1 à 4 sous-titres, 25 mots maximum).
+   Si la personne enchaîne sans s'arrêter, coupe aux virgules ou aux pauses naturelles, même au milieu d'une phrase grammaticale.
    Chaque sous-titre doit appartenir à exactement une phrase, dans l'ordre, sans trou.
 2. Corrige orthographe/ponctuation/majuscules du français sans changer les mots prononcés.
+   Les sous-titres automatiques contiennent parfois des mots mal reconnus : corrige-les quand le contexte ou le titre de la vidéo le montre clairement.
 3. Traduis chaque phrase en chinois simplifié naturel.
 4. Pour chaque phrase, choisis 0 à 3 mots ou expressions utiles (niveau B1-C1, pas les mots basiques).
    "w" doit être recopié EXACTEMENT tel qu'il apparaît dans "fr".
@@ -31,6 +33,19 @@ Réponds uniquement en JSON :
   "words": [{"w": "...", "lemma": "...", "pos": "n.m./n.f./v./adj./adv./loc.", "zh": "..."}]}]
 
 Sous-titres :
+"""
+
+MAX_WORDS = 30
+SPLIT_PROMPT = """Tu prépares du matériel d'écoute intensive pour des apprenants chinois de français (vidéo : « {title} »).
+Les phrases ci-dessous sont trop longues pour être écoutées phrase par phrase.
+Découpe chacune en morceaux de 8 à 25 mots, aux virgules ou aux pauses naturelles (même au milieu d'une phrase grammaticale).
+Chaque morceau = des sous-titres consécutifs de cette phrase, dans l'ordre, sans trou ni chevauchement ; le premier commence au premier sous-titre de la phrase, le dernier finit au dernier.
+Pour chaque morceau : le texte français corrigé, sa traduction en chinois simplifié naturel, et 0 à 2 mots utiles (niveau B1-C1, "w" recopié EXACTEMENT tel qu'il apparaît dans "fr").
+
+Réponds uniquement en JSON, tous les morceaux de toutes les phrases dans l'ordre :
+[{"phrase": <numéro de la phrase>, "first": <index du premier sous-titre>, "last": <index du dernier>, "fr": "...", "zh": "...",
+  "words": [{"w": "...", "lemma": "...", "pos": "n.m./n.f./v./adj./adv./loc.", "zh": "..."}]}]
+
 """
 
 META_PROMPT = """Voici le début de la transcription d'une vidéo en français. Réponds en JSON :
@@ -88,11 +103,56 @@ def kimi(prompt):
     return json.loads(out["choices"][0]["message"]["content"])["result"]
 
 
+def backoff(e, attempt):
+    """Seconds to wait: overloaded (503) / rate-limited (429) models need longer than a bad answer."""
+    return min(60, 10 * (attempt + 1)) if any(c in str(e) for c in ("503", "429")) else 3
+
+
 def llm(prompt):
     return kimi(prompt) if os.environ.get("LLM") == "kimi" else gemini(prompt)
 
 
-def build_sentences(cues, use_llm, cache):
+def split_long(part, cues, title):
+    """Run-on speakers get merged into very long sentences; re-split those in one small request."""
+    long = [p for p in part if len(p["fr"].split()) > MAX_WORDS and p["_c"][1] > p["_c"][0]]
+    if not long:
+        return part
+    listing = "\n\n".join(f"Phrase {n} (sous-titres {p['_c'][0]} à {p['_c'][1]}) : {p['fr']}\n"
+                          + "\n".join(f"{k}\t{cues[k]['text']}" for k in range(p["_c"][0], p["_c"][1] + 1))
+                          for n, p in enumerate(long))
+    for attempt in range(4):
+        try:
+            out = llm(SPLIT_PROMPT.replace("{title}", title) + listing)
+            pieces = {}
+            for n, p in enumerate(long):
+                a0, a1 = p["_c"]
+                gs = [g for g in out if int(g["phrase"]) == n]
+                res, expect = [], a0
+                for k, g in enumerate(gs):
+                    last = a1 if k == len(gs) - 1 else min(int(g["last"]), a1)
+                    if last < expect:
+                        continue
+                    words = [{**w, "lemma": w.get("lemma") or w["w"]} for w in g.get("words", [])
+                             if w.get("w") and w["w"].lower() in g["fr"].lower()]
+                    res.append({"start": cues[expect]["start"], "end": cues[last]["end"],
+                                "fr": g["fr"], "zh": g["zh"], "words": words, "_c": [expect, last]})
+                    expect = last + 1
+                assert res and expect == a1 + 1, f"phrase {n} not fully covered"
+                pieces[id(p)] = res
+            break
+        except Exception as e:
+            print(f"  split failed ({e}), retry {attempt + 1}", flush=True)
+            if "HTTP Error" in str(e):
+                MODELS.append(MODELS.pop(0))
+            time.sleep(backoff(e, attempt))
+    else:
+        return part   # keep the long sentences rather than fail the episode
+    out = [q for p in part for q in pieces.get(id(p), [p])]
+    print(f"  split {len(long)} long sentences -> {len(out) - len(part) + len(long)}", flush=True)
+    return out
+
+
+def build_sentences(cues, use_llm, cache, title=""):
     if not use_llm:
         return [{"start": c["start"], "end": c["end"], "fr": c["text"], "zh": "", "words": []} for c in cues]
     sentences = []
@@ -106,7 +166,7 @@ def build_sentences(cues, use_llm, cache):
         for attempt in range(12):
             try:
                 part, expect, end = [], off, off + len(chunk)
-                groups = llm(PROMPT + listing)
+                groups = llm(PROMPT.replace("Sous-titres :", f"Titre de la vidéo : {title}\n\nSous-titres :") + listing)
                 for n, g in enumerate(groups):
                     # trust only the "last" boundary; tolerate off-by-one drift on auto-captions
                     first, last = expect, min(int(g["last"]), end - 1)
@@ -116,9 +176,10 @@ def build_sentences(cues, use_llm, cache):
                     if last < first:
                         continue
                     expect = last + 1
-                    words = [w for w in g.get("words", []) if w["w"].lower() in g["fr"].lower()]
+                    words = [{**w, "lemma": w.get("lemma") or w["w"]} for w in g.get("words", [])
+                             if w.get("w") and w["w"].lower() in g["fr"].lower()]
                     part.append({"start": cues[first]["start"], "end": cues[last]["end"],
-                                 "fr": g["fr"], "zh": g["zh"], "words": words})
+                                 "fr": g["fr"], "zh": g["zh"], "words": words, "_c": [first, last]})
                 assert expect == end, f"dropped cues from {expect}"
                 break
             except Exception as e:
@@ -126,9 +187,10 @@ def build_sentences(cues, use_llm, cache):
                 if "HTTP Error" in str(e):
                     MODELS.append(MODELS.pop(0))
                     print(f"  switching to {MODELS[0]}", flush=True)
-                    time.sleep(3)
+                    time.sleep(backoff(e, attempt))
         else:
             sys.exit(f"chunk at cue {off} failed 12 times; re-run to resume")
+        part = split_long(part, cues, title)
         cache.mkdir(parents=True, exist_ok=True)
         cfile.write_text(json.dumps(part, ensure_ascii=False))
         sentences += part
@@ -151,9 +213,10 @@ def main():
 
     cues = parse_srt(a.srt)
     print(f"{len(cues)} cues")
-    sentences = build_sentences(cues, not a.no_llm, ROOT / '.cache' / a.slug)
+    sentences = build_sentences(cues, not a.no_llm, ROOT / '.cache' / a.slug, a.title)
     # drop caption sound tags like [Musique] / [音乐]
     for s in sentences:
+        s.pop("_c", None)
         s["fr"], s["zh"] = TAG.sub(" ", s["fr"]).strip(), TAG.sub("", s["zh"]).strip()
     sentences = [s for s in sentences if s["fr"]]
     for i, s in enumerate(sentences):

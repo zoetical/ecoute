@@ -26,5 +26,19 @@
   "count": 280,
   "video": "media/idees-cadeaux-noel/video.mp4",
   "cover": "media/idees-cadeaux-noel/cover.jpg"
+ },
+ {
+  "slug": "je-ne-bois-pas",
+  "title": "Je ne bois pas, je ne fume pas... Je SHOPPE !",
+  "title_zh": "不喝酒不抽烟，我只爱买买买",
+  "desc": "博主 Marie 一边整理换季衣柜，一边分享咖啡机、草本茶、母婴和秋冬衣物等新买的好物，还聊到算法如何偷走注意力、为什么坚持做纸质产品。",
+  "level": "B2",
+  "topic": "好物分享",
+  "creator": "SleepingBeauty",
+  "free": false,
+  "duration": 1979,
+  "count": 391,
+  "video": "media/je-ne-bois-pas/video.mp4",
+  "cover": "media/je-ne-bois-pas/cover.jpg"
  }
 ]
