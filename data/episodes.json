@@ -187,5 +187,70 @@
     "end": 1979.0
    }
   ]
+ },
+ {
+  "slug": "mood-de-noel",
+  "title": "Le mood de Noël est arrivé (déco, shopping, recette...)",
+  "title_zh": "圣诞前的日常与装饰Vlog",
+  "desc": "跟随博主一起感受圣诞节前的温馨氛围，学习有关圣诞装饰、冬季穿搭及日常生活的实用法语。",
+  "level": "B1",
+  "topic": "日常生活",
+  "creator": "janelle dltr",
+  "free": false,
+  "duration": 2265,
+  "count": 463,
+  "video": "media/mood-de-noel/video.mp4",
+  "cover": "media/mood-de-noel/cover.jpg",
+  "parts": [
+   {
+    "title": "里尔逛街采买",
+    "a": 0,
+    "b": 78,
+    "start": 5.4,
+    "end": 439.56
+   },
+   {
+    "title": "圣诞好物开箱",
+    "a": 79,
+    "b": 134,
+    "start": 439.6,
+    "end": 678.9
+   },
+   {
+    "title": "整理与布置卧室",
+    "a": 135,
+    "b": 192,
+    "start": 678.9,
+    "end": 988.2
+   },
+   {
+    "title": "咖啡馆工作与采购",
+    "a": 193,
+    "b": 276,
+    "start": 988.2,
+    "end": 1376.81
+   },
+   {
+    "title": "组装与装饰圣诞树",
+    "a": 277,
+    "b": 333,
+    "start": 1391.31,
+    "end": 1674.71
+   },
+   {
+    "title": "烘焙甜点与做美甲",
+    "a": 334,
+    "b": 403,
+    "start": 1674.71,
+    "end": 1982.21
+   },
+   {
+    "title": "手工彩绘圣诞小屋",
+    "a": 404,
+    "b": 462,
+    "start": 1982.21,
+    "end": 2265.07
+   }
+  ]
  }
 ]
