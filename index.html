@@ -58,6 +58,7 @@ const levelOf = e => /^A/i.test(e.level) ? '初级' : /^C/i.test(e.level) ? '高
 const LEVEL_C = { 初级: 'c-term', 中级: 'c-pattern', 高级: 'c-grammar' };
 const TOPIC_C = ['c-vocab', 'c-colloc', 'c-pattern', 'c-slang', 'c-term', 'c-interj', 'c-grammar'];
 const topicC = t => TOPIC_C[[...t].reduce((h, c) => (h * 31 + c.codePointAt(0)) >>> 0, 7) % TOPIC_C.length];
+const dur = e => `${Math.round(e.duration / 60)} 分钟${e.parts?.length ? ` · ${e.parts.length} 段` : ''}`;
 const vol = e => 'VOL' + String(e.n).padStart(3, '0');
 const pct = e => learned.includes(e.slug) ? 100 : prog[e.slug] || 0;
 const lvChip = e => levelOf(e) ? `<span class="chip ${LEVEL_C[levelOf(e)]}">${levelOf(e)}${e.level ? ' · ' + esc(e.level) : ''}</span>` : '';
@@ -75,6 +76,7 @@ const card = e => `
         <dt>博主</dt><dd>${esc(e.creator) || '—'}</dd>
         <dt>内容摘要</dt><dd class="sum">${esc(e.title_zh || e.desc)}</dd>
         <dt>难度</dt><dd>${lvChip(e) || '—'}</dd>
+        <dt>时长</dt><dd>${dur(e)}</dd>
         <dt>打卡</dt><dd>${ck(e)}</dd>
       </dl>
     </div>

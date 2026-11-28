@@ -12,6 +12,14 @@ const toggleIn = (k, x) => { const a = LS.get(k, []), n = a.indexOf(x); n >= 0 ?
 const slug = new URLSearchParams(location.search).get('ep');
 const v = $('v'), seeks = [$('seek'), $('imseek')];
 let ep, S = [], EPS = [], cur = 0;
+// parts: a long episode is split into chapters; ?p=N plays only part N, ?p=all the whole episode
+const pq = new URLSearchParams(location.search).get('p'), pk = +pq || 0;
+let parts = [], part = null, V = [];      // V = sentences of the current part (or all)
+const inView = i => V.length && i >= V[0].i && i <= V.at(-1).i;
+const T0 = () => part ? S[part.a].start : 0;
+const T1 = () => part ? S[part.b].end : v.duration || 0;
+const partUrl = k => `learn.html?ep=${encodeURIComponent(slug)}&p=${k}`;
+const partProg = () => LS.get('ec_pprog', {})[slug] || {};
 let mode = 'bi', biSub = 'bi', dictSub = 'word';    // biSub: bi | fr ; dictSub: word | sent
 let blind = false, seg = null, onceEnd = null, seeking = false, reps = 0, immersive = false;
 const prefs = Object.assign({ fs: 17, theme: 0, cont: true, rate: 1, loopN: 1, loopAudio: false, osd: false, pin: false, autoNext: false, imSub: 'bi' },
@@ -109,7 +117,7 @@ function renderList(force) {
   const list = $('list'), fav = sfav[slug] || [];
   list.className = 'list' + (!force && blind && mode !== 'dict' ? ' blind' : '');
   if (!force && mode === 'shadow') return renderStage();
-  list.innerHTML = S.map(s => `
+  list.innerHTML = V.map(s => `
     <div class="s${s.i === cur ? ' active' : ''}${shown.has(s.i) ? ' shown' : ''}" data-i="${s.i}">
       ${force ? `<div class="fr">${esc(s.fr)}</div><div class="zh">${esc(s.zh)}</div>` : sentBody(s)}
       <div class="foot"><span>#${s.i + 1}</span><span>${fmt(s.start)} – ${fmt(s.end)}</span>${acts(s, fav)}</div>
@@ -138,7 +146,7 @@ function renderCur() {
     if (hideText()) body += `<div class="row"><button class="btn" id="reveal">隐藏原文</button></div>`;
   }
   c.innerHTML = `<div class="cbody">${body}</div>
-    <div class="cfoot"><span class="tag">当前句</span>#${cur + 1} / ${S.length}<span>${fmt(s.start)} – ${fmt(s.end)}</span></div>`;
+    <div class="cfoot"><span class="tag">当前句</span>#${cur - V[0].i + 1} / ${V.length}<span>${fmt(s.start)} – ${fmt(s.end)}</span></div>`;
   if ($('reveal')) $('reveal').onclick = () => reveal(cur);
   renderOsd();
 }
@@ -227,10 +235,14 @@ function setCur(i) {
   localStorage.setItem('ec_pos_' + slug, i);
   const prog = LS.get('ec_prog', {}), p = Math.round((i + 1) / S.length * 100);
   if (p > (prog[slug] || 0)) { prog[slug] = p; LS.set('ec_prog', prog); }
+  if (part) {
+    const pp = LS.get('ec_pprog', {}), m = pp[slug] ||= {}, q = Math.round((i - part.a + 1) / V.length * 100);
+    if (q > (m[pk] || 0)) { m[pk] = q; LS.set('ec_pprog', pp); }
+  }
 }
 function select(i, play) {
   onceEnd = null;
-  i = Math.max(0, Math.min(S.length - 1, i));
+  i = Math.max(V[0].i, Math.min(V.at(-1).i, i));
   setCur(i);
   v.currentTime = S[i].start;
   if (play) v.play();
@@ -239,12 +251,13 @@ function follow(t) {
   const s = S[cur];
   if (t >= s.start && t < s.end) return;
   const i = S.findIndex(x => t >= x.start && t < x.end);
-  if (i >= 0 && i !== cur) setCur(i);
+  if (i >= 0 && i !== cur && inView(i)) setCur(i);
 }
 const toggle = () => v.paused ? v.play() : v.pause();
 setInterval(() => {
   if (!ep || v.paused) return;
   const t = v.currentTime, s = S[cur];
+  if (part && t >= S[part.b].end - 0.05) { v.pause(); return showParts(true); }
   if (immersive) $('imsub').classList.toggle('gap', t < s.start - 0.3 || t > s.end + 0.5);
   if (seg) {
     if (t >= S[seg.b].end || t < S[seg.a].start - 0.5) v.currentTime = S[seg.a].start;
@@ -263,6 +276,8 @@ setInterval(() => {
 }, 40);
 v.addEventListener('play', () => {
   // resuming after an auto-pause at sentence end: move on to the next sentence
+  if (part && v.currentTime >= S[part.b].end - 0.1) return select(part.a, true);   // replay the part
+  if (part && cur >= part.b && pausing() && v.currentTime >= S[cur].end - 0.05) { v.pause(); return showParts(true); }
   if (pausing() && !seg && v.currentTime >= S[cur].end - 0.05) select(cur + 1, true);
 });
 ['play', 'pause'].forEach(evt => v.addEventListener(evt, () => {
@@ -278,14 +293,14 @@ v.addEventListener('ended', () => {
   if (EPS[n + 1]) location.href = `learn.html?ep=${encodeURIComponent(EPS[n + 1].slug)}&autoplay=1`;
 });
 v.addEventListener('loadedmetadata', () => {
-  seeks.forEach(k => k.max = v.duration);
-  $('tdur').textContent = $('imdur').textContent = fmt(v.duration);
+  seeks.forEach(k => { k.min = T0(); k.max = T1(); });
+  $('tdur').textContent = $('imdur').textContent = fmt(T1() - T0());
 });
 v.addEventListener('timeupdate', () => {
-  $('tcur').textContent = $('imcur').textContent = fmt(v.currentTime);
+  $('tcur').textContent = $('imcur').textContent = fmt(Math.max(0, v.currentTime - T0()));
   seeks.forEach(k => {
     if (!seeking) k.value = v.currentTime;
-    k.style.setProperty('--p', (v.currentTime / (v.duration || 1) * 100) + '%');
+    k.style.setProperty('--p', ((v.currentTime - T0()) / (T1() - T0() || 1) * 100) + '%');
   });
 });
 seeks.forEach(k => {
@@ -294,9 +309,9 @@ seeks.forEach(k => {
   k.oninput = () => {
     const t = +k.value;
     v.currentTime = t;
-    seeks.forEach(x => x.style.setProperty('--p', (t / (v.duration || 1) * 100) + '%'));
+    seeks.forEach(x => x.style.setProperty('--p', ((t - T0()) / (T1() - T0() || 1) * 100) + '%'));
     const i = S.findIndex(x => t < x.end);
-    if (i >= 0 && i !== cur) setCur(i);
+    if (i >= 0 && i !== cur && inView(i)) setCur(i);
   };
 });
 let lastPointer = 'mouse';
@@ -450,7 +465,7 @@ $('sheetBg').onclick = e => { if (e.target === $('sheetBg')) closeSheet(); };
 
 const inBook = w => book.some(b => b.lemma === w.lemma);
 function saveBook() { LS.set('ec_wb', book); syncEp(); }
-function uniqWords(list = S) {
+function uniqWords(list = V) {
   const m = new Map();
   list.forEach(s => s.words.forEach(w => m.has(w.lemma) || m.set(w.lemma, { w, si: s.i })));
   return [...m.values()];
@@ -488,7 +503,7 @@ function openWord(w, si, back) {
 
 const vs = { scope: 'all', showW: true, showZ: true, grp: '全部' };
 function openVocab() {
-  const all = uniqWords(vs.scope === 'cur' ? [S[cur]] : S);
+  const all = uniqWords(vs.scope === 'cur' ? [S[cur]] : V);
   const cnt = g => g === '全部' ? all.length : all.filter(x => (GROUP[x.w.cat] || '其他') === g).length;
   const ws = vs.grp === '全部' ? all : all.filter(x => (GROUP[x.w.cat] || '其他') === vs.grp);
   const seg = (k, val, label) => `<button class="pb${vs[k] === val ? ' on' : ''}" data-vs="${k}:${val}">${label}</button>`;
@@ -517,6 +532,7 @@ function openToc() {
   openSheet(`<div class="sh-head"><div class="sh-t"><h2>当前资料库目录</h2><div class="muted small">共 ${EPS.length} 期 · 当前第 ${n} 期</div></div>
       <label class="sw keep"><input type="checkbox" id="autoNext" ${prefs.autoNext ? 'checked' : ''}><span></span>自动播放</label>
       <button class="x" data-x>${ic('x')}</button></div>
+    ${parts.length ? `<h3 class="toch">本期分段</h3><div class="toc">${partItems()}</div><h3 class="toch">全部期</h3>` : ''}
     <div class="pg tocf">${[['all', '全部'], ['free', '免费'], ['new', '未学']].map(([k, l]) => `<button class="pb${tocState.f === k ? ' on' : ''}" data-tf="${k}">${l}</button>`).join('')}</div>
     <div class="toc">${list.map(e => `
     <a class="ti${e.slug === slug ? ' here' : ''}" href="learn.html?ep=${encodeURIComponent(e.slug)}">
@@ -571,7 +587,7 @@ function openSeg() {
     <div class="segbar">已选择复读范围：<b>${label}</b></div>
     <p class="muted small">点一句设为起点，再点一句设为终点，然后开始复读。</p>
     <button class="btn primary wide" id="segGo" ${r || seg ? '' : 'disabled'}>${seg && !segPick ? '停止复读' : '开始复读'}</button>
-    <div class="seglist">${S.map(s => `<button class="segi${r && s.i >= r.a && s.i <= r.b ? ' in' : ''}" data-seg="${s.i}"><span>${fmt(s.start)}</span>${esc(s.fr)}</button>`).join('')}</div>`, 'seg');
+    <div class="seglist">${V.map(s => `<button class="segi${r && s.i >= r.a && s.i <= r.b ? ' in' : ''}" data-seg="${s.i}"><span>${fmt(s.start)}</span>${esc(s.fr)}</button>`).join('')}</div>`, 'seg');
   $('segGo').onclick = () => {
     if (seg && !segPick) { seg = null; toast('已停止复读'); }
     else if (segPick) { seg = segPick; segPick = null; select(seg.a, true); toast(`复读 #${seg.a + 1} – #${seg.b + 1}`); }
@@ -629,6 +645,7 @@ document.addEventListener('click', e => {
     copy([w.lemma, w.ipa && `[${w.ipa}]`, w.zh, w.def].filter(Boolean).join('  '));
   } else if (b.hasAttribute('data-go')) {
     if (card.dataset.ep !== slug) location.href = `learn.html?ep=${encodeURIComponent(card.dataset.ep)}`;
+    else if (!inView(+card.dataset.si)) { localStorage.setItem('ec_pos_' + slug, card.dataset.si); location.href = partUrl(parts.findIndex(p => +card.dataset.si <= p.b) + 1); }
     else { closeSheet(); hideHover(); select(+card.dataset.si, true); }
   } else if (b.hasAttribute('data-save')) {
     const add = !inBook(w);
@@ -663,6 +680,32 @@ if (matchMedia('(hover: hover)').matches) document.addEventListener('mouseover',
   else if (!e.target.closest('.hov')) hovT = setTimeout(hideHover, 250);
 });
 
+// ---------- parts ----------
+function partItems() {
+  const pp = partProg();
+  return parts.map((p, k) => `
+    <a class="ti${k + 1 === pk ? ' here' : ''}" href="${partUrl(k + 1)}">
+      <span class="no">${k + 1}</span>
+      <div><b>${esc(p.title)}</b><small>${fmt(p.end - p.start)}${p.ad ? ' · 广告，可跳过' : ''}</small></div>
+      <em class="${(pp[k + 1] || 0) >= 100 ? 'done' : ''}">${pp[k + 1] || 0}%</em>
+    </a>`).join('') + `<a class="ti${pq === 'all' ? ' here' : ''}" href="learn.html?ep=${encodeURIComponent(slug)}&p=all">
+      <span class="no">${ic('play')}</span><div><b>从头看整期</b><small>${fmt(S.at(-1)?.end || 0)}</small></div></a>`;
+}
+function showParts(done) {
+  const next = done && parts[pk] && !parts[pk].ad ? pk + 1 : done && parts[pk + 1] ? pk + 2 : 0;
+  $('parts').innerHTML = `<div>
+    <button class="x" data-px>${ic('x')}</button>
+    <h2>${done ? '这一段看完了' : esc(ep.title_zh || ep.title)}</h2>
+    <p class="muted small">${done ? esc(ep.title_zh || ep.title) + ' · ' : ''}共 ${parts.length} 段 · ${fmt(S.at(-1).end)}</p>
+    ${next ? `<a class="btn primary wide" href="${partUrl(next)}">下一段：${esc(parts[next - 1].title)}</a>` : done ? '<p>整期都看完了 🎉</p>' : ''}
+    <div class="toc">${partItems()}</div>
+    <a href="index.html" class="muted small">返回资料库</a></div>`;
+  $('parts').hidden = false;
+  const x = $('parts').querySelector('[data-px]');
+  if (x) x.onclick = () => $('parts').hidden = true;
+  if (!part && !done && x) x.remove();      // overview before choosing: must pick a part
+}
+
 // ---------- access ----------
 function showLock(login) {
   $('lockT').textContent = login ? '登录后学习这一期' : '这一期需要兑换码';
@@ -691,8 +734,10 @@ Promise.all([
   const n = eps.findIndex(e => e.slug === slug) + 1, info = eps[n - 1] || {};
   $('epno').textContent = $('vtitle').textContent = n ? `第 ${n} 期` : '';
   const data = res.ok ? await res.json() : info;
-  ep = data; S = data.sentences || [];
+  ep = data; S = data.sentences || []; parts = data.parts || [];
+  part = pk && parts[pk - 1] || null; V = part ? S.slice(part.a, part.b + 1) : S;
   $('title').textContent = data.title ? `${data.title}${data.title_zh ? ' · ' + data.title_zh : ''}` : '找不到这一期';
+  if (part) { $('epno').textContent = `第 ${n} 期 · ${pk}/${parts.length} 段`; $('title').textContent = `${part.title} · ${data.title_zh || data.title}`; }
   $('ptitle').textContent = data.title || '';
   document.title = `${data.title || 'Écoute'} · Écoute`;
   syncEp();
@@ -701,8 +746,9 @@ Promise.all([
   const hist = LS.get('ec_hist', {}); hist[slug] = Date.now(); LS.set('ec_hist', hist);
   v.src = MEDIA_BASE + data.video; v.poster = MEDIA_BASE + data.cover;
   renderList();
+  if (parts.length && !part && pq !== 'all') showParts();
   const auto = new URLSearchParams(location.search).has('autoplay');
-  const saved = auto ? 0 : +localStorage.getItem('ec_pos_' + slug) || 0;
-  v.addEventListener('loadedmetadata', () => select(Math.min(saved, S.length - 1), auto), { once: true });
+  const saved = +localStorage.getItem('ec_pos_' + slug) || 0, start = !auto && inView(saved) ? saved : V[0].i;
+  v.addEventListener('loadedmetadata', () => select(start, auto), { once: true });
   renderCur();
 });

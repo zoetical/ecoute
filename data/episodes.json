@@ -11,7 +11,51 @@
   "duration": 1056,
   "count": 255,
   "video": "media/dans-ma-vie/video.mp4",
-  "cover": "media/dans-ma-vie/cover.jpg"
+  "cover": "media/dans-ma-vie/cover.jpg",
+  "parts": [
+   {
+    "title": "假日开场 · 今日穿搭",
+    "a": 0,
+    "b": 32,
+    "start": 0.04,
+    "end": 174.8
+   },
+   {
+    "title": "电影导演开的早餐店",
+    "a": 33,
+    "b": 63,
+    "start": 174.8,
+    "end": 327.08
+   },
+   {
+    "title": "和闺蜜去看戏",
+    "a": 64,
+    "b": 89,
+    "start": 327.08,
+    "end": 437.68
+   },
+   {
+    "title": "一夜没睡 · 出门做头发",
+    "a": 90,
+    "b": 134,
+    "start": 437.68,
+    "end": 609.52
+   },
+   {
+    "title": "拆包裹：书、灯和新鞋",
+    "a": 135,
+    "b": 227,
+    "start": 609.52,
+    "end": 935.44
+   },
+   {
+    "title": "工作琐事 · 结尾",
+    "a": 228,
+    "b": 254,
+    "start": 935.44,
+    "end": 1055.76
+   }
+  ]
  },
  {
   "slug": "idees-cadeaux-noel",
@@ -25,7 +69,58 @@
   "duration": 1437,
   "count": 280,
   "video": "media/idees-cadeaux-noel/video.mp4",
-  "cover": "media/idees-cadeaux-noel/cover.jpg"
+  "cover": "media/idees-cadeaux-noel/cover.jpg",
+  "parts": [
+   {
+    "title": "开场 · 睡衣和内衣",
+    "a": 0,
+    "b": 42,
+    "start": 0.1,
+    "end": 226.29
+   },
+   {
+    "title": "平价吹风机和直发夹",
+    "a": 43,
+    "b": 71,
+    "start": 226.29,
+    "end": 384.89
+   },
+   {
+    "title": "围领首饰 · 送男生的礼物",
+    "a": 72,
+    "b": 113,
+    "start": 384.89,
+    "end": 600.3
+   },
+   {
+    "title": "中性礼物和推荐书单",
+    "a": 114,
+    "b": 166,
+    "start": 600.3,
+    "end": 904.6
+   },
+   {
+    "title": "送一场演出、一出戏",
+    "a": 167,
+    "b": 212,
+    "start": 904.6,
+    "end": 1084.7
+   },
+   {
+    "title": "拼图、茶和厨具",
+    "a": 213,
+    "b": 265,
+    "start": 1084.7,
+    "end": 1360.71
+   },
+   {
+    "title": "送理财 · 结尾",
+    "a": 266,
+    "b": 279,
+    "start": 1360.71,
+    "end": 1437.14
+   }
+  ]
  },
  {
   "slug": "je-ne-bois-pas",
@@ -39,6 +134,58 @@
   "duration": 1979,
   "count": 391,
   "video": "media/je-ne-bois-pas/video.mp4",
-  "cover": "media/je-ne-bois-pas/cover.jpg"
+  "cover": "media/je-ne-bois-pas/cover.jpg",
+  "parts": [
+   {
+    "title": "健身房训练 · 逛超市",
+    "a": 0,
+    "b": 46,
+    "start": 0.0,
+    "end": 298.48
+   },
+   {
+    "title": "咖啡机",
+    "a": 47,
+    "b": 136,
+    "start": 298.48,
+    "end": 670.88,
+    "ad": true
+   },
+   {
+    "title": "食谱书打样、背带和雨靴",
+    "a": 137,
+    "b": 194,
+    "start": 670.88,
+    "end": 963.28
+   },
+   {
+    "title": "花草茶和「排毒」的真相",
+    "a": 195,
+    "b": 248,
+    "start": 963.28,
+    "end": 1245.08
+   },
+   {
+    "title": "宝宝新衣 · 被算法困住",
+    "a": 249,
+    "b": 312,
+    "start": 1245.08,
+    "end": 1579.44
+   },
+   {
+    "title": "为什么坚持做纸质产品",
+    "a": 313,
+    "b": 343,
+    "start": 1579.44,
+    "end": 1738.72
+   },
+   {
+    "title": "换季整理衣柜 · 功能性健身",
+    "a": 344,
+    "b": 390,
+    "start": 1738.72,
+    "end": 1979.0
+   }
+  ]
  }
 ]

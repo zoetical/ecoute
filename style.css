@@ -507,3 +507,13 @@ body.immersive.playing:not(.imshow) .imtop, body.immersive.playing:not(.imshow) 
   .imrow > button.rt { margin-left: auto; }
   body.immersive.imshow .imsub, body.immersive .player.paused .imsub { bottom: 170px; }
 }
+
+/* parts (chapters) */
+.partsbox > div { width: min(460px, 92vw); max-height: 88vh; overflow-y: auto; position: relative; text-align: left; display: grid; gap: 12px; }
+.partsbox h2 { padding-right: 36px; }
+.partsbox .x { position: absolute; top: 18px; right: 18px; }
+.partsbox .ti { box-shadow: none; border-color: var(--line); }
+.partsbox .ti.here { border-color: var(--chip-line); }
+.partsbox > div > a.muted { text-align: center; }
+.ti .no svg { width: 16px; height: 16px; }
+.toch { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
